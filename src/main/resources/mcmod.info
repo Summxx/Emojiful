@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "emojiful",
+    "name": "Emojiful-NH",
+    "description": "GTNewHorizons fork of Emojiful for Minecraft 1.7.10.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/mattiasploesch-cpu/Emojiful-NH",
+    "authorList": ["GTNewHorizons"],
+    "credits": "Original Emojiful by HRZN (InnovativeOnlineIndustries)",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "dependencies": []
+  }
+]

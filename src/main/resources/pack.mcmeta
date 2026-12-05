@@ -1,6 +1,6 @@
 {
     "pack": {
-        "description": "${modName}",
-        "pack_format": 8
+        "description": "Emojiful-NH",
+        "pack_format": 1
     }
 }
