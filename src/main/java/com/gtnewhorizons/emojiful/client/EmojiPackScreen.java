@@ -75,6 +75,7 @@ public class EmojiPackScreen extends ModularScreen {
                     new Grid().width(PANEL_W - 10).height(PANEL_H - TOOLBAR_H - 24).left(5).top(TOOLBAR_H + 3)
                             .scrollable(new VerticalScrollData(true)).gridOf(1, rows));
         }
+        panel.child(Flow.row().size(PANEL_W - 10, 2).left(5).bottom(15).overlay(new ProgressBar(browser)));
         panel.child(Flow.row().size(PANEL_W - 10, 10).left(5).bottom(4).overlay(new StatusLine(browser)));
         panel.child(bar(PANEL_W - 2, 1).left(1).bottom(TOOLBAR_H));
         return panel;
@@ -94,6 +95,8 @@ public class EmojiPackScreen extends ModularScreen {
         private volatile String status;
         private volatile boolean failed;
         private volatile boolean busy;
+        private volatile long progressDone;
+        private volatile long progressTotal;
 
         private Browser(List<EmojiPacks.Pack> packs, String error) {
             this.packs = packs == null ? new ArrayList<>() : packs;
@@ -111,10 +114,15 @@ public class EmojiPackScreen extends ModularScreen {
             }
             this.busy = true;
             this.failed = false;
+            this.progressDone = 0;
+            this.progressTotal = 0;
             this.status = I18n.format("emojiful.menu.packs.downloading", pack.name);
             Thread thread = new Thread(() -> {
                 try {
-                    EmojiPacks.install(pack);
+                    EmojiPacks.install(pack, (done, total) -> {
+                        this.progressDone = done;
+                        this.progressTotal = total;
+                    });
                     Minecraft.getMinecraft().func_152344_a(() -> {
                         this.busy = false;
                         this.status = I18n.format("emojiful.menu.packs.done", pack.name);
@@ -154,6 +162,29 @@ public class EmojiPackScreen extends ModularScreen {
         }
     }
 
+    /**
+     * Thin bar that fills up while the pack json is read.
+     */
+    private static final class ProgressBar implements IDrawable {
+
+        private final Browser browser;
+
+        private ProgressBar(Browser browser) {
+            this.browser = browser;
+        }
+
+        @Override
+        public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
+            long total = this.browser.progressTotal;
+            if (!this.browser.busy || total <= 0) {
+                return;
+            }
+            float ratio = Math.min(1F, this.browser.progressDone / (float) total);
+            new Rectangle().color(0x30FFFFFF).draw(context, x, y, width, height, widgetTheme);
+            new Rectangle().color(ACCENT).draw(context, x, y, Math.max(1, (int) (width * ratio)), height, widgetTheme);
+        }
+    }
+
     private static final class StatusLine implements IDrawable {
 
         private final Browser browser;
@@ -167,6 +198,11 @@ public class EmojiPackScreen extends ModularScreen {
             String text = this.browser.status;
             if (text == null || text.isEmpty()) {
                 return;
+            }
+            long total = this.browser.progressTotal;
+            if (this.browser.busy && total > 0) {
+                int percent = (int) Math.min(100L, this.browser.progressDone * 100L / total);
+                text = I18n.format("emojiful.menu.packs.progress", text, percent);
             }
             Minecraft minecraft = Minecraft.getMinecraft();
             String fitted = minecraft.fontRenderer.trimStringToWidth(text, width);

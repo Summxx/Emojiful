@@ -43,6 +43,7 @@ public class Emojiful {
             MinecraftForge.EVENT_BUS.register(new ClientHandler());
             FMLCommonHandler.instance().bus().register(new ClientHandler());
             ClientCommandHandler.instance.registerCommand(new CommandEmojiful());
+            ClientHandler.registerKeyBindings();
             ClientEmojiHandler.setup();
             EmojiPrefetch.loadMissing();
         }

@@ -1,10 +1,12 @@
 package com.gtnewhorizons.emojiful.util;
 
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
+import java.net.URLConnection;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -35,6 +37,18 @@ public final class EmojiPacks {
     private static final String BUNDLED_INDEX = "assets/emojiful/packs/index.json";
 
     private EmojiPacks() {}
+
+    /**
+     * Reports how much of a pack is already read while it is installed.
+     */
+    public interface Progress {
+
+        /**
+         * @param done  bytes that were read, or definitions that were parsed
+         * @param total the expected number, 0 when the size is not known
+         */
+        void update(long done, long total);
+    }
 
     public static class Pack {
 
@@ -115,8 +129,13 @@ public final class EmojiPacks {
      * before it is stored.
      */
     public static File install(Pack pack) throws IOException {
-        String json = pack.resource != null && !pack.resource.trim().isEmpty() ? readResource(pack.resource.trim())
-                : download(pack.url.trim());
+        return install(pack, null);
+    }
+
+    public static File install(Pack pack, Progress progress) throws IOException {
+        String json = pack.resource != null && !pack.resource.trim().isEmpty()
+                ? readResource(pack.resource.trim(), progress)
+                : download(pack.url.trim(), progress);
         Map<String, EmojiDefinition> definitions = GSON.fromJson(json, PACK_TYPE.getType());
         if (definitions == null || definitions.isEmpty()) {
             throw new IOException("The pack " + pack.name + " has no emoji definitions");
@@ -124,6 +143,9 @@ public final class EmojiPacks {
         File directory = directory();
         if (!directory.isDirectory() && !directory.mkdirs()) {
             throw new IOException("Could not create " + directory);
+        }
+        if (progress != null) {
+            progress.update(definitions.size(), definitions.size());
         }
         File target = installedFile(pack);
         File temporary = new File(directory, target.getName() + ".tmp");
@@ -138,16 +160,23 @@ public final class EmojiPacks {
         return target;
     }
 
-    private static String readResource(String path) throws IOException {
-        try (InputStream stream = EmojiPacks.class.getClassLoader().getResourceAsStream(path)) {
-            if (stream == null) {
-                throw new IOException("Missing the bundled pack " + path);
-            }
-            return IOUtils.toString(stream, "UTF-8");
+    private static String readResource(String path, Progress progress) throws IOException {
+        URL url = EmojiPacks.class.getClassLoader().getResource(path);
+        if (url == null) {
+            throw new IOException("Missing the bundled pack " + path);
+        }
+        URLConnection connection = url.openConnection();
+        long total = connection.getContentLengthLong();
+        try (InputStream stream = connection.getInputStream()) {
+            return readStream(stream, total, progress);
         }
     }
 
     private static String download(String url) throws IOException {
+        return download(url, null);
+    }
+
+    private static String download(String url, Progress progress) throws IOException {
         HttpURLConnection connection = null;
         try {
             connection = (HttpURLConnection) new URL(url).openConnection(Minecraft.getMinecraft().getProxy());
@@ -161,14 +190,33 @@ public final class EmojiPacks {
             if (connection.getResponseCode() / 100 != 2) {
                 throw new IOException("Unexpected response " + connection.getResponseCode() + " for " + url);
             }
+            long total = connection.getContentLengthLong();
             try (InputStream stream = connection.getInputStream()) {
-                return IOUtils.toString(stream, "UTF-8");
+                return readStream(stream, total, progress);
             }
         } finally {
             if (connection != null) {
                 connection.disconnect();
             }
         }
+    }
+
+    /**
+     * Reads the pack in small chunks so the browser can show how much of it already arrived.
+     */
+    private static String readStream(InputStream stream, long total, Progress progress) throws IOException {
+        ByteArrayOutputStream buffer = new ByteArrayOutputStream();
+        byte[] chunk = new byte[8192];
+        long done = 0;
+        int read;
+        while ((read = stream.read(chunk)) != -1) {
+            buffer.write(chunk, 0, read);
+            done += read;
+            if (progress != null) {
+                progress.update(done, total);
+            }
+        }
+        return buffer.toString("UTF-8");
     }
 
     private static String safeName(String name) {

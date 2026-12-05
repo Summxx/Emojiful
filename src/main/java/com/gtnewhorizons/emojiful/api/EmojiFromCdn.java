@@ -11,6 +11,8 @@ public class EmojiFromCdn extends Emoji {
     public static final String GOOGLE = "https://cdn.jsdelivr.net/npm/emoji-datasource-google@15.1.2/img/google/64/%s.png";
     public static final String TWITTER = "https://cdn.jsdelivr.net/npm/emoji-datasource-twitter@15.1.2/img/twitter/64/%s.png";
     public static final String FACEBOOK = "https://cdn.jsdelivr.net/npm/emoji-datasource-facebook@15.1.2/img/facebook/64/%s.png";
+    public static final String MESSENGER = "https://cdn.jsdelivr.net/npm/emoji-datasource-messenger@4.1.0/img/messenger/64/%s.png";
+    public static final String NOTO = "https://cdn.jsdelivr.net/gh/googlefonts/noto-emoji@main/2D/png/128/emoji_u%s.png";
     public static final String EMOJICDN = "https://emojicdn.elk.sh/%s?style=apple";
 
     public String location;
@@ -18,11 +20,20 @@ public class EmojiFromCdn extends Emoji {
     private final String template;
     private final boolean uppercase;
     private final boolean codepoints;
+    private final char separator;
 
     public EmojiFromCdn(String template, boolean uppercase, boolean codepoints) {
+        this(template, uppercase, codepoints, '-');
+    }
+
+    /**
+     * @param separator the character between the code points of the file name, Noto uses an underscore
+     */
+    public EmojiFromCdn(String template, boolean uppercase, boolean codepoints, char separator) {
         this.template = template;
         this.uppercase = uppercase;
         this.codepoints = codepoints;
+        this.separator = separator;
     }
 
     @Override
@@ -35,6 +46,8 @@ public class EmojiFromCdn extends Emoji {
             source = toCharacters(source);
         } else if (uppercase) {
             source = source.toUpperCase(Locale.ROOT);
+        } else if (separator != '-') {
+            source = source.toLowerCase(Locale.ROOT).replace('-', separator);
         }
         return String.format(template, source);
     }

@@ -16,9 +16,11 @@ The names and categories come from the emoji-datasource list, the images from th
 style asset folders on jsDelivr. A definition only stores the file name of the image, the
 mod builds the full url from it, so the packs stay small.
 
+Skin tones of an emoji become their own entries (``thumbsup_tone2`` ... ``thumbsup_tone6``)
+so a style pack covers everything that style really ships.
+
 Usage:
     python3 tools/generate_emojis.py               # default pack and every style pack
-    python3 tools/generate_emojis.py --per-style 500
     python3 tools/generate_emojis.py --clean       # drop old generated packs first
 """
 
@@ -30,19 +32,62 @@ import urllib.request
 
 DATASOURCE_URL = "https://cdn.jsdelivr.net/npm/emoji-datasource@15.1.2/emoji.json"
 JSDELIVR_LIST_URL = "https://data.jsdelivr.com/v1/packages/%s?structure=flat"
-GITHUB_TREE_URL = "https://api.github.com/repos/%s/git/trees/master?recursive=1"
+GITHUB_TREE_URL = "https://api.github.com/repos/%s/git/trees/%s?recursive=1"
 STYLES = [
-    ("twemoji", JSDELIVR_LIST_URL % "gh/twitter/twemoji@14.0.2", "/assets/72x72/", "jsdelivr"),
-    ("apple", JSDELIVR_LIST_URL % "npm/emoji-datasource-apple@15.1.2", "/img/apple/64/", "apple"),
-    ("google", JSDELIVR_LIST_URL % "npm/emoji-datasource-google@15.1.2", "/img/google/64/", "google"),
-    ("twitter", JSDELIVR_LIST_URL % "npm/emoji-datasource-twitter@15.1.2", "/img/twitter/64/", "twitter"),
-    ("facebook", JSDELIVR_LIST_URL % "npm/emoji-datasource-facebook@15.1.2", "/img/facebook/64/", "facebook"),
-    ("openmoji", GITHUB_TREE_URL % "hfg-gmuend/openmoji", "color/72x72/", "openmoji"),
+    {
+        "slug": "twemoji",
+        "api": "jsdelivr",
+        "listing": JSDELIVR_LIST_URL % "gh/twitter/twemoji@14.0.2",
+        "prefixes": ["/assets/72x72/"],
+    },
+    {
+        "slug": "apple",
+        "api": "apple",
+        "listing": JSDELIVR_LIST_URL % "npm/emoji-datasource-apple@15.1.2",
+        "prefixes": ["/img/apple/64/"],
+    },
+    {
+        "slug": "google",
+        "api": "google",
+        "listing": JSDELIVR_LIST_URL % "npm/emoji-datasource-google@15.1.2",
+        "prefixes": ["/img/google/64/"],
+    },
+    {
+        "slug": "twitter",
+        "api": "twitter",
+        "listing": JSDELIVR_LIST_URL % "npm/emoji-datasource-twitter@15.1.2",
+        "prefixes": ["/img/twitter/64/"],
+    },
+    {
+        "slug": "facebook",
+        "api": "facebook",
+        "listing": JSDELIVR_LIST_URL % "npm/emoji-datasource-facebook@15.1.2",
+        "prefixes": ["/img/facebook/64/"],
+    },
+    {
+        "slug": "messenger",
+        "api": "messenger",
+        "listing": JSDELIVR_LIST_URL % "npm/emoji-datasource-messenger@4.1.0",
+        "prefixes": ["/img/messenger/64/"],
+    },
+    {
+        "slug": "openmoji",
+        "api": "openmoji",
+        "listing": GITHUB_TREE_URL % ("hfg-gmuend/openmoji", "master"),
+        "prefixes": ["color/72x72/"],
+    },
+    {
+        "slug": "noto",
+        "api": "noto",
+        "listing": GITHUB_TREE_URL % ("googlefonts/noto-emoji", "main"),
+        "prefixes": ["2D/png/128/emoji_u"],
+    },
 ]
 DEFAULT_OUTPUT = pathlib.Path(__file__).resolve().parent.parent / "src/main/resources/assets/emojiful"
 DEFAULT_LIMIT = 100
 MAX_EXTRA_KEYS = 2
 SKIPPED_CATEGORIES = {"Component", "Skin Tone"}
+TONE_ORDER = ["1F3FB", "1F3FC", "1F3FD", "1F3FE", "1F3FF"]
 CURATED = [
     "grinning", "smiley", "smile", "grin", "laughing", "sweat_smile", "joy", "rofl",
     "slightly_smiling_face", "upside_down_face", "wink", "blush", "innocent", "heart_eyes",
@@ -64,53 +109,82 @@ CURATED = [
 
 def fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 emojiful-generator"})
-    with urllib.request.urlopen(request) as response:
+    with urllib.request.urlopen(request, timeout=180) as response:
         return json.load(response)
 
 
-def asset_names(url, directory):
-    """File names of one style, either from the jsDelivr api or from a GitHub tree listing."""
-    payload = fetch(url)
-    names = [file["name"] for file in payload["files"]] if "files" in payload else [
+def normalize_code_points(name):
+    """Every style spells the same emoji a bit differently, this key ignores that."""
+    parts = [part for part in name.lower().replace("_", "-").split("-") if part and part != "fe0f"]
+    return "-".join(parts)
+
+
+def load_assets(style):
+    """File names of one style, mapped by normalized code points."""
+    payload = fetch(style["listing"])
+    paths = [file["name"] for file in payload["files"]] if "files" in payload else [
         entry["path"] for entry in payload["tree"]
     ]
-    return {
-        name[len(directory) : -len(".png")]
-        for name in names
-        if name.startswith(directory) and name.endswith(".png")
-    }
+    assets = {}
+    for path in paths:
+        if not path.endswith(".png"):
+            continue
+        base = None
+        for prefix in style["prefixes"]:
+            if path.startswith(prefix):
+                base = path[len(prefix) : -len(".png")]
+                break
+        if not base or "/" in base:
+            continue
+        assets.setdefault(normalize_code_points(base), base.lower())
+    return assets
 
 
-def code_point_variants(entry):
-    """The styles name their files differently: lowercase hex, uppercase hex, with and without FE0F."""
-    unified = entry.get("unified") or ""
-    if not unified:
-        return []
-    lower = unified.lower()
-    upper = unified.upper()
-    return [lower, upper, lower.replace("-fe0f", ""), upper.replace("-fe0f", "")]
+def sort_key(item):
+    return item["category"], item["order"], item["aliases"][0], item["tone"] or ""
 
 
-def pick_asset(entry, assets):
-    for variant in code_point_variants(entry):
-        if variant in assets:
-            return variant
-    return None
-
-
-def entries_by_style(entries, assets):
+def collect_style(entries, assets):
+    """Every (category, aliases, asset) of one style, skin tones included."""
     picked = []
     for entry in entries:
-        aliases = [alias for alias in (entry.get("short_names") or []) if alias]
         category = entry.get("category") or "General"
-        if not aliases or category in SKIPPED_CATEGORIES:
+        if category in SKIPPED_CATEGORIES:
             continue
-        asset = pick_asset(entry, assets)
-        if asset is None:
+        aliases = [alias for alias in (entry.get("short_names") or []) if alias]
+        if not aliases:
             continue
-        picked.append((category, entry.get("sort_order") or 0, aliases, asset))
-    picked.sort(key=lambda item: (item[0], item[1], item[2][0]))
+        order = entry.get("sort_order") or 0
+        unified = entry.get("unified") or ""
+        if unified:
+            asset = assets.get(normalize_code_points(unified))
+            if asset is not None:
+                picked.append(
+                    {"category": category, "order": order, "aliases": aliases, "location": asset, "tone": None}
+                )
+        for tone, variation in (entry.get("skin_variations") or {}).items():
+            unified = (variation or {}).get("unified") or ""
+            if not unified:
+                continue
+            asset = assets.get(normalize_code_points(unified))
+            if asset is None:
+                continue
+            picked.append(
+                {
+                    "category": category,
+                    "order": order,
+                    "aliases": aliases,
+                    "location": asset,
+                    "tone": tone.upper(),
+                }
+            )
+    picked.sort(key=sort_key)
     return picked
+
+
+def tone_name(tone):
+    index = TONE_ORDER.index(tone) + 2 if tone in TONE_ORDER else 0
+    return "tone" + str(index) if index else tone.lower()
 
 
 def safe_file_name(name):
@@ -125,37 +199,61 @@ def pretty(name):
 def build_default(style_entries, api):
     """The 100 emojis that are always there, taken from the first style."""
     by_alias = {}
-    for category, _, aliases, asset in style_entries:
-        for alias in aliases:
-            by_alias.setdefault(alias, (category, aliases, asset))
+    for item in style_entries:
+        if item["tone"] is not None:
+            continue
+        for alias in item["aliases"]:
+            by_alias.setdefault(alias, item)
     pack = {}
     assets = set()
     for name in CURATED:
         if len(pack) >= DEFAULT_LIMIT:
             break
-        entry = by_alias.get(name)
-        if entry is None or entry[2] in assets:
+        item = by_alias.get(name)
+        if item is None or item["location"] in assets:
             continue
-        category, aliases, asset = entry
         keys = [":" + name + ":"]
-        for alias in aliases:
+        for alias in item["aliases"]:
             if alias != name and len(keys) <= MAX_EXTRA_KEYS:
                 keys.append(":" + alias + ":")
-        pack[name] = {"group": category, "keys": keys, "api": api, "location": asset}
-        assets.add(asset)
-    for category, _, aliases, asset in style_entries:
+        pack[name] = {"group": item["category"], "keys": keys, "api": api, "location": item["location"]}
+        assets.add(item["location"])
+    for item in style_entries:
         if len(pack) >= DEFAULT_LIMIT:
             break
-        if asset in assets or aliases[0] in pack:
+        if item["tone"] is not None or item["location"] in assets or item["aliases"][0] in pack:
             continue
-        pack[aliases[0]] = {"group": category, "keys": [":" + aliases[0] + ":"], "api": api, "location": asset}
-        assets.add(asset)
+        alias = item["aliases"][0]
+        pack[alias] = {"group": item["category"], "keys": [":" + alias + ":"], "api": api, "location": item["location"]}
+        assets.add(item["location"])
     return pack, assets
+
+
+def pick_name(item, slug, used):
+    base = item["aliases"][0]
+    if item["tone"] is not None:
+        base += "_" + tone_name(item["tone"])
+    name = base
+    if name in used:
+        name = base + "_" + slug
+    counter = 2
+    while name in used:
+        name = base + "_" + slug + str(counter)
+        counter += 1
+    return name
+
+
+def pick_keys(item, name, used):
+    keys = [":" + name + ":"]
+    if item["tone"] is None and name in item["aliases"]:
+        for alias in item["aliases"]:
+            if alias != name and alias not in used and len(keys) <= MAX_EXTRA_KEYS:
+                keys.append(":" + alias + ":")
+    return keys
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--per-style", type=int, default=2000, help="maximum definitions per pack style")
     parser.add_argument("--output", type=pathlib.Path, default=DEFAULT_OUTPUT, help="the assets/emojiful folder")
     parser.add_argument("--source", default=DATASOURCE_URL, help="emoji list to read")
     parser.add_argument("--clean", action="store_true", help="delete previously generated packs first")
@@ -175,11 +273,13 @@ def main():
             if not any(empty.iterdir()):
                 empty.rmdir()
 
-    styles = []
-    for slug, url, directory, api in STYLES:
-        styles.append((slug, api, entries_by_style(entries, asset_names(url, directory))))
+    style_entries = []
+    for style in STYLES:
+        assets = load_assets(style)
+        style_entries.append((style, collect_style(entries, assets)))
+        print("%-10s %5d images" % (style["slug"], len(assets)))
 
-    default_pack, default_assets = build_default(styles[0][2], styles[0][1])
+    default_pack, default_assets = build_default(style_entries[0][1], STYLES[0]["api"])
     (emoji_dir / "default.pack.json").write_text(
         json.dumps(default_pack, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
@@ -190,46 +290,39 @@ def main():
 
     index = []
     total = len(default_pack)
-    for slug, api, style_entries in styles:
-        by_group = {}
-        count = 0
-        for category, _, aliases, asset in style_entries:
-            if count >= args.per_style:
-                break
-            if slug == styles[0][0] and asset in default_assets:
+    for position, (style, items) in enumerate(style_entries):
+        by_category = {}
+        for item in items:
+            if position == 0 and item["location"] in default_assets:
                 continue
-            name = next((alias for alias in aliases if alias not in used), None)
-            if name is None:
-                name = aliases[0] + "_" + slug
-            keys = [":" + name + ":"]
-            if name in aliases:
-                for alias in aliases:
-                    if alias != name and alias not in used and len(keys) <= MAX_EXTRA_KEYS:
-                        keys.append(":" + alias + ":")
+            name = pick_name(item, style["slug"], used)
+            keys = pick_keys(item, name, used)
             used.add(name)
             used.update(key[1:-1] for key in keys)
-            by_group.setdefault(category, {})[name] = {
-                "group": category,
+            by_category.setdefault(item["category"], {})[name] = {
+                "group": item["category"],
                 "keys": keys,
-                "api": api,
-                "location": asset,
+                "api": style["api"],
+                "location": item["location"],
             }
-            count += 1
-        style_dir = packs_dir / slug
+        style_dir = packs_dir / style["slug"]
         style_dir.mkdir(parents=True, exist_ok=True)
-        for category, pack in sorted(by_group.items()):
+        count = 0
+        for category, pack in sorted(by_category.items()):
             file_name = safe_file_name(category) + ".pack.json"
-            path = style_dir / file_name
-            path.write_text(json.dumps(pack, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            (style_dir / file_name).write_text(
+                json.dumps(pack, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
+            )
             index.append(
                 {
-                    "name": pretty(slug) + " | " + category,
-                    "file": slug + "-" + file_name,
-                    "resource": "assets/emojiful/packs/" + slug + "/" + file_name,
+                    "name": pretty(style["slug"]) + " | " + category,
+                    "file": style["slug"] + "-" + file_name,
+                    "resource": "assets/emojiful/packs/" + style["slug"] + "/" + file_name,
                     "count": len(pack),
                 }
             )
-        print("%-10s %5d definitions in %d packs" % (slug, count, len(by_group)))
+            count += len(pack)
+        print("%-10s %5d definitions in %d packs" % (style["slug"], count, len(by_category)))
         total += count
 
     (packs_dir / "index.json").write_text(

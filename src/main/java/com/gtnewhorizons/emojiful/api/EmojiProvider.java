@@ -20,6 +20,8 @@ public final class EmojiProvider {
     public static final String GOOGLE = "google";
     public static final String TWITTER = "twitter";
     public static final String FACEBOOK = "facebook";
+    public static final String MESSENGER = "messenger";
+    public static final String NOTO = "noto";
     public static final String EMOJICDN = "emojicdn";
 
     private static final List<String> NAMES = Arrays.asList(
@@ -36,6 +38,8 @@ public final class EmojiProvider {
             GOOGLE,
             TWITTER,
             FACEBOOK,
+            MESSENGER,
+            NOTO,
             EMOJICDN);
 
     private EmojiProvider() {}
@@ -84,6 +88,12 @@ public final class EmojiProvider {
                     break;
                 case FACEBOOK:
                     emoji = new EmojiFromCdn(EmojiFromCdn.FACEBOOK, false, false);
+                    break;
+                case MESSENGER:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.MESSENGER, false, false);
+                    break;
+                case NOTO:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.NOTO, false, false, '_');
                     break;
                 case EMOJICDN:
                     emoji = new EmojiFromCdn(EmojiFromCdn.EMOJICDN, false, true);

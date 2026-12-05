@@ -6,7 +6,10 @@ import java.util.List;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiChat;
 import net.minecraft.client.gui.GuiSleepMP;
+import net.minecraft.client.settings.KeyBinding;
 import net.minecraftforge.client.event.GuiOpenEvent;
+
+import org.lwjgl.input.Keyboard;
 
 import com.cleanroommc.modularui.factory.ClientGUI;
 import com.gtnewhorizons.emojiful.client.EmojiMenuScreen;
@@ -16,6 +19,7 @@ import com.gtnewhorizons.emojiful.client.EmojifulSleepGui;
 import com.gtnewhorizons.emojiful.mixins.MixinGuiChat;
 import com.gtnewhorizons.emojiful.util.EmojiPacks;
 
+import cpw.mods.fml.client.registry.ClientRegistry;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import cpw.mods.fml.common.gameevent.TickEvent;
 import cpw.mods.fml.common.network.FMLNetworkEvent;
@@ -25,8 +29,17 @@ import cpw.mods.fml.relauncher.SideOnly;
 @SideOnly(Side.CLIENT)
 public class ClientHandler {
 
+    public static final KeyBinding OPEN_PACKS = new KeyBinding(
+            "key.emojiful.packs",
+            Keyboard.KEY_RSHIFT,
+            "key.categories.emojiful");
+
     private static boolean openMenuNextTick;
     private static boolean fetchingPacks;
+
+    public static void registerKeyBindings() {
+        ClientRegistry.registerKeyBinding(OPEN_PACKS);
+    }
 
     public static void openEmojiMenu() {
         openMenuNextTick = true;
@@ -77,7 +90,15 @@ public class ClientHandler {
 
     @SubscribeEvent
     public void onClientTick(TickEvent.ClientTickEvent event) {
-        if (event.phase != TickEvent.Phase.END || !openMenuNextTick) {
+        if (event.phase != TickEvent.Phase.END) {
+            return;
+        }
+        while (OPEN_PACKS.isPressed()) {
+            if (Minecraft.getMinecraft().currentScreen == null) {
+                openPackBrowser();
+            }
+        }
+        if (!openMenuNextTick) {
             return;
         }
         openMenuNextTick = false;

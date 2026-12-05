@@ -34,7 +34,7 @@
       "name": "Twemoji | People & Body",
       "file": "twemoji-people_body.pack.json",
       "resource": "assets/emojiful/packs/twemoji/people_body.pack.json",
-      "count": 353
+      "count": 2128
     },
     {
       "name": "Twemoji | Smileys & Emotion",
@@ -88,7 +88,7 @@
       "name": "Apple | People & Body",
       "file": "apple-people_body.pack.json",
       "resource": "assets/emojiful/packs/apple/people_body.pack.json",
-      "count": 385
+      "count": 2260
     },
     {
       "name": "Apple | Smileys & Emotion",
@@ -142,7 +142,7 @@
       "name": "Google | People & Body",
       "file": "google-people_body.pack.json",
       "resource": "assets/emojiful/packs/google/people_body.pack.json",
-      "count": 385
+      "count": 2260
     },
     {
       "name": "Google | Smileys & Emotion",
@@ -196,7 +196,7 @@
       "name": "Twitter | People & Body",
       "file": "twitter-people_body.pack.json",
       "resource": "assets/emojiful/packs/twitter/people_body.pack.json",
-      "count": 363
+      "count": 2148
     },
     {
       "name": "Twitter | Smileys & Emotion",
@@ -250,7 +250,7 @@
       "name": "Facebook | People & Body",
       "file": "facebook-people_body.pack.json",
       "resource": "assets/emojiful/packs/facebook/people_body.pack.json",
-      "count": 355
+      "count": 2140
     },
     {
       "name": "Facebook | Smileys & Emotion",
@@ -271,58 +271,166 @@
       "count": 218
     },
     {
+      "name": "Messenger | Activities",
+      "file": "messenger-activities.pack.json",
+      "resource": "assets/emojiful/packs/messenger/activities.pack.json",
+      "count": 45
+    },
+    {
+      "name": "Messenger | Animals & Nature",
+      "file": "messenger-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/messenger/animals_nature.pack.json",
+      "count": 83
+    },
+    {
+      "name": "Messenger | Flags",
+      "file": "messenger-flags.pack.json",
+      "resource": "assets/emojiful/packs/messenger/flags.pack.json",
+      "count": 258
+    },
+    {
+      "name": "Messenger | Food & Drink",
+      "file": "messenger-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/messenger/food_drink.pack.json",
+      "count": 61
+    },
+    {
+      "name": "Messenger | Objects",
+      "file": "messenger-objects.pack.json",
+      "resource": "assets/emojiful/packs/messenger/objects.pack.json",
+      "count": 143
+    },
+    {
+      "name": "Messenger | People & Body",
+      "file": "messenger-people_body.pack.json",
+      "resource": "assets/emojiful/packs/messenger/people_body.pack.json",
+      "count": 375
+    },
+    {
+      "name": "Messenger | Smileys & Emotion",
+      "file": "messenger-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/messenger/smileys_emotion.pack.json",
+      "count": 103
+    },
+    {
+      "name": "Messenger | Symbols",
+      "file": "messenger-symbols.pack.json",
+      "resource": "assets/emojiful/packs/messenger/symbols.pack.json",
+      "count": 168
+    },
+    {
+      "name": "Messenger | Travel & Places",
+      "file": "messenger-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/messenger/travel_places.pack.json",
+      "count": 146
+    },
+    {
       "name": "Openmoji | Activities",
       "file": "openmoji-activities.pack.json",
       "resource": "assets/emojiful/packs/openmoji/activities.pack.json",
-      "count": 78
+      "count": 85
     },
     {
       "name": "Openmoji | Animals & Nature",
       "file": "openmoji-animals_nature.pack.json",
       "resource": "assets/emojiful/packs/openmoji/animals_nature.pack.json",
-      "count": 148
+      "count": 153
     },
     {
       "name": "Openmoji | Flags",
       "file": "openmoji-flags.pack.json",
       "resource": "assets/emojiful/packs/openmoji/flags.pack.json",
-      "count": 268
+      "count": 269
     },
     {
       "name": "Openmoji | Food & Drink",
       "file": "openmoji-food_drink.pack.json",
       "resource": "assets/emojiful/packs/openmoji/food_drink.pack.json",
-      "count": 133
+      "count": 135
     },
     {
       "name": "Openmoji | Objects",
       "file": "openmoji-objects.pack.json",
       "resource": "assets/emojiful/packs/openmoji/objects.pack.json",
-      "count": 222
+      "count": 262
     },
     {
       "name": "Openmoji | People & Body",
       "file": "openmoji-people_body.pack.json",
       "resource": "assets/emojiful/packs/openmoji/people_body.pack.json",
-      "count": 373
+      "count": 2260
     },
     {
       "name": "Openmoji | Smileys & Emotion",
       "file": "openmoji-smileys_emotion.pack.json",
       "resource": "assets/emojiful/packs/openmoji/smileys_emotion.pack.json",
-      "count": 164
+      "count": 168
     },
     {
       "name": "Openmoji | Symbols",
       "file": "openmoji-symbols.pack.json",
       "resource": "assets/emojiful/packs/openmoji/symbols.pack.json",
-      "count": 182
+      "count": 223
     },
     {
       "name": "Openmoji | Travel & Places",
       "file": "openmoji-travel_places.pack.json",
       "resource": "assets/emojiful/packs/openmoji/travel_places.pack.json",
-      "count": 177
+      "count": 218
+    },
+    {
+      "name": "Noto | Activities",
+      "file": "noto-activities.pack.json",
+      "resource": "assets/emojiful/packs/noto/activities.pack.json",
+      "count": 85
+    },
+    {
+      "name": "Noto | Animals & Nature",
+      "file": "noto-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/noto/animals_nature.pack.json",
+      "count": 153
+    },
+    {
+      "name": "Noto | Flags",
+      "file": "noto-flags.pack.json",
+      "resource": "assets/emojiful/packs/noto/flags.pack.json",
+      "count": 8
+    },
+    {
+      "name": "Noto | Food & Drink",
+      "file": "noto-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/noto/food_drink.pack.json",
+      "count": 135
+    },
+    {
+      "name": "Noto | Objects",
+      "file": "noto-objects.pack.json",
+      "resource": "assets/emojiful/packs/noto/objects.pack.json",
+      "count": 262
+    },
+    {
+      "name": "Noto | People & Body",
+      "file": "noto-people_body.pack.json",
+      "resource": "assets/emojiful/packs/noto/people_body.pack.json",
+      "count": 2260
+    },
+    {
+      "name": "Noto | Smileys & Emotion",
+      "file": "noto-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/noto/smileys_emotion.pack.json",
+      "count": 168
+    },
+    {
+      "name": "Noto | Symbols",
+      "file": "noto-symbols.pack.json",
+      "resource": "assets/emojiful/packs/noto/symbols.pack.json",
+      "count": 223
+    },
+    {
+      "name": "Noto | Travel & Places",
+      "file": "noto-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/noto/travel_places.pack.json",
+      "count": 218
     }
   ]
 }
