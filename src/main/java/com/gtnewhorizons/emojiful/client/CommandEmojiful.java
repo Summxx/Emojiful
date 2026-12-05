@@ -1,6 +1,7 @@
 package com.gtnewhorizons.emojiful.client;
 
 import java.io.File;
+import java.util.List;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.command.CommandBase;
@@ -26,6 +27,11 @@ public class CommandEmojiful extends CommandBase {
     @Override
     public String getCommandUsage(ICommandSender sender) {
         return "/emojiful reload";
+    }
+
+    @Override
+    public List<String> addTabCompletionOptions(ICommandSender sender, String[] args) {
+        return args.length == 1 ? getListOfStringsMatchingLastWord(args, "reload") : null;
     }
 
     @Override
