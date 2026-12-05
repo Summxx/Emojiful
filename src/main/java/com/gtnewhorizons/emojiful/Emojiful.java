@@ -30,7 +30,7 @@ public class Emojiful {
     public void preInit(FMLPreInitializationEvent event) {
         EmojifulConfig.load(new Configuration(event.getSuggestedConfigurationFile()));
         NETWORK.registerMessage(PacketEmojiSync.Handler.class, PacketEmojiSync.class, 0, Side.CLIENT);
-        ServerEmojiHandler.load(new File(event.getModConfigurationDirectory(), "emojiful/emojis.json"));
+        ServerEmojiHandler.load(new File(event.getModConfigurationDirectory(), "emojiful"));
         FMLCommonHandler.instance().bus().register(new ServerEmojiHandler());
     }
 

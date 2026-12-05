@@ -12,12 +12,39 @@ public class EmojiDefinition {
 
     public String name;
     public String group;
+    public String category;
     public String shortcut;
     public String alias;
     public List<String> keys;
+    public List<String> strings;
     public String url;
     public String path;
     public String api;
+
+    /**
+     * Accepts the field names used by the original Emojiful so existing files keep working: "category" is another name
+     * for "group" and "strings" is another name for "keys".
+     */
+    public void normalize() {
+        if (isBlank(group) && !isBlank(category)) {
+            group = category.trim();
+        }
+        if (strings == null || strings.isEmpty()) {
+            return;
+        }
+        if (keys == null) {
+            keys = new ArrayList<>();
+        }
+        for (String value : strings) {
+            if (!isBlank(value) && !keys.contains(value)) {
+                keys.add(value);
+            }
+        }
+    }
+
+    private static boolean isBlank(String value) {
+        return value == null || value.trim().isEmpty();
+    }
 
     public List<String> resolveKeys() {
         Set<String> resolved = new LinkedHashSet<>();

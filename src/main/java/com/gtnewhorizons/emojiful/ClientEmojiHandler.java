@@ -81,6 +81,7 @@ public class ClientEmojiHandler {
             if (definition == null || definition.name == null) {
                 continue;
             }
+            definition.normalize();
             List<String> keys = definition.resolveKeys();
             if (keys.isEmpty()) {
                 Constants.LOG.warn("Skipping the emoji " + definition.name + ", it needs at least one key");
@@ -135,9 +136,12 @@ public class ClientEmojiHandler {
             }
         }
         EmojiCategory category = new EmojiCategory(name);
-        CATEGORIES.add(category);
         if (worldBased) {
+            // Categories coming from the server are shown first, like the original Emojiful does.
+            CATEGORIES.add(0, category);
             SERVER_CATEGORIES.add(category);
+        } else {
+            CATEGORIES.add(category);
         }
     }
 
