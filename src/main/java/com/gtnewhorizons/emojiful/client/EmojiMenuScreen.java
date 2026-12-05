@@ -1,0 +1,306 @@
+package com.gtnewhorizons.emojiful.client;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.entity.EntityClientPlayerMP;
+import net.minecraft.client.gui.ScaledResolution;
+import net.minecraft.client.resources.I18n;
+import net.minecraft.util.ResourceLocation;
+
+import com.cleanroommc.modularui.ModularUIConfig;
+import com.cleanroommc.modularui.api.drawable.IDrawable;
+import com.cleanroommc.modularui.api.drawable.IKey;
+import com.cleanroommc.modularui.drawable.Rectangle;
+import com.cleanroommc.modularui.drawable.UITexture;
+import com.cleanroommc.modularui.screen.CustomModularScreen;
+import com.cleanroommc.modularui.screen.ModularPanel;
+import com.cleanroommc.modularui.screen.viewport.GuiContext;
+import com.cleanroommc.modularui.screen.viewport.ModularGuiContext;
+import com.cleanroommc.modularui.theme.WidgetTheme;
+import com.cleanroommc.modularui.value.StringValue;
+import com.cleanroommc.modularui.widget.scroll.VerticalScrollData;
+import com.cleanroommc.modularui.widgets.ButtonWidget;
+import com.cleanroommc.modularui.widgets.TextWidget;
+import com.cleanroommc.modularui.widgets.layout.Flow;
+import com.cleanroommc.modularui.widgets.layout.Grid;
+import com.cleanroommc.modularui.widgets.textfield.TextFieldWidget;
+import com.gtnewhorizons.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.Constants;
+import com.gtnewhorizons.emojiful.api.Emoji;
+
+import cpw.mods.fml.relauncher.Side;
+import cpw.mods.fml.relauncher.SideOnly;
+
+@SideOnly(Side.CLIENT)
+public class EmojiMenuScreen extends CustomModularScreen {
+
+    private static final int PANEL_MARGIN = 20;
+    private static final int TOOLBAR_H = 16;
+    private static final int SIDEBAR_W = 110;
+    private static final int ROW_H = 12;
+    private static final int CELL = 18;
+    private static final int CELL_GAP = 2;
+
+    private static final int PANEL_FILL = 0xE0101010;
+    private static final int PANEL_BORDER = 0xFF5A5A5A;
+    private static final int SEPARATOR = 0xFF2A2A2A;
+    private static final int NAV_TITLE_FILL = 0xD0202020;
+    private static final int NAV_ROW_SELECTED = 0x20FFFFFF;
+    private static final int NAV_ROW_HOVER = 0x40FFFFFF;
+    private static final int CELL_FILL = 0x20FFFFFF;
+    private static final int CELL_HOVER = 0x40FFFFFF;
+    private static final int TEXT = 0xFFE8E8E8;
+    private static final int TEXT_MUTED = 0xFFAAAAAA;
+    private static final int ACCENT = 0xFF5EA8FF;
+
+    private final boolean previousDebugMode;
+
+    private List<EmojiButton> buttons;
+    private List<CategoryRow> rows;
+    private Grid grid;
+    private TextFieldWidget search;
+    private String query;
+    private String lastText;
+    private int selectedCategory;
+
+    public EmojiMenuScreen() {
+        super(Constants.MOD_ID);
+        this.previousDebugMode = ModularUIConfig.guiDebugMode;
+        ModularUIConfig.guiDebugMode = false;
+        useTheme("vanilla_dark");
+    }
+
+    @Override
+    public ModularPanel buildUI(ModularGuiContext context) {
+        this.buttons = new ArrayList<>();
+        this.rows = new ArrayList<>();
+        this.query = "";
+        this.lastText = "";
+
+        Minecraft minecraft = Minecraft.getMinecraft();
+        ScaledResolution resolution = new ScaledResolution(minecraft, minecraft.displayWidth, minecraft.displayHeight);
+        int panelW = Math.max(260, Math.min(540, resolution.getScaledWidth() - PANEL_MARGIN * 2));
+        int panelH = Math.max(170, Math.min(330, resolution.getScaledHeight() - PANEL_MARGIN * 2));
+
+        int contentX = SIDEBAR_W + 5;
+        int contentW = Math.max(64, panelW - contentX - 5);
+        int columns = Math.max(1, contentW / (CELL + CELL_GAP));
+        int searchTop = TOOLBAR_H + 3;
+        int searchH = 16;
+        int gridTop = searchTop + searchH + 3;
+        int gridH = Math.max(20, panelH - gridTop - 4);
+        int rowsTop = TOOLBAR_H * 2 + 2;
+
+        ModularPanel panel = ModularPanel.defaultPanel("emojiful_menu").size(panelW, panelH)
+                .background(new Rectangle().color(PANEL_FILL));
+        panel.child(bar(panelW, 1).top(0));
+        panel.child(bar(panelW, 1).bottom(0));
+        panel.child(bar(1, panelH).left(0));
+        panel.child(bar(1, panelH).right(0));
+        panel.child(bar(panelW - 2, 1).left(1).top(TOOLBAR_H));
+        panel.child(bar(1, panelH - rowsTop).left(SIDEBAR_W).top(rowsTop));
+        panel.child(bar(SIDEBAR_W, 1).left(1).top(TOOLBAR_H + TOOLBAR_H));
+
+        panel.child(IKey.lang("emojiful.menu.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        panel.child(
+                IKey.str(I18n.format("emojiful.menu.count", Constants.EMOJI_LIST.size())).asWidget().right(19)
+                        .top((TOOLBAR_H - 8) / 2).color(TEXT_MUTED));
+        panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
+
+        Flow navTitle = Flow.row().size(SIDEBAR_W, TOOLBAR_H).left(1).top(TOOLBAR_H + 1)
+                .background(new Rectangle().color(NAV_TITLE_FILL));
+        navTitle.child(IKey.lang("emojiful.menu.categories").asWidget().left(4).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        panel.child(navTitle);
+
+        Grid navList = new Grid().width(SIDEBAR_W - 1).height(panelH - rowsTop - 1)
+                .scrollable(new VerticalScrollData(true)).gridOf(1, this.buildRows());
+        panel.child(navList.left(1).top(rowsTop));
+
+        this.search = new TextFieldWidget();
+        this.search.value(new StringValue("")).hintText(I18n.format("emojiful.menu.search")).hintColor(TEXT_MUTED)
+                .setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop).size(contentW, searchH);
+
+        this.grid = new Grid().width(contentW).height(gridH).collapseDisabledChild()
+                .scrollable(new VerticalScrollData(true)).minElementMargin(CELL_GAP, CELL_GAP)
+                .gridOf(columns, this.buildCells());
+
+        panel.child(this.search);
+        panel.child(this.grid.left(contentX).top(gridTop));
+        this.updateRows();
+        this.applyFilter();
+        return panel;
+    }
+
+    @Override
+    public void onUpdate() {
+        super.onUpdate();
+        if (this.search == null) {
+            return;
+        }
+        String text = this.search.getText();
+        if (text == null) {
+            text = "";
+        }
+        if (!text.equals(this.lastText)) {
+            this.lastText = text;
+            this.query = text;
+            this.applyFilter();
+        }
+    }
+
+    @Override
+    public void onClose() {
+        ModularUIConfig.guiDebugMode = this.previousDebugMode;
+        super.onClose();
+    }
+
+    private static Flow bar(int width, int height) {
+        return Flow.row().size(width, height).background(new Rectangle().color(PANEL_BORDER));
+    }
+
+    private List<EmojiButton> buildCells() {
+        for (Emoji emoji : Constants.EMOJI_LIST) {
+            if (emoji.keys.isEmpty()) {
+                continue;
+            }
+            this.buttons.add(new EmojiButton(emoji));
+        }
+        return this.buttons;
+    }
+
+    private List<CategoryRow> buildRows() {
+        this.rows.add(new CategoryRow(this, 0, I18n.format("emojiful.menu.all")));
+        for (int i = 0; i < ClientEmojiHandler.CATEGORIES.size(); ++i) {
+            this.rows.add(new CategoryRow(this, i + 1, ClientEmojiHandler.CATEGORIES.get(i).name()));
+        }
+        return this.rows;
+    }
+
+    private void selectCategory(int index) {
+        if (this.selectedCategory == index) {
+            return;
+        }
+        this.selectedCategory = index;
+        this.updateRows();
+        this.applyFilter();
+    }
+
+    private void updateRows() {
+        for (CategoryRow row : this.rows) {
+            boolean selected = row.index == this.selectedCategory;
+            row.background(new Rectangle().color(selected ? NAV_ROW_SELECTED : 0x00000000));
+            row.hoverBackground(new Rectangle().color(NAV_ROW_HOVER));
+            row.label.color(selected ? ACCENT : TEXT);
+        }
+    }
+
+    private void applyFilter() {
+        if (this.grid == null || this.buttons == null) {
+            return;
+        }
+        String search = this.query == null ? "" : this.query.toLowerCase(Locale.ROOT).trim();
+        String category = this.selectedCategory == 0 ? null
+                : ClientEmojiHandler.CATEGORIES.get(this.selectedCategory - 1).name();
+        for (EmojiButton button : this.buttons) {
+            boolean visible = (category == null || category.equals(button.emoji.group)) && button.matches(search);
+            button.setEnabled(visible);
+        }
+        this.grid.scheduleResize();
+    }
+
+    private static void sendEmoji(String key) {
+        EntityClientPlayerMP player = Minecraft.getMinecraft().thePlayer;
+        if (player == null) {
+            return;
+        }
+        player.sendChatMessage(key);
+    }
+
+    private static String fit(String text, int width) {
+        Minecraft minecraft = Minecraft.getMinecraft();
+        String trimmed = minecraft.fontRenderer.trimStringToWidth(text, width);
+        return trimmed.length() == text.length() ? trimmed
+                : minecraft.fontRenderer.trimStringToWidth(text, width - 6) + "..";
+    }
+
+    private static final class CategoryRow extends ButtonWidget<CategoryRow> {
+
+        private final int index;
+        private final TextWidget<?> label;
+
+        private CategoryRow(EmojiMenuScreen screen, int index, String name) {
+            this.index = index;
+            this.label = IKey.str(fit(name, SIDEBAR_W - 12)).asWidget();
+            size(SIDEBAR_W - 1, ROW_H);
+            background(new Rectangle().color(0x00000000));
+            hoverBackground(new Rectangle().color(NAV_ROW_HOVER));
+            addTooltipLine(name);
+            child(this.label.left(4).top(2));
+            onMouseTapped(mouseButton -> {
+                screen.selectCategory(this.index);
+                return true;
+            });
+        }
+    }
+
+    private static final class EmojiButton extends ButtonWidget<EmojiButton> {
+
+        private final Emoji emoji;
+        private final String searchText;
+
+        private EmojiButton(Emoji emoji) {
+            this.emoji = emoji;
+            String key = emoji.getShorterString();
+            StringBuilder text = new StringBuilder(emoji.name == null ? "" : emoji.name.toLowerCase(Locale.ROOT));
+            for (String candidate : emoji.keys) {
+                text.append(' ').append(candidate.toLowerCase(Locale.ROOT));
+            }
+            this.searchText = text.toString();
+            size(CELL);
+            background(new Rectangle().color(CELL_FILL));
+            hoverBackground(new Rectangle().color(CELL_HOVER));
+            overlay(new EmojiIcon(emoji));
+            addTooltipLine(key);
+            onMouseTapped(mouseButton -> {
+                sendEmoji(key);
+                return true;
+            });
+        }
+
+        private boolean matches(String query) {
+            return query.isEmpty() || this.searchText.contains(query);
+        }
+    }
+
+    private static final class EmojiIcon implements IDrawable {
+
+        private final Emoji emoji;
+        private ResourceLocation location;
+        private UITexture texture;
+
+        private EmojiIcon(Emoji emoji) {
+            this.emoji = emoji;
+        }
+
+        @Override
+        public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
+            UITexture current = this.texture();
+            if (current == null) {
+                return;
+            }
+            current.draw(x + 1, y + 1, width - 2, height - 2);
+        }
+
+        private UITexture texture() {
+            ResourceLocation current = this.emoji.getResourceLocationForBinding();
+            if (this.texture == null || !current.equals(this.location)) {
+                this.location = current;
+                this.texture = UITexture.builder().location(current).fullImage().nonOpaque().build();
+            }
+            return this.texture;
+        }
+    }
+}
