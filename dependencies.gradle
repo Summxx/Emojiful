@@ -1,22 +1,22 @@
 // Add your dependencies here
 
 dependencies {
-    api("com.github.GTNewHorizons:GTNHLib:0.11.46:dev")
+    api("com.github.GTNewHorizons:GTNHLib:0.12.14:dev")
     api("com.github.GTNewHorizons:NewHorizonsCoreMod:2.9.51:dev")
 
-    compileOnly("com.github.GTNewHorizons:lwjgl3ify:3.0.25:api") {
+    compileOnly("com.github.GTNewHorizons:lwjgl3ify:3.1.1:api") {
         transitive = false
     }
-    compileOnly("com.github.GTNewHorizons:Angelica:2.2.46:api") {
+    compileOnly("com.github.GTNewHorizons:Angelica:2.2.50:api") {
         transitive = false
     }
 
     shadowImplementation('com.esotericsoftware.yamlbeans:yamlbeans:1.15')
 
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:lwjgl3ify:3.0.25:dev") {
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:lwjgl3ify:3.1.1:dev") {
         transitive = false
     }
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.46:dev") {
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.50:dev") {
         transitive = false
     }
 }
