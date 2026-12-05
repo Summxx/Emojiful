@@ -20,6 +20,8 @@ public class ProfanityFilter {
     static int largestWordLength = 0;
 
     public static void loadConfigs() {
+        words.clear();
+        largestWordLength = 0;
         try (BufferedReader reader = new BufferedReader(
                 new InputStreamReader(
                         new URL(
@@ -77,7 +79,7 @@ public class ProfanityFilter {
                             }
                         }
                         if (!ignore) {
-                            badWords.add(input.substring(start, start + offset));
+                            badWords.add(word.substring(start, start + offset));
                         }
                     }
                 }
