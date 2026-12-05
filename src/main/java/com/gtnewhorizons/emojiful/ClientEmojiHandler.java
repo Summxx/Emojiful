@@ -25,6 +25,7 @@ public class ClientEmojiHandler {
     public static final List<Emoji> SERVER_EMOJIS = new ArrayList<>();
 
     private static final List<EmojiCategory> SERVER_CATEGORIES = new ArrayList<>();
+    private static List<EmojiDefinition> SERVER_DEFINITIONS = new ArrayList<>();
     private static final ResourceLocation DEFINITIONS = new ResourceLocation(Constants.MOD_ID, "emojis.json");
 
     public static void setup() {
@@ -63,6 +64,7 @@ public class ClientEmojiHandler {
 
     public static void addServerEmojis(List<EmojiDefinition> definitions) {
         removeServerEmojis();
+        SERVER_DEFINITIONS = new ArrayList<>(definitions);
         addDefinitions(definitions.toArray(new EmojiDefinition[0]), true);
         indexEmojis();
         Constants.LOG.info("Loaded " + SERVER_EMOJIS.size() + " emojis from the server");
@@ -70,7 +72,41 @@ public class ClientEmojiHandler {
 
     public static void clearServerEmojis() {
         removeServerEmojis();
+        SERVER_DEFINITIONS = new ArrayList<>();
         indexEmojis();
+    }
+
+    /**
+     * Drops every loaded emoji and reads the resource packs again. The definitions synced from the server are applied
+     * again as well, so no reconnect is needed.
+     */
+    public static void reload() {
+        reload(null);
+    }
+
+    /**
+     * @param serverDefinitions definitions to apply as the server ones, null reuses the ones already synced
+     */
+    public static void reload(List<EmojiDefinition> serverDefinitions) {
+        resetEmojis();
+        if (EmojifulConfig.getProfanityFilter()) {
+            ProfanityFilter.loadConfigs();
+        }
+        List<EmojiDefinition> definitions = serverDefinitions == null ? SERVER_DEFINITIONS : serverDefinitions;
+        loadFromResourcePacks();
+        if (definitions.isEmpty()) {
+            indexEmojis();
+            return;
+        }
+        addServerEmojis(definitions);
+    }
+
+    private static void resetEmojis() {
+        Constants.EMOJI_LIST.clear();
+        Constants.EMOJI_MAP.clear();
+        CATEGORIES.clear();
+        SERVER_EMOJIS.clear();
+        SERVER_CATEGORIES.clear();
     }
 
     private static void addDefinitions(EmojiDefinition[] definitions, boolean worldBased) {

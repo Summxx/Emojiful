@@ -73,6 +73,13 @@ public class ServerEmojiHandler {
         }
     }
 
+    /**
+     * @return the emojis read from the last load, so the client can apply them without waiting for a reconnect
+     */
+    public static List<EmojiDefinition> getDefinitions() {
+        return new ArrayList<>(DEFINITIONS);
+    }
+
     @SubscribeEvent
     public void onPlayerLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (!EmojifulConfig.loadDatapack() || DEFINITIONS.isEmpty() || !(event.player instanceof EntityPlayerMP)) {
