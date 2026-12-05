@@ -15,6 +15,7 @@ import com.google.gson.JsonElement;
 import com.gtnewhorizons.emojiful.api.Emoji;
 import com.gtnewhorizons.emojiful.api.EmojiCategory;
 import com.gtnewhorizons.emojiful.api.EmojiFromTwitmoji;
+import com.gtnewhorizons.emojiful.render.EmojiRenderer;
 import com.gtnewhorizons.emojiful.util.EmojifulUtil;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 
@@ -55,6 +56,7 @@ public class ClientEmojiHandler {
                 ++lineAmount;
             }
         }
+        EmojiRenderer.rebuildIndex();
     }
 
     private static void preInitEmojis() {
