@@ -111,11 +111,10 @@ public class EmojiMenuScreen extends CustomModularScreen {
         panel.child(bar(1, panelH - rowsTop).left(SIDEBAR_W).top(rowsTop));
         panel.child(bar(SIDEBAR_W, 1).left(1).top(TOOLBAR_H + TOOLBAR_H));
 
-        panel.child(IKey.lang("emojiful.menu.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
-        panel.child(new Tab(I18n.format("emojiful.menu.title"), true, null).left(48).top(2).size(40, 12));
+        panel.child(new Tab(I18n.format("emojiful.menu.title"), true, null).left(6).top(2).size(46, 12));
         panel.child(
-                new Tab(I18n.format("emojiful.menu.online"), false, () -> ClientHandler.openPackBrowser()).left(90)
-                        .top(2).size(40, 12));
+                new Tab(I18n.format("emojiful.menu.online"), false, () -> ClientHandler.openPackBrowser()).left(54)
+                        .top(2).size(44, 12));
         panel.child(Flow.row().size(110, 10).right(19).top((TOOLBAR_H - 10) / 2).overlay(new CountLabel()));
         panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
 
