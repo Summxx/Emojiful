@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Credits
+
+Emojiful was originally created by HRZN for Innovative Online Industries
+(https://github.com/InnovativeOnlineIndustries/Emojiful) and is licensed under
+the MIT License reproduced above.
+
+This fork, Emojiful-NH, is maintained by GTNewHorizons for Minecraft 1.20.1 on
+Forge. It keeps the original MIT License and credits the upstream authors.
