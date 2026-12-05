@@ -240,10 +240,7 @@ public class EmojifulChatGui extends GuiChat {
                 int y = this.gridTop + row * CELL;
                 if (mouseX >= x && mouseX < x + CELL && mouseY >= y && mouseY < y + CELL) {
                     drawRect(x, y, x + CELL, y + CELL, 0x60FFFFFF);
-                    this.func_146283_a(
-                            Collections.singletonList(this.visible.get(index).getShorterString()),
-                            mouseX,
-                            mouseY);
+                    this.func_146283_a(this.tooltip(this.visible.get(index)), mouseX, mouseY);
                 }
                 EmojiRenderer.drawEmoji(this.visible.get(index), x + 2, y + 2, false);
             }
@@ -314,12 +311,26 @@ public class EmojifulChatGui extends GuiChat {
         if (emoji.name != null && emoji.name.toLowerCase(Locale.ROOT).contains(query)) {
             return true;
         }
-        for (String string : emoji.strings) {
-            if (string.toLowerCase(Locale.ROOT).contains(query)) {
+        for (String key : emoji.keys) {
+            if (key.toLowerCase(Locale.ROOT).contains(query)) {
                 return true;
             }
         }
         return false;
+    }
+
+    private List<String> tooltip(Emoji emoji) {
+        List<String> lines = new ArrayList<>();
+        if (emoji.name != null) {
+            lines.add(emoji.name);
+        }
+        for (String key : emoji.keys) {
+            if (lines.size() > 5) {
+                break;
+            }
+            lines.add(key);
+        }
+        return lines;
     }
 
     private void updateSuggestions() {

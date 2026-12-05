@@ -8,6 +8,7 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.FontRenderer;
@@ -22,40 +23,39 @@ import com.gtnewhorizons.emojiful.api.Emoji;
 public class EmojiRenderer {
 
     public static final int EMOJI_SIZE = 9;
-    private static final Pattern TOKEN = Pattern.compile(":[a-zA-Z0-9_+\\-]+:");
+
     private static final Map<String, Emoji> EMOJIS = new HashMap<>();
+    private static Pattern keys;
 
     public static void rebuildIndex() {
         EMOJIS.clear();
         for (Emoji emoji : Constants.EMOJI_LIST) {
-            for (String string : emoji.strings) {
-                EMOJIS.put(string.toLowerCase(Locale.ROOT), emoji);
+            for (String key : emoji.keys) {
+                EMOJIS.put(key.toLowerCase(Locale.ROOT), emoji);
             }
         }
+        if (EMOJIS.isEmpty()) {
+            keys = null;
+            return;
+        }
+        List<String> sorted = new ArrayList<>(EMOJIS.keySet());
+        sorted.sort((first, second) -> Integer.compare(second.length(), first.length()));
+        keys = Pattern.compile(
+                sorted.stream().map(Pattern::quote).collect(Collectors.joining("|")),
+                Pattern.CASE_INSENSITIVE);
     }
 
     public static boolean hasEmoji(String text) {
-        if (text == null || text.indexOf(':') < 0) {
-            return false;
-        }
-        Matcher matcher = TOKEN.matcher(text);
-        while (matcher.find()) {
-            if (EMOJIS.containsKey(matcher.group().toLowerCase(Locale.ROOT))) {
-                return true;
-            }
-        }
-        return false;
+        return keys != null && text != null && keys.matcher(text).find();
     }
 
     public static int[] nextMatch(String text, int from) {
-        Matcher matcher = TOKEN.matcher(text);
-        if (!matcher.find(from)) {
+        if (keys == null || text == null) {
             return null;
         }
-        while (!EMOJIS.containsKey(matcher.group().toLowerCase(Locale.ROOT))) {
-            if (!matcher.find(matcher.start() + 1)) {
-                return null;
-            }
+        Matcher matcher = keys.matcher(text);
+        if (!matcher.find(from)) {
+            return null;
         }
         return new int[] { matcher.start(), matcher.end() };
     }
