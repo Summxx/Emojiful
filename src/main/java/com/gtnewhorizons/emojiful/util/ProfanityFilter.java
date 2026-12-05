@@ -37,6 +37,16 @@ public class ProfanityFilter {
      * @param refresh true to download the word list again, false to use the cached copy when there is one
      */
     public static void loadConfigs(boolean refresh) {
+        File custom = getConfiguredFile();
+        if (custom != null) {
+            if (custom.isFile()) {
+                parse(custom);
+            } else {
+                Constants.LOG.warn(
+                        "The profanity word list set in the config does not exist at " + custom.getAbsolutePath());
+            }
+            return;
+        }
         File cache = getCacheFile();
         if (!EmojifulConfig.downloadWordList()) {
             if (cache.isFile()) {
@@ -61,6 +71,15 @@ public class ProfanityFilter {
             return;
         }
         Constants.LOG.warn("No profanity word list available, the filter stays inactive");
+    }
+
+    private static File getConfiguredFile() {
+        String configured = EmojifulConfig.getWordListPath();
+        if (configured == null || configured.trim().isEmpty()) {
+            return null;
+        }
+        File file = new File(configured.trim());
+        return file.isAbsolute() ? file : new File(Loader.instance().getConfigDir(), configured.trim());
     }
 
     private static File getCacheFile() {

@@ -16,6 +16,7 @@ public class EmojifulConfig {
     private static boolean loadGifEmojis = true;
     private static boolean profanityFilter = false;
     private static boolean profanityFilterDownload = true;
+    private static String profanityFilterFile = "";
     private static String profanityFilterReplacement = ":swear:";
 
     public static void load(Configuration config) {
@@ -51,6 +52,12 @@ public class EmojifulConfig {
                 true,
                 "Download the word list from the internet. Disable it to only use config/emojiful/profanity.csv, "
                         + "then the mod makes no network call for the filter");
+        profanityFilterFile = config.getString(
+                "file",
+                CATEGORY_PROFANITY_FILTER,
+                "",
+                "Path to a local word list, relative paths are resolved against the config folder, for example "
+                        + "emojiful/words.txt. When this file is set it is used instead of the downloaded list");
         profanityFilterReplacement = config.getString(
                 "replacement",
                 CATEGORY_PROFANITY_FILTER,
@@ -71,6 +78,10 @@ public class EmojifulConfig {
 
     public static boolean downloadWordList() {
         return profanityFilterDownload;
+    }
+
+    public static String getWordListPath() {
+        return profanityFilterFile;
     }
 
     public static boolean loadGifEmojis() {
