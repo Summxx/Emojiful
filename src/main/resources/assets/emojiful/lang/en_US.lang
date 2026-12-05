@@ -13,3 +13,7 @@ emojiful.menu.packs.installed=installed
 emojiful.menu.packs.downloading=Downloading %s..
 emojiful.menu.packs.done=Installed %s
 emojiful.menu.packs.failed=Download failed: %s
+emojiful.loading.title=Loading emojis
+emojiful.loading.count=%s / %s
+emojiful.loading.status=Now: %s
+emojiful.loading.skip=Skip

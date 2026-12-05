@@ -130,6 +130,25 @@ public class Emoji {
         return source != null && (source.startsWith("http://") || source.startsWith("https://"));
     }
 
+    /**
+     * @return true when the image of this emoji is not on disk yet and has to be downloaded
+     */
+    public boolean needsDownload() {
+        if (!isRemote() || name == null) {
+            return false;
+        }
+        // A plain file check, the cache path is resolved again only when the image is really downloaded.
+        File directory = cacheDirectory == null ? EmojiCache.globalDirectory() : cacheDirectory;
+        return !new File(directory, EmojiCache.safeFileName(name) + ".png").isFile();
+    }
+
+    public void downloadToCache() throws IOException {
+        File cache = EmojiCache.resolve(cacheDirectory, name);
+        if (!cache.isFile()) {
+            download(cache);
+        }
+    }
+
     public String getShorterString() {
         if (keys.isEmpty()) {
             return name == null ? "" : ":" + name + ":";
