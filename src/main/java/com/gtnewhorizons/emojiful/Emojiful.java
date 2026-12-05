@@ -1,5 +1,6 @@
 package com.gtnewhorizons.emojiful;
 
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Configuration;
 
 import cpw.mods.fml.common.Mod;
@@ -24,6 +25,7 @@ public class Emojiful {
     @EventHandler
     @SideOnly(Side.CLIENT)
     public void init(FMLInitializationEvent event) {
+        MinecraftForge.EVENT_BUS.register(new ClientHandler());
         ClientEmojiHandler.setup();
     }
 }
