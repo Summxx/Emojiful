@@ -29,6 +29,8 @@ public class ProfanityFilter {
 
     static int largestWordLength = 0;
 
+    private static String source = "unavailable";
+
     public static void loadConfigs() {
         loadConfigs(false);
     }
@@ -40,8 +42,9 @@ public class ProfanityFilter {
         File custom = getConfiguredFile();
         if (custom != null) {
             if (custom.isFile()) {
-                parse(custom);
+                parse(custom, "local file");
             } else {
+                clear("local file missing");
                 Constants.LOG.warn(
                         "The profanity word list set in the config does not exist at " + custom.getAbsolutePath());
             }
@@ -50,27 +53,48 @@ public class ProfanityFilter {
         File cache = getCacheFile();
         if (!EmojifulConfig.downloadWordList()) {
             if (cache.isFile()) {
-                parse(cache);
+                parse(cache, "cached list");
             } else {
+                clear("no word list available");
                 Constants.LOG.info(
                         "The word list download is disabled and there is no cached copy at " + cache.getAbsolutePath());
             }
             return;
         }
         if (!refresh && cache.isFile()) {
-            parse(cache);
+            parse(cache, "cached list");
             return;
         }
         if (download(cache)) {
-            parse(cache);
+            parse(cache, "downloaded list");
             return;
         }
         if (cache.isFile()) {
             Constants.LOG.warn("Could not refresh the profanity word list, using the cached copy");
-            parse(cache);
+            parse(cache, "cached list");
             return;
         }
+        clear("no word list available");
         Constants.LOG.warn("No profanity word list available, the filter stays inactive");
+    }
+
+    /**
+     * @return a short description of the loaded word list, for the startup log
+     */
+    public static String describe() {
+        if (!EmojifulConfig.getProfanityFilter()) {
+            return "disabled";
+        }
+        if (words.isEmpty()) {
+            return source;
+        }
+        return words.size() + " words from " + source;
+    }
+
+    private static void clear(String reason) {
+        words.clear();
+        largestWordLength = 0;
+        source = reason;
     }
 
     private static File getConfiguredFile() {
@@ -114,9 +138,8 @@ public class ProfanityFilter {
         }
     }
 
-    private static void parse(File file) {
-        words.clear();
-        largestWordLength = 0;
+    private static void parse(File file, String label) {
+        clear(label);
         try (BufferedReader reader = new BufferedReader(
                 new InputStreamReader(new FileInputStream(file), StandardCharsets.UTF_8))) {
             String line;

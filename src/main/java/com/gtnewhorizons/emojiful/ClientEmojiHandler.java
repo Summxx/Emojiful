@@ -26,6 +26,7 @@ public class ClientEmojiHandler {
 
     private static final List<EmojiCategory> SERVER_CATEGORIES = new ArrayList<>();
     private static List<EmojiDefinition> SERVER_DEFINITIONS = new ArrayList<>();
+    private static int RESOURCEPACK_COUNT;
     private static final ResourceLocation DEFINITIONS = new ResourceLocation(Constants.MOD_ID, "emojis.json");
 
     public static void setup() {
@@ -34,6 +35,7 @@ public class ClientEmojiHandler {
         }
         loadFromResourcePacks();
         indexEmojis();
+        logSummary();
     }
 
     public static void indexEmojis() {
@@ -59,7 +61,8 @@ public class ClientEmojiHandler {
                             + "/emojis.json to a resource pack to create emojis");
             return;
         }
-        Constants.LOG.info("Loaded " + (Constants.EMOJI_LIST.size() - loaded) + " emojis from resource packs");
+        RESOURCEPACK_COUNT = Constants.EMOJI_LIST.size() - loaded;
+        Constants.LOG.info("Loaded " + RESOURCEPACK_COUNT + " emojis from resource packs");
     }
 
     public static void addServerEmojis(List<EmojiDefinition> definitions) {
@@ -96,9 +99,10 @@ public class ClientEmojiHandler {
         loadFromResourcePacks();
         if (definitions.isEmpty()) {
             indexEmojis();
-            return;
+        } else {
+            addServerEmojis(definitions);
         }
-        addServerEmojis(definitions);
+        logSummary();
     }
 
     private static void resetEmojis() {
@@ -107,6 +111,17 @@ public class ClientEmojiHandler {
         CATEGORIES.clear();
         SERVER_EMOJIS.clear();
         SERVER_CATEGORIES.clear();
+        RESOURCEPACK_COUNT = 0;
+    }
+
+    private static void logSummary() {
+        Constants.LOG.info(
+                "Emojiful loaded {} emojis in {} categories; resource packs: {}, server: {}, profanity filter: {}",
+                Constants.EMOJI_LIST.size(),
+                CATEGORIES.size(),
+                EmojifulConfig.loadResourcepack() ? RESOURCEPACK_COUNT + " emojis" : "disabled",
+                EmojifulConfig.loadDatapack() ? SERVER_EMOJIS.size() + " emojis" : "disabled",
+                ProfanityFilter.describe());
     }
 
     private static void addDefinitions(EmojiDefinition[] definitions, boolean worldBased) {
