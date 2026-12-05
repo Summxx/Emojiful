@@ -34,8 +34,13 @@ public class ClientHandler {
             Keyboard.KEY_RSHIFT,
             "key.categories.emojiful");
 
+    private static final int REOPEN_NONE = 0;
+    private static final int REOPEN_MENU = 1;
+    private static final int REOPEN_PACKS = 2;
+
     private static boolean openMenuNextTick;
     private static boolean fetchingPacks;
+    private static int reopenNextTick = REOPEN_NONE;
 
     public static void registerKeyBindings() {
         ClientRegistry.registerKeyBinding(OPEN_PACKS);
@@ -43,6 +48,17 @@ public class ClientHandler {
 
     public static void openEmojiMenu() {
         openMenuNextTick = true;
+    }
+
+    /**
+     * Rebuilds a screen with the current gui size, called when the window was resized while it was open.
+     */
+    public static void reopenEmojiMenu() {
+        reopenNextTick = REOPEN_MENU;
+    }
+
+    public static void reopenPackBrowser() {
+        reopenNextTick = REOPEN_PACKS;
     }
 
     /**
@@ -97,6 +113,16 @@ public class ClientHandler {
             if (Minecraft.getMinecraft().currentScreen == null) {
                 openPackBrowser();
             }
+        }
+        if (reopenNextTick != REOPEN_NONE) {
+            int target = reopenNextTick;
+            reopenNextTick = REOPEN_NONE;
+            if (target == REOPEN_MENU) {
+                ClientGUI.open(new EmojiMenuScreen());
+            } else {
+                openPackBrowser();
+            }
+            return;
         }
         if (!openMenuNextTick) {
             return;

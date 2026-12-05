@@ -63,10 +63,25 @@ public class EmojiPackScreen extends ModularScreen {
     private static final int ACCENT = 0xFF5EA8FF;
     private static final int TAB_ACTIVE = 0xFF2A2A2A;
 
+    private int builtWidth;
+    private int builtHeight;
+
     public EmojiPackScreen(List<EmojiPacks.Pack> packs, String error) {
         super(Constants.MOD_ID, context -> buildPanel(packs, error));
         useTheme("vanilla_dark");
+        Minecraft minecraft = Minecraft.getMinecraft();
+        ScaledResolution resolution = new ScaledResolution(minecraft, minecraft.displayWidth, minecraft.displayHeight);
+        this.builtWidth = resolution.getScaledWidth();
+        this.builtHeight = resolution.getScaledHeight();
         EmojiScreens.enter();
+    }
+
+    @Override
+    public void onResize(int width, int height) {
+        super.onResize(width, height);
+        if (width != this.builtWidth || height != this.builtHeight) {
+            ClientHandler.reopenPackBrowser();
+        }
     }
 
     @Override
@@ -125,8 +140,9 @@ public class EmojiPackScreen extends ModularScreen {
                 browser.setQuery(getText());
             }
         };
-        search.value(new StringValue("")).hintText(I18n.format("emojiful.menu.packs.search")).hintColor(TEXT_MUTED)
-                .setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop).size(contentW, searchH);
+        search.value(new StringValue(rememberedQuery())).hintText(I18n.format("emojiful.menu.packs.search"))
+                .hintColor(TEXT_MUTED).setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop)
+                .size(contentW, searchH);
 
         browser.grid = new Grid().width(contentW).height(gridH).collapseDisabledChild()
                 .scrollable(new VerticalScrollData(true)).gridOf(1, browser.buildRows(contentW));
@@ -137,6 +153,10 @@ public class EmojiPackScreen extends ModularScreen {
         panel.child(Flow.row().size(contentW, 10).left(contentX).bottom(3).overlay(new StatusLine(browser)));
         browser.applyFilter();
         return panel;
+    }
+
+    private static String rememberedQuery() {
+        return Browser.rememberedQuery == null ? "" : Browser.rememberedQuery;
     }
 
     private static Flow bar(int width, int height) {
@@ -160,9 +180,12 @@ public class EmojiPackScreen extends ModularScreen {
         private final List<PackRow> rows = new ArrayList<>();
         private final List<StyleRow> styleRows = new ArrayList<>();
 
+        private static String rememberedStyle;
+        private static String rememberedQuery = "";
+
         private Grid grid;
         private String selectedStyle;
-        private String query = "";
+        private String query;
 
         private volatile String status;
         private volatile boolean failed;
@@ -184,6 +207,8 @@ public class EmojiPackScreen extends ModularScreen {
                 entries.add(new Entry(style, label, pack));
             }
             styles.addAll(styleNames.keySet());
+            this.selectedStyle = rememberedStyle != null && styles.contains(rememberedStyle) ? rememberedStyle : null;
+            this.query = rememberedQuery == null ? "" : rememberedQuery;
             if (error != null) {
                 this.status = error;
                 this.failed = true;
@@ -210,6 +235,7 @@ public class EmojiPackScreen extends ModularScreen {
 
         private void selectStyle(String style) {
             this.selectedStyle = style;
+            rememberedStyle = style;
             refreshStyleRows();
             applyFilter();
         }
@@ -225,6 +251,7 @@ public class EmojiPackScreen extends ModularScreen {
         }
 
         private void setQuery(String text) {
+            rememberedQuery = text == null ? "" : text;
             this.query = text == null ? "" : text.toLowerCase(Locale.ROOT).trim();
             applyFilter();
         }

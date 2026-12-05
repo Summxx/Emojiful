@@ -73,6 +73,11 @@ public class EmojiMenuScreen extends CustomModularScreen {
     private int selectedCategory;
     private volatile int shownCount;
     private volatile int matchedCount;
+    private int builtWidth;
+    private int builtHeight;
+
+    private static String rememberedQuery = "";
+    private static int rememberedCategory;
 
     public EmojiMenuScreen() {
         super(Constants.MOD_ID);
@@ -84,17 +89,20 @@ public class EmojiMenuScreen extends CustomModularScreen {
     public ModularPanel buildUI(ModularGuiContext context) {
         this.buttons = new ArrayList<>();
         this.rows = new ArrayList<>();
-        this.query = "";
-        this.lastText = "";
+        this.query = rememberedQuery == null ? "" : rememberedQuery;
+        this.lastText = this.query;
+        this.selectedCategory = rememberedCategory;
 
         Minecraft minecraft = Minecraft.getMinecraft();
         ScaledResolution resolution = new ScaledResolution(minecraft, minecraft.displayWidth, minecraft.displayHeight);
+        this.builtWidth = resolution.getScaledWidth();
+        this.builtHeight = resolution.getScaledHeight();
         int panelW = Math.max(260, Math.min(540, resolution.getScaledWidth() - PANEL_MARGIN * 2));
         int panelH = Math.max(170, Math.min(330, resolution.getScaledHeight() - PANEL_MARGIN * 2));
 
         int contentX = SIDEBAR_W + 5;
         int contentW = Math.max(64, panelW - contentX - 5);
-        int columns = Math.max(1, contentW / (CELL + CELL_GAP));
+        int columns = Math.max(1, contentW / (CELL + CELL_GAP * 2));
         int searchTop = TOOLBAR_H + 3;
         int searchH = 16;
         int gridTop = searchTop + searchH + 3;
@@ -128,8 +136,9 @@ public class EmojiMenuScreen extends CustomModularScreen {
         panel.child(navList.left(1).top(rowsTop));
 
         this.search = new TextFieldWidget();
-        this.search.value(new StringValue("")).hintText(I18n.format("emojiful.menu.search")).hintColor(TEXT_MUTED)
-                .setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop).size(contentW, searchH);
+        this.search.value(new StringValue(this.query)).hintText(I18n.format("emojiful.menu.search"))
+                .hintColor(TEXT_MUTED).setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop)
+                .size(contentW, searchH);
 
         this.grid = new Grid().width(contentW).height(gridH).collapseDisabledChild()
                 .scrollable(new VerticalScrollData(true)).minElementMargin(CELL_GAP, CELL_GAP)
@@ -137,9 +146,20 @@ public class EmojiMenuScreen extends CustomModularScreen {
 
         panel.child(this.search);
         panel.child(this.grid.left(contentX).top(gridTop));
+        if (this.selectedCategory >= this.rows.size()) {
+            this.selectedCategory = 0;
+        }
         this.updateRows();
         this.applyFilter();
         return panel;
+    }
+
+    @Override
+    public void onResize(int width, int height) {
+        super.onResize(width, height);
+        if (width != this.builtWidth || height != this.builtHeight) {
+            ClientHandler.reopenEmojiMenu();
+        }
     }
 
     @Override
@@ -193,6 +213,7 @@ public class EmojiMenuScreen extends CustomModularScreen {
             return;
         }
         this.selectedCategory = index;
+        rememberedCategory = index;
         this.updateRows();
         this.applyFilter();
     }
@@ -218,6 +239,7 @@ public class EmojiMenuScreen extends CustomModularScreen {
         if (this.grid == null || this.buttons == null) {
             return;
         }
+        rememberedQuery = this.query == null ? "" : this.query;
         String search = this.query == null ? "" : this.query.toLowerCase(Locale.ROOT).trim();
         String category = this.selectedCategory > ROW_FAVORITES
                 ? ClientEmojiHandler.CATEGORIES.get(this.selectedCategory - 2).name()
