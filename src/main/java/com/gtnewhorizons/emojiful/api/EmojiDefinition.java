@@ -20,6 +20,8 @@ public class EmojiDefinition {
     public String url;
     public String path;
     public String api;
+    public String location;
+    public boolean animated;
 
     /**
      * Accepts the field names used by the original Emojiful so existing files keep working: "category" is another name
@@ -69,6 +71,8 @@ public class EmojiDefinition {
         write(buf, url);
         write(buf, path);
         write(buf, api);
+        write(buf, location);
+        buf.writeBoolean(animated);
         buf.writeInt(keys == null ? 0 : keys.size());
         if (keys != null) {
             for (String key : keys) {
@@ -86,6 +90,8 @@ public class EmojiDefinition {
         definition.url = read(buf);
         definition.path = read(buf);
         definition.api = read(buf);
+        definition.location = read(buf);
+        definition.animated = buf.readBoolean();
         int size = buf.readInt();
         definition.keys = new ArrayList<>(size);
         for (int i = 0; i < size; ++i) {

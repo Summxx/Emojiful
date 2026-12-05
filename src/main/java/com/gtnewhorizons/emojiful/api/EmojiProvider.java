@@ -19,25 +19,39 @@ public final class EmojiProvider {
     private EmojiProvider() {}
 
     public static Emoji create(EmojiDefinition definition) {
+        Emoji emoji;
         if (definition.api == null || definition.api.trim().isEmpty()) {
-            return new Emoji();
+            emoji = new Emoji();
+        } else {
+            switch (definition.api.trim().toLowerCase(Locale.ROOT)) {
+                case GITHUB:
+                    emoji = new EmojiFromGithub();
+                    break;
+                case DISCORD:
+                    emoji = new EmojiFromDiscord();
+                    break;
+                case GTNH:
+                    emoji = new EmojiFromGtnh();
+                    break;
+                case TWEMOJI:
+                    emoji = new EmojiFromTwitmoji();
+                    break;
+                case EMOJIPEDIA:
+                    emoji = new EmojiFromEmojipedia();
+                    break;
+                case EMOJIDB:
+                    emoji = new EmojiFromEmojidb();
+                    break;
+                default:
+                    return null;
+            }
         }
-        switch (definition.api.trim().toLowerCase(Locale.ROOT)) {
-            case GITHUB:
-                return new EmojiFromGithub();
-            case DISCORD:
-                return new EmojiFromDiscord();
-            case GTNH:
-                return new EmojiFromGtnh();
-            case TWEMOJI:
-                return new EmojiFromTwitmoji();
-            case EMOJIPEDIA:
-                return new EmojiFromEmojipedia();
-            case EMOJIDB:
-                return new EmojiFromEmojidb();
-            default:
-                return null;
+        if (emoji instanceof EmojiFromGithub) {
+            ((EmojiFromGithub) emoji).location = definition.location;
+        } else if (emoji instanceof EmojiFromDiscord) {
+            ((EmojiFromDiscord) emoji).animated = definition.animated;
         }
+        return emoji;
     }
 
     public static List<String> names() {
