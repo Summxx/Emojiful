@@ -1,13 +1,13 @@
 package com.hrznstudio.emojiful.gui;
 
 
-import com.hrznstudio.emojiful.CommonClass;
+import com.hrznstudio.emojiful.util.EmojifulUtil;
 import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.platform.Services;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.InBedChatScreen;
 import org.lwjgl.glfw.GLFW;
+import com.hrznstudio.emojiful.EmojifulConfig;
 
 public class EmojifulBedChatScreen extends InBedChatScreen {
 
@@ -18,8 +18,8 @@ public class EmojifulBedChatScreen extends InBedChatScreen {
     protected void init() {
         super.init();
         if (!Constants.error) {
-            if (Services.CONFIG.showEmojiAutocomplete()) emojiSuggestionHelper = new EmojiSuggestionHelper(this);
-            if (Services.CONFIG.showEmojiSelector()) emojiSelectionGui = new EmojiSelectionGui(this);
+            if (EmojifulConfig.showEmojiAutocomplete()) emojiSuggestionHelper = new EmojiSuggestionHelper(this);
+            if (EmojifulConfig.showEmojiSelector()) emojiSelectionGui = new EmojiSelectionGui(this);
         }
     }
 
@@ -37,7 +37,7 @@ public class EmojifulBedChatScreen extends InBedChatScreen {
 
     @Override
     public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
-        if (super.keyPressed(keyCode, scanCode, modifiers) && CommonClass.shouldKeyBeIgnored(keyCode)){
+        if (super.keyPressed(keyCode, scanCode, modifiers) && EmojifulUtil.shouldKeyBeIgnored(keyCode)){
             return true;
         }
         if (emojiSuggestionHelper != null && emojiSuggestionHelper.keyPressed(keyCode, scanCode, modifiers))

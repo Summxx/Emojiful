@@ -2,6 +2,7 @@ package com.hrznstudio.emojiful;
 
 import com.hrznstudio.emojiful.gui.EmojifulBedChatScreen;
 import com.hrznstudio.emojiful.gui.EmojifulChatScreen;
+import com.hrznstudio.emojiful.util.EmojifulUtil;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.client.gui.screens.InBedChatScreen;
@@ -10,10 +11,10 @@ import net.minecraftforge.client.event.RecipesUpdatedEvent;
 import net.minecraftforge.client.event.ScreenEvent;
 
 
-public class ForgeClientHandler {
+public class ClientHandler {
 
     public static void onRecipesUpdated(final RecipesUpdatedEvent event) {
-        CommonClass.onRecipesUpdated(event.getRecipeManager());
+        EmojifulUtil.onRecipesUpdated(event.getRecipeManager());
     }
 
     public static void hijackScreen(final ScreenEvent.Opening event) {

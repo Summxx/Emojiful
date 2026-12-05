@@ -1,6 +1,5 @@
 package com.hrznstudio.emojiful.datapack;
 
-import com.hrznstudio.emojiful.platform.Services;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.Container;
@@ -9,6 +8,7 @@ import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
+import com.hrznstudio.emojiful.Emojiful;
 
 public class EmojiRecipe implements Recipe<Container> {
 
@@ -51,12 +51,12 @@ public class EmojiRecipe implements Recipe<Container> {
 
     @Override
     public RecipeSerializer<?> getSerializer() {
-        return Services.PLATFORM.getRecipeSerializer();
+        return Emojiful.EMOJI_RECIPE_SERIALIZER.get();
     }
 
     @Override
     public RecipeType<?> getType() {
-        return Services.PLATFORM.getRecipeType();
+        return Emojiful.EMOJI_RECIPE_TYPE.get();
     }
 
     public ResourceLocation getRecipeName() {

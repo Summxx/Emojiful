@@ -1,15 +1,18 @@
-package com.hrznstudio.emojiful;
+package com.hrznstudio.emojiful.util;
 
 import com.esotericsoftware.yamlbeans.YamlException;
 import com.esotericsoftware.yamlbeans.YamlReader;
 import com.google.common.collect.Lists;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
+import com.hrznstudio.emojiful.ClientEmojiHandler;
+import com.hrznstudio.emojiful.Constants;
+import com.hrznstudio.emojiful.Emojiful;
+import com.hrznstudio.emojiful.EmojifulConfig;
 import com.hrznstudio.emojiful.api.Emoji;
 import com.hrznstudio.emojiful.api.EmojiCategory;
 import com.hrznstudio.emojiful.api.EmojiFromGithub;
 import com.hrznstudio.emojiful.datapack.EmojiRecipe;
-import com.hrznstudio.emojiful.platform.Services;
 import net.minecraft.world.item.crafting.RecipeManager;
 import net.minecraft.world.item.crafting.RecipeType;
 import org.lwjgl.glfw.GLFW;
@@ -23,7 +26,7 @@ import java.util.List;
 import java.util.Scanner;
 
 
-public class CommonClass {
+public class EmojifulUtil {
 
 
     public static String readStringFromURL(String requestURL) {
@@ -45,10 +48,6 @@ public class CommonClass {
         return json;
     }
 
-    public static void main(String[] s) {
-        ClientEmojiHandler.loadTwemojis();
-    }
-
     public static List<Emoji> readCategory(String cat) throws YamlException {
         YamlReader categoryReader = new YamlReader(new StringReader(readStringFromURL("https://raw.githubusercontent.com/InnovativeOnlineIndustries/emojiful-assets/master/" + cat)));
         return Lists.newArrayList(categoryReader.read(Emoji[].class));
@@ -57,8 +56,8 @@ public class CommonClass {
     public static void onRecipesUpdated(RecipeManager manager) {
         ClientEmojiHandler.CATEGORIES.removeIf(EmojiCategory::worldBased);
         Constants.EMOJI_LIST.removeIf(Emoji::worldBased);
-        if (Services.CONFIG.loadDatapack()) {
-            RecipeType<EmojiRecipe> emojiRecipeRecipeType = Services.PLATFORM.getRecipeType();
+        if (EmojifulConfig.loadDatapack()) {
+            RecipeType<EmojiRecipe> emojiRecipeRecipeType = Emojiful.EMOJI_RECIPE_TYPE.get();
             List<EmojiRecipe> emojiList = manager.getAllRecipesFor(emojiRecipeRecipeType);
             for (EmojiRecipe emojiRecipe : emojiList) {
                 EmojiFromGithub emoji = new EmojiFromGithub();

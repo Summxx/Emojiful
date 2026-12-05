@@ -6,7 +6,6 @@ import com.google.common.cache.LoadingCache;
 import com.google.common.collect.Lists;
 import com.hrznstudio.emojiful.Constants;
 import com.hrznstudio.emojiful.api.Emoji;
-import com.hrznstudio.emojiful.platform.Services;
 import com.hrznstudio.emojiful.util.EmojiUtil;
 import com.mojang.blaze3d.font.GlyphInfo;
 import com.mojang.blaze3d.vertex.VertexConsumer;
@@ -39,6 +38,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import com.hrznstudio.emojiful.EmojifulConfig;
 
 public class EmojiFontRenderer extends Font {
 
@@ -58,7 +58,7 @@ public class EmojiFontRenderer extends Font {
 
     public static Pair<String, HashMap<Integer, Emoji>> getEmojiFormattedString(String text) {
         HashMap<Integer, Emoji> emojis = new LinkedHashMap<>();
-        if (Services.CONFIG.renderEmoji() && !StringUtil.isNullOrEmpty(text)) {
+        if (EmojifulConfig.renderEmoji() && !StringUtil.isNullOrEmpty(text)) {
             String unformattedText = ChatFormatting.stripFormatting(text);
             if (StringUtil.isNullOrEmpty(unformattedText))
                 return Pair.of(text, emojis);
@@ -259,7 +259,7 @@ public class EmojiFontRenderer extends Font {
 
         public boolean accept(int pos, Style style, int charInt) {
             FontSet font = EmojiFontRenderer.this.getFontSet(style.getFont());
-            if (Services.CONFIG.renderEmoji() && this.emojis.get(pos) != null) {
+            if (EmojifulConfig.renderEmoji() && this.emojis.get(pos) != null) {
                 Emoji emoji = this.emojis.get(pos);
                 if (emoji != null) {
                     if (!this.dropShadow) EmojiUtil.renderEmoji(emoji, this.x, this.y, matrix, buffer, packedLight);

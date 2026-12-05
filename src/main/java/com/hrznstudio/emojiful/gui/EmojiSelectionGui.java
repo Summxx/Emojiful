@@ -4,7 +4,6 @@ import com.hrznstudio.emojiful.ClientEmojiHandler;
 import com.hrznstudio.emojiful.Constants;
 import com.hrznstudio.emojiful.api.Emoji;
 import com.hrznstudio.emojiful.api.EmojiCategory;
-import com.hrznstudio.emojiful.platform.Services;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -21,6 +20,7 @@ import net.minecraft.util.Mth;
 
 import java.util.*;
 import java.util.stream.Collectors;
+import net.minecraftforge.fml.ModList;
 
 public class EmojiSelectionGui extends IDrawableGuiListener {
 
@@ -49,7 +49,7 @@ public class EmojiSelectionGui extends IDrawableGuiListener {
             this.openSelectionAreaEmoji = new Random().nextInt(Constants.EMOJI_MAP.get("Smileys & Emotion").size());
         this.showingSelectionArea = false;
         int offset = 0;
-        if (Services.PLATFORM.isModLoaded("quark")) offset = -80;
+        if (ModList.get().isLoaded("quark")) offset = -80;
         this.openSelectionArea = new Rect2i(chatScreen.width - 14, chatScreen.height - 12, 12, 12);
         this.selectionArea = new Rect2i(chatScreen.width - 14 - 11 * 12 + offset, chatScreen.height - 16 - 10 * 11 - 4, 11 * 12 + 4, 10 * 11 + 4);
         this.categorySelectionArea = new Rect2i(this.selectionArea.getX(), this.selectionArea.getY() + 20, 22, this.selectionArea.getHeight() - 20);

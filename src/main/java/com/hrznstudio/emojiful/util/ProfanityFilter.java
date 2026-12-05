@@ -2,7 +2,6 @@ package com.hrznstudio.emojiful.util;
 
 
 import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.platform.Services;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -13,6 +12,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import com.hrznstudio.emojiful.EmojifulConfig;
 
 public class ProfanityFilter {
 
@@ -98,7 +98,7 @@ public class ProfanityFilter {
         List<String> badWords = badWordsFound(input);
         if (badWords.size() > 0) {
             for (String badWord : badWords) {
-                input = input.replaceAll(EmojiUtil.cleanStringForRegex(badWord), Services.CONFIG.getReplacementString());
+                input = input.replaceAll(EmojiUtil.cleanStringForRegex(badWord), EmojifulConfig.getReplacementString());
             }
             return input;
         }

@@ -5,7 +5,6 @@ import com.google.gson.JsonElement;
 import com.hrznstudio.emojiful.api.Emoji;
 import com.hrznstudio.emojiful.api.EmojiCategory;
 import com.hrznstudio.emojiful.api.EmojiFromTwitmoji;
-import com.hrznstudio.emojiful.platform.Services;
 import com.hrznstudio.emojiful.render.EmojiFontRenderer;
 import com.hrznstudio.emojiful.util.ProfanityFilter;
 import net.minecraft.client.Minecraft;
@@ -17,6 +16,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import java.io.StringReader;
 import java.util.*;
 import java.util.stream.Collectors;
+import com.hrznstudio.emojiful.util.EmojifulUtil;
 
 public class ClientEmojiHandler {
     public static final List<EmojiCategory> CATEGORIES = new ArrayList<>();
@@ -59,19 +59,19 @@ public class ClientEmojiHandler {
 
     private static void preInitEmojis() {
         CATEGORIES.addAll(Arrays.asList("Smileys & Emotion", "Animals & Nature", "Food & Drink", "Activities", "Travel & Places", "Objects", "Symbols", "Flags").stream().map(s -> new EmojiCategory(s, false)).collect(Collectors.toList()));
-        if (Services.CONFIG.loadCustom()) loadCustomEmojis();
+        if (EmojifulConfig.loadCustom()) loadCustomEmojis();
         //loadGithubEmojis();
-        if (Services.CONFIG.loadTwemoji()) loadTwemojis();
-        if (Services.CONFIG.getProfanityFilter()) ProfanityFilter.loadConfigs();
+        if (EmojifulConfig.loadTwemoji()) loadTwemojis();
+        if (EmojifulConfig.getProfanityFilter()) ProfanityFilter.loadConfigs();
     }
 
     private static void loadCustomEmojis() {
         try {
-            YamlReader reader = new YamlReader(new StringReader(CommonClass.readStringFromURL("https://raw.githubusercontent.com/InnovativeOnlineIndustries/emojiful-assets/master/Categories.yml")));
+            YamlReader reader = new YamlReader(new StringReader(EmojifulUtil.readStringFromURL("https://raw.githubusercontent.com/InnovativeOnlineIndustries/emojiful-assets/master/Categories.yml")));
             ArrayList<String> categories = (ArrayList<String>) reader.read();
             for (String category : categories) {
                 CATEGORIES.add(0, new EmojiCategory(category.replace(".yml", ""), false));
-                List<Emoji> emojis = CommonClass.readCategory(category);
+                List<Emoji> emojis = EmojifulUtil.readCategory(category);
                 Constants.EMOJI_LIST.addAll(emojis);
                 Constants.EMOJI_MAP.put(category.replace(".yml", ""), emojis);
             }
@@ -83,7 +83,7 @@ public class ClientEmojiHandler {
 
     public static void loadTwemojis() {
         try {
-            for (JsonElement element : CommonClass.readJsonFromUrl("https://raw.githubusercontent.com/iamcal/emoji-data/master/emoji.json").getAsJsonArray()) {
+            for (JsonElement element : EmojifulUtil.readJsonFromUrl("https://raw.githubusercontent.com/iamcal/emoji-data/master/emoji.json").getAsJsonArray()) {
                 if (element.getAsJsonObject().get("has_img_twitter").getAsBoolean()) {
                     EmojiFromTwitmoji emoji = new EmojiFromTwitmoji();
                     emoji.name = element.getAsJsonObject().get("short_name").getAsString();

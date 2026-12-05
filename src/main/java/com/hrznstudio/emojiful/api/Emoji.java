@@ -1,7 +1,6 @@
 package com.hrznstudio.emojiful.api;
 
 import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.platform.Services;
 import com.hrznstudio.emojiful.util.EmojiUtil;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.platform.TextureUtil;
@@ -25,6 +24,7 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.Predicate;
 import java.util.regex.Pattern;
+import com.hrznstudio.emojiful.EmojifulConfig;
 
 public class Emoji implements Predicate<String> {
     public static final ResourceLocation loading_texture = new ResourceLocation(Constants.MOD_ID, "textures/gui/26a0.png");
@@ -134,7 +134,7 @@ public class Emoji implements Predicate<String> {
     private void loadImage() {
         File cache = getCache();
         if (cache.exists()) {
-            if (getUrl().endsWith(".gif") && Services.CONFIG.loadGifEmojis()) {
+            if (getUrl().endsWith(".gif") && EmojifulConfig.loadGifEmojis()) {
                 if (gifLoaderThread == null) {
                     gifLoaderThread = new Thread("Emojiful Texture Downloader #" + threadDownloadCounter.incrementAndGet()) {
                         @Override

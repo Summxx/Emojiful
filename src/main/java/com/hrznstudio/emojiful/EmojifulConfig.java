@@ -1,26 +1,24 @@
-package com.hrznstudio.emojiful.platform;
+package com.hrznstudio.emojiful;
 
-import com.hrznstudio.emojiful.platform.services.IConfigHelper;
 import net.minecraftforge.common.ForgeConfigSpec;
 
 
-public class ForgeConfigHelper implements IConfigHelper {
+public class EmojifulConfig {
 
-    public static ForgeConfigSpec.BooleanValue renderEmoji;
-    public static ForgeConfigSpec.BooleanValue showEmojiSelector;
-    public static ForgeConfigSpec.BooleanValue showEmojiAutocomplete;
-    public static ForgeConfigSpec.BooleanValue loadTwemoji;
-    public static ForgeConfigSpec.BooleanValue loadCustom;
-    public static ForgeConfigSpec.BooleanValue loadDatapack;
-    public static ForgeConfigSpec.BooleanValue loadGifEmojis;
-
-    public static ForgeConfigSpec.BooleanValue shortEmojiReplacement;
-
-    public static ForgeConfigSpec.BooleanValue profanityFilter;
-    public static ForgeConfigSpec.ConfigValue<String> profanityFilterReplacement;
+    private static ForgeConfigSpec.BooleanValue renderEmoji;
+    private static ForgeConfigSpec.BooleanValue showEmojiSelector;
+    private static ForgeConfigSpec.BooleanValue showEmojiAutocomplete;
+    private static ForgeConfigSpec.BooleanValue loadTwemoji;
+    private static ForgeConfigSpec.BooleanValue loadCustom;
+    private static ForgeConfigSpec.BooleanValue loadDatapack;
+    private static ForgeConfigSpec.BooleanValue loadGifEmojis;
+    private static ForgeConfigSpec.BooleanValue shortEmojiReplacement;
+    private static ForgeConfigSpec.BooleanValue profanityFilter;
+    private static ForgeConfigSpec.ConfigValue<String> profanityFilterReplacement;
 
 
-    public static ForgeConfigSpec setup(ForgeConfigSpec.Builder builder) {
+    public static ForgeConfigSpec setup() {
+        ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
         builder.push("Emojiful").translation("emojiful.midnightconfig.title");
         renderEmoji = builder.comment("Enable Emoji Rendering").translation("emojiful.midnightconfig.enableRenderEmoji").define("enabled", true);
         showEmojiSelector = builder.comment("Enable Emoji Selection GUI in the chat text line").translation("emojiful.midnightconfig.showEmojiSelector").define("emoji_selector", true);
@@ -40,53 +38,43 @@ public class ForgeConfigHelper implements IConfigHelper {
         return builder.build();
     }
 
-    @Override
-    public boolean getProfanityFilter() {
+    public static boolean getProfanityFilter() {
         return profanityFilter.get();
     }
 
-    @Override
-    public String getReplacementString() {
+    public static String getReplacementString() {
         return profanityFilterReplacement.get();
     }
 
-    @Override
-    public boolean loadGifEmojis() {
+    public static boolean loadGifEmojis() {
         return loadGifEmojis.get();
     }
 
-    @Override
-    public boolean showEmojiAutocomplete() {
+    public static boolean showEmojiAutocomplete() {
         return showEmojiAutocomplete.get();
     }
 
-    @Override
-    public boolean showEmojiSelector() {
+    public static boolean showEmojiSelector() {
         return showEmojiSelector.get();
     }
 
-    @Override
-    public boolean renderEmoji() {
+    public static boolean renderEmoji() {
         return renderEmoji.get();
     }
 
-    @Override
-    public boolean shortEmojiReplacement() {
+    public static boolean shortEmojiReplacement() {
         return shortEmojiReplacement.get();
     }
 
-    @Override
-    public boolean loadTwemoji() {
+    public static boolean loadTwemoji() {
         return loadTwemoji.get();
     }
 
-    @Override
-    public boolean loadCustom() {
+    public static boolean loadCustom() {
         return loadCustom.get();
     }
 
-    @Override
-    public boolean loadDatapack() {
+    public static boolean loadDatapack() {
         return loadDatapack.get();
     }
 }
