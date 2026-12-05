@@ -21,7 +21,7 @@ apply plugin: 'org.parchmentmc.librarian.forgegradle'
 apply plugin: 'org.spongepowered.mixin'
 apply plugin: 'com.github.johnrengelman.shadow'
 
-archivesBaseName = "${build_file_name}-Forge-${minecraft_version}"
+archivesBaseName = modId
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -31,13 +31,13 @@ java {
 
 minecraft {
     accessTransformer = file("src/main/resources/META-INF/accesstransformer.cfg")
-    mappings channel: 'parchment', version: "${parchment_version}-${parchment_minecraft_version}"
+    mappings channel: 'parchment', version: "${parchmentVersion}-${parchmentMinecraftVersion}"
     runs {
         client {
             workingDirectory project.file('run')
             ideaModule "${rootProject.name}.${project.name}.main"
             taskName 'Client'
-            args("--username", "Dev####")
+            args("--username", "Developer")
             property 'mixin.env.remapRefMap', 'true'
             property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
             mods {
@@ -63,7 +63,7 @@ minecraft {
         data {
             workingDirectory project.file('run')
             ideaModule "${rootProject.name}.${project.name}.main"
-            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+            args '--mod', modId, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
             taskName 'Data'
             property 'mixin.env.remapRefMap', 'true'
             property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
@@ -114,7 +114,7 @@ repositories {
 }
 
 dependencies {
-    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    minecraft "net.minecraftforge:forge:${minecraftVersion}-${forgeVersion}"
     compileOnly group: 'com.google.code.findbugs', name: 'jsr305', version: '3.0.1'
     annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
     minecraftLibrary 'com.esotericsoftware.yamlbeans:yamlbeans:1.15'
@@ -123,20 +123,20 @@ dependencies {
 
 jar {
     from(file("LICENSE.md")) {
-        rename { "${it}_${mod_name}" }
+        rename { "${it}_${modName}" }
     }
     manifest {
         attributes([
-                'Specification-Title'     : mod_name,
-                'Specification-Vendor'    : mod_author,
+                'Specification-Title'     : modName,
+                'Specification-Vendor'    : modAuthor,
                 'Specification-Version'   : project.jar.archiveVersion,
                 'Implementation-Title'    : project.name,
                 'Implementation-Version'  : project.jar.archiveVersion,
-                'Implementation-Vendor'   : mod_author,
+                'Implementation-Vendor'   : modAuthor,
                 'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
                 'Timestampe'              : System.currentTimeMillis(),
                 'Built-On-Java'           : "${System.getProperty('java.vm.version')} (${System.getProperty('java.vm.vendor')})",
-                'Build-On-Minecraft'      : minecraft_version
+                'Build-On-Minecraft'      : minecraftVersion
         ])
     }
     destinationDirectory = layout.buildDirectory.dir('devlibs')
@@ -145,7 +145,7 @@ jar {
 
 sourcesJar {
     from(file("LICENSE.md")) {
-        rename { "${it}_${mod_name}" }
+        rename { "${it}_${modName}" }
     }
 }
 
@@ -187,6 +187,6 @@ processResources {
 }
 
 mixin {
-    add sourceSets.main, "emojiful.refmap.json"
-    config "emojiful.mixins.json"
+    add sourceSets.main, "${modId}.refmap.json"
+    config "${modId}.mixins.json"
 }

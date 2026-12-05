@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[43,)"
-issueTrackerURL="https://github.com/InnovativeOnlineIndustries/Emojiful/"
+issueTrackerURL="https://github.com/mattiasploesch-cpu/Emojiful-NH/issues"
 side="CLIENT"
 license="MIT"
 
@@ -8,7 +8,7 @@ license="MIT"
     modId="emojiful"
     version="${file.jarVersion}"
     displayName="Emojiful"
-    authors="HRZN"
+    authors="GTNewHorizons"
     description='''
     Adds Emojis to the Game Chat!!!
     '''
