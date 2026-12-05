@@ -1,0 +1,47 @@
+[
+  {
+    "name": "gtnh",
+    "group": "GTNH",
+    "shortcut": ":gtnh:",
+    "api": "gtnh"
+  },
+  {
+    "name": "smiling_face",
+    "group": "General",
+    "shortcut": ":-)",
+    "alias": ":smile:",
+    "keys": [":)", "=)"],
+    "strings": [":smiling:", ":-]"],
+    "path": "mypack:textures/emoji/smiling_face"
+  },
+  {
+    "name": "party_parrot",
+    "category": "Memes",
+    "keys": [":parrot:", ":partyparrot:"],
+    "url": "https://example.com/emojis/party_parrot.gif"
+  },
+  {
+    "name": "pepe_happy",
+    "group": "Memes",
+    "shortcut": ":pepe:",
+    "api": "github",
+    "location": "memes/pepe_happy.png"
+  },
+  {
+    "name": "1048373335599108266",
+    "group": "Discord",
+    "api": "discord",
+    "animated": true
+  },
+  {
+    "name": "1f600",
+    "group": "Twemoji",
+    "keys": [":grinning:"],
+    "api": "twemoji"
+  },
+  {
+    "name": "smile",
+    "group": "Emojipedia",
+    "api": "emojipedia"
+  }
+]
