@@ -80,6 +80,19 @@ public class Emoji {
                 : loading_texture;
     }
 
+    public String getUrl() {
+        return url;
+    }
+
+    public boolean hasSource() {
+        return getUrl() != null || path != null;
+    }
+
+    public boolean isRemote() {
+        String source = getUrl();
+        return source != null && (source.startsWith("http://") || source.startsWith("https://"));
+    }
+
     public String getShorterString() {
         if (keys.isEmpty()) {
             return name == null ? "" : ":" + name + ":";
@@ -93,10 +106,6 @@ public class Emoji {
         return shortest;
     }
 
-    public boolean isRemote() {
-        return url != null && (url.startsWith("http://") || url.startsWith("https://"));
-    }
-
     private List<Pair<BufferedImage, Integer>> readFrames() {
         try {
             if (isRemote()) {
@@ -104,7 +113,7 @@ public class Emoji {
                 if (!cache.isFile()) {
                     download(cache);
                 }
-                if (EmojifulConfig.loadGifEmojis() && url.toLowerCase(Locale.ROOT).endsWith(".gif")) {
+                if (EmojifulConfig.loadGifEmojis() && getUrl().toLowerCase(Locale.ROOT).endsWith(".gif")) {
                     return EmojiUtil.splitGif(cache);
                 }
                 return single(ImageIO.read(cache));
@@ -113,15 +122,19 @@ public class Emoji {
                 return single(ImageIO.read(stream));
             }
         } catch (Exception e) {
-            Constants.LOG.warn("Could not load the emoji " + name, e);
+            Constants.LOG.warn("Could not load the emoji " + name + " from " + describeSource(), e);
             return null;
         }
+    }
+
+    private String describeSource() {
+        return isRemote() ? getUrl() : String.valueOf(path);
     }
 
     private void download(File cache) throws IOException {
         HttpURLConnection connection = null;
         try {
-            connection = (HttpURLConnection) new URL(url).openConnection(Minecraft.getMinecraft().getProxy());
+            connection = (HttpURLConnection) new URL(getUrl()).openConnection(Minecraft.getMinecraft().getProxy());
             connection.setRequestProperty(
                     "User-Agent",
                     "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.11 (KHTML, like Gecko) Chrome/23.0.1271.95 Safari/537.11");
@@ -129,7 +142,7 @@ public class Emoji {
             connection.setDoOutput(false);
             connection.connect();
             if (connection.getResponseCode() / 100 != 2) {
-                throw new IOException("Unexpected response " + connection.getResponseCode() + " for " + url);
+                throw new IOException("Unexpected response " + connection.getResponseCode() + " for " + getUrl());
             }
             FileUtils.copyInputStreamToFile(connection.getInputStream(), cache);
         } finally {
