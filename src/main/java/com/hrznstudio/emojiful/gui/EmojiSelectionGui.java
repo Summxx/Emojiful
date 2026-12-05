@@ -5,6 +5,8 @@ import com.hrznstudio.emojiful.Constants;
 import com.hrznstudio.emojiful.api.Emoji;
 import com.hrznstudio.emojiful.api.EmojiCategory;
 import com.mojang.blaze3d.vertex.PoseStack;
+import java.util.*;
+import java.util.stream.Collectors;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
@@ -17,9 +19,6 @@ import net.minecraft.network.chat.contents.LiteralContents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.util.Mth;
-
-import java.util.*;
-import java.util.stream.Collectors;
 import net.minecraftforge.fml.ModList;
 
 public class EmojiSelectionGui extends IDrawableGuiListener {

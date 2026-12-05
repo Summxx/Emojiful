@@ -1,13 +1,13 @@
 package com.hrznstudio.emojiful.gui;
 
 
-import com.hrznstudio.emojiful.util.EmojifulUtil;
 import com.hrznstudio.emojiful.Constants;
+import com.hrznstudio.emojiful.EmojifulConfig;
+import com.hrznstudio.emojiful.util.EmojifulUtil;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.InBedChatScreen;
 import org.lwjgl.glfw.GLFW;
-import com.hrznstudio.emojiful.EmojifulConfig;
 
 public class EmojifulBedChatScreen extends InBedChatScreen {
 

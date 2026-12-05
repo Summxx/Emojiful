@@ -6,17 +6,16 @@ import com.hrznstudio.emojiful.api.Emoji;
 import com.hrznstudio.emojiful.api.EmojiCategory;
 import com.hrznstudio.emojiful.api.EmojiFromTwitmoji;
 import com.hrznstudio.emojiful.render.EmojiFontRenderer;
+import com.hrznstudio.emojiful.util.EmojifulUtil;
 import com.hrznstudio.emojiful.util.ProfanityFilter;
+import java.io.StringReader;
+import java.util.*;
+import java.util.stream.Collectors;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-
-import java.io.StringReader;
-import java.util.*;
-import java.util.stream.Collectors;
-import com.hrznstudio.emojiful.util.EmojifulUtil;
 
 public class ClientEmojiHandler {
     public static final List<EmojiCategory> CATEGORIES = new ArrayList<>();
