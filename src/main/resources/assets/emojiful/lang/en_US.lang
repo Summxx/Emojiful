@@ -9,6 +9,7 @@ emojiful.menu.favorite=Right click to favorite
 emojiful.menu.online=Online
 emojiful.menu.packs.title=Emoji packs
 emojiful.menu.packs.download=Click to download
+emojiful.menu.packs.add=Click to add
 emojiful.menu.packs.installed=installed
 emojiful.menu.packs.downloading=Downloading %s..
 emojiful.menu.packs.done=Installed %s

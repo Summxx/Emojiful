@@ -1,12 +1,4 @@
 {
-  "wave": {
-    "group": "People & Body",
-    "keys": [
-      ":wave:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f44b"
-  },
   "raised_back_of_hand": {
     "group": "People & Body",
     "keys": [
@@ -71,14 +63,6 @@
     ],
     "api": "jsdelivr",
     "location": "1faf4"
-  },
-  "ok_hand": {
-    "group": "People & Body",
-    "keys": [
-      ":ok_hand:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f44c"
   },
   "pinched_fingers": {
     "group": "People & Body",
@@ -203,24 +187,6 @@
     "api": "jsdelivr",
     "location": "1faf5"
   },
-  "+1": {
-    "group": "People & Body",
-    "keys": [
-      ":+1:",
-      ":thumbsup:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f44d"
-  },
-  "-1": {
-    "group": "People & Body",
-    "keys": [
-      ":-1:",
-      ":thumbsdown:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f44e"
-  },
   "fist": {
     "group": "People & Body",
     "keys": [
@@ -253,14 +219,6 @@
     ],
     "api": "jsdelivr",
     "location": "1f91c"
-  },
-  "clap": {
-    "group": "People & Body",
-    "keys": [
-      ":clap:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f44f"
   },
   "raised_hands": {
     "group": "People & Body",
@@ -302,14 +260,6 @@
     "api": "jsdelivr",
     "location": "1f91d"
   },
-  "pray": {
-    "group": "People & Body",
-    "keys": [
-      ":pray:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f64f"
-  },
   "writing_hand": {
     "group": "People & Body",
     "keys": [
@@ -333,14 +283,6 @@
     ],
     "api": "jsdelivr",
     "location": "1f933"
-  },
-  "muscle": {
-    "group": "People & Body",
-    "keys": [
-      ":muscle:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f4aa"
   },
   "mechanical_arm": {
     "group": "People & Body",
@@ -437,14 +379,6 @@
     ],
     "api": "jsdelivr",
     "location": "1f9b4"
-  },
-  "eyes": {
-    "group": "People & Body",
-    "keys": [
-      ":eyes:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f440"
   },
   "eye": {
     "group": "People & Body",

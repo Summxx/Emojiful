@@ -103,14 +103,6 @@
     "api": "jsdelivr",
     "location": "1f6c5"
   },
-  "warning": {
-    "group": "Symbols",
-    "keys": [
-      ":warning:"
-    ],
-    "api": "jsdelivr",
-    "location": "26a0"
-  },
   "children_crossing": {
     "group": "Symbols",
     "keys": [
@@ -969,14 +961,6 @@
     "api": "jsdelivr",
     "location": "2b55"
   },
-  "white_check_mark": {
-    "group": "Symbols",
-    "keys": [
-      ":white_check_mark:"
-    ],
-    "api": "jsdelivr",
-    "location": "2705"
-  },
   "ballot_box_with_check": {
     "group": "Symbols",
     "keys": [
@@ -992,14 +976,6 @@
     ],
     "api": "jsdelivr",
     "location": "2714"
-  },
-  "x": {
-    "group": "Symbols",
-    "keys": [
-      ":x:"
-    ],
-    "api": "jsdelivr",
-    "location": "274c"
   },
   "negative_squared_cross_mark": {
     "group": "Symbols",

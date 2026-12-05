@@ -1,5 +1,6 @@
 package com.gtnewhorizons.emojiful;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import net.minecraft.client.Minecraft;
@@ -39,15 +40,15 @@ public class ClientHandler {
             return;
         }
         if (!EmojiPacks.hasIndex()) {
-            ClientGUI.open(new EmojiPackScreen(null, null));
+            ClientGUI.open(new EmojiPackScreen(EmojiPacks.bundled(), null));
             return;
         }
         fetchingPacks = true;
         Thread thread = new Thread(() -> {
-            List<EmojiPacks.Pack> packs = null;
+            List<EmojiPacks.Pack> packs = new ArrayList<>(EmojiPacks.bundled());
             String error = null;
             try {
-                packs = EmojiPacks.fetchIndex();
+                packs.addAll(EmojiPacks.fetchIndex());
             } catch (Exception e) {
                 error = e.getMessage() == null ? e.toString() : e.getMessage();
                 Constants.LOG.warn("Could not read the emoji pack index: " + error);

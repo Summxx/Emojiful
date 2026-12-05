@@ -1,0 +1,328 @@
+{
+  "packs": [
+    {
+      "name": "Twemoji | Activities",
+      "file": "twemoji-activities.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/activities.pack.json",
+      "count": 82
+    },
+    {
+      "name": "Twemoji | Animals & Nature",
+      "file": "twemoji-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/animals_nature.pack.json",
+      "count": 145
+    },
+    {
+      "name": "Twemoji | Flags",
+      "file": "twemoji-flags.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/flags.pack.json",
+      "count": 269
+    },
+    {
+      "name": "Twemoji | Food & Drink",
+      "file": "twemoji-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/food_drink.pack.json",
+      "count": 131
+    },
+    {
+      "name": "Twemoji | Objects",
+      "file": "twemoji-objects.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/objects.pack.json",
+      "count": 257
+    },
+    {
+      "name": "Twemoji | People & Body",
+      "file": "twemoji-people_body.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/people_body.pack.json",
+      "count": 353
+    },
+    {
+      "name": "Twemoji | Smileys & Emotion",
+      "file": "twemoji-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/smileys_emotion.pack.json",
+      "count": 82
+    },
+    {
+      "name": "Twemoji | Symbols",
+      "file": "twemoji-symbols.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/symbols.pack.json",
+      "count": 204
+    },
+    {
+      "name": "Twemoji | Travel & Places",
+      "file": "twemoji-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/twemoji/travel_places.pack.json",
+      "count": 212
+    },
+    {
+      "name": "Apple | Activities",
+      "file": "apple-activities.pack.json",
+      "resource": "assets/emojiful/packs/apple/activities.pack.json",
+      "count": 85
+    },
+    {
+      "name": "Apple | Animals & Nature",
+      "file": "apple-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/apple/animals_nature.pack.json",
+      "count": 153
+    },
+    {
+      "name": "Apple | Flags",
+      "file": "apple-flags.pack.json",
+      "resource": "assets/emojiful/packs/apple/flags.pack.json",
+      "count": 269
+    },
+    {
+      "name": "Apple | Food & Drink",
+      "file": "apple-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/apple/food_drink.pack.json",
+      "count": 135
+    },
+    {
+      "name": "Apple | Objects",
+      "file": "apple-objects.pack.json",
+      "resource": "assets/emojiful/packs/apple/objects.pack.json",
+      "count": 262
+    },
+    {
+      "name": "Apple | People & Body",
+      "file": "apple-people_body.pack.json",
+      "resource": "assets/emojiful/packs/apple/people_body.pack.json",
+      "count": 385
+    },
+    {
+      "name": "Apple | Smileys & Emotion",
+      "file": "apple-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/apple/smileys_emotion.pack.json",
+      "count": 168
+    },
+    {
+      "name": "Apple | Symbols",
+      "file": "apple-symbols.pack.json",
+      "resource": "assets/emojiful/packs/apple/symbols.pack.json",
+      "count": 220
+    },
+    {
+      "name": "Apple | Travel & Places",
+      "file": "apple-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/apple/travel_places.pack.json",
+      "count": 218
+    },
+    {
+      "name": "Google | Activities",
+      "file": "google-activities.pack.json",
+      "resource": "assets/emojiful/packs/google/activities.pack.json",
+      "count": 85
+    },
+    {
+      "name": "Google | Animals & Nature",
+      "file": "google-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/google/animals_nature.pack.json",
+      "count": 153
+    },
+    {
+      "name": "Google | Flags",
+      "file": "google-flags.pack.json",
+      "resource": "assets/emojiful/packs/google/flags.pack.json",
+      "count": 269
+    },
+    {
+      "name": "Google | Food & Drink",
+      "file": "google-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/google/food_drink.pack.json",
+      "count": 135
+    },
+    {
+      "name": "Google | Objects",
+      "file": "google-objects.pack.json",
+      "resource": "assets/emojiful/packs/google/objects.pack.json",
+      "count": 262
+    },
+    {
+      "name": "Google | People & Body",
+      "file": "google-people_body.pack.json",
+      "resource": "assets/emojiful/packs/google/people_body.pack.json",
+      "count": 385
+    },
+    {
+      "name": "Google | Smileys & Emotion",
+      "file": "google-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/google/smileys_emotion.pack.json",
+      "count": 168
+    },
+    {
+      "name": "Google | Symbols",
+      "file": "google-symbols.pack.json",
+      "resource": "assets/emojiful/packs/google/symbols.pack.json",
+      "count": 223
+    },
+    {
+      "name": "Google | Travel & Places",
+      "file": "google-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/google/travel_places.pack.json",
+      "count": 218
+    },
+    {
+      "name": "Twitter | Activities",
+      "file": "twitter-activities.pack.json",
+      "resource": "assets/emojiful/packs/twitter/activities.pack.json",
+      "count": 85
+    },
+    {
+      "name": "Twitter | Animals & Nature",
+      "file": "twitter-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/twitter/animals_nature.pack.json",
+      "count": 152
+    },
+    {
+      "name": "Twitter | Flags",
+      "file": "twitter-flags.pack.json",
+      "resource": "assets/emojiful/packs/twitter/flags.pack.json",
+      "count": 269
+    },
+    {
+      "name": "Twitter | Food & Drink",
+      "file": "twitter-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/twitter/food_drink.pack.json",
+      "count": 133
+    },
+    {
+      "name": "Twitter | Objects",
+      "file": "twitter-objects.pack.json",
+      "resource": "assets/emojiful/packs/twitter/objects.pack.json",
+      "count": 261
+    },
+    {
+      "name": "Twitter | People & Body",
+      "file": "twitter-people_body.pack.json",
+      "resource": "assets/emojiful/packs/twitter/people_body.pack.json",
+      "count": 363
+    },
+    {
+      "name": "Twitter | Smileys & Emotion",
+      "file": "twitter-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/twitter/smileys_emotion.pack.json",
+      "count": 166
+    },
+    {
+      "name": "Twitter | Symbols",
+      "file": "twitter-symbols.pack.json",
+      "resource": "assets/emojiful/packs/twitter/symbols.pack.json",
+      "count": 223
+    },
+    {
+      "name": "Twitter | Travel & Places",
+      "file": "twitter-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/twitter/travel_places.pack.json",
+      "count": 218
+    },
+    {
+      "name": "Facebook | Activities",
+      "file": "facebook-activities.pack.json",
+      "resource": "assets/emojiful/packs/facebook/activities.pack.json",
+      "count": 85
+    },
+    {
+      "name": "Facebook | Animals & Nature",
+      "file": "facebook-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/facebook/animals_nature.pack.json",
+      "count": 152
+    },
+    {
+      "name": "Facebook | Flags",
+      "file": "facebook-flags.pack.json",
+      "resource": "assets/emojiful/packs/facebook/flags.pack.json",
+      "count": 268
+    },
+    {
+      "name": "Facebook | Food & Drink",
+      "file": "facebook-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/facebook/food_drink.pack.json",
+      "count": 133
+    },
+    {
+      "name": "Facebook | Objects",
+      "file": "facebook-objects.pack.json",
+      "resource": "assets/emojiful/packs/facebook/objects.pack.json",
+      "count": 261
+    },
+    {
+      "name": "Facebook | People & Body",
+      "file": "facebook-people_body.pack.json",
+      "resource": "assets/emojiful/packs/facebook/people_body.pack.json",
+      "count": 355
+    },
+    {
+      "name": "Facebook | Smileys & Emotion",
+      "file": "facebook-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/facebook/smileys_emotion.pack.json",
+      "count": 165
+    },
+    {
+      "name": "Facebook | Symbols",
+      "file": "facebook-symbols.pack.json",
+      "resource": "assets/emojiful/packs/facebook/symbols.pack.json",
+      "count": 209
+    },
+    {
+      "name": "Facebook | Travel & Places",
+      "file": "facebook-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/facebook/travel_places.pack.json",
+      "count": 218
+    },
+    {
+      "name": "Openmoji | Activities",
+      "file": "openmoji-activities.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/activities.pack.json",
+      "count": 78
+    },
+    {
+      "name": "Openmoji | Animals & Nature",
+      "file": "openmoji-animals_nature.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/animals_nature.pack.json",
+      "count": 148
+    },
+    {
+      "name": "Openmoji | Flags",
+      "file": "openmoji-flags.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/flags.pack.json",
+      "count": 268
+    },
+    {
+      "name": "Openmoji | Food & Drink",
+      "file": "openmoji-food_drink.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/food_drink.pack.json",
+      "count": 133
+    },
+    {
+      "name": "Openmoji | Objects",
+      "file": "openmoji-objects.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/objects.pack.json",
+      "count": 222
+    },
+    {
+      "name": "Openmoji | People & Body",
+      "file": "openmoji-people_body.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/people_body.pack.json",
+      "count": 373
+    },
+    {
+      "name": "Openmoji | Smileys & Emotion",
+      "file": "openmoji-smileys_emotion.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/smileys_emotion.pack.json",
+      "count": 164
+    },
+    {
+      "name": "Openmoji | Symbols",
+      "file": "openmoji-symbols.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/symbols.pack.json",
+      "count": 182
+    },
+    {
+      "name": "Openmoji | Travel & Places",
+      "file": "openmoji-travel_places.pack.json",
+      "resource": "assets/emojiful/packs/openmoji/travel_places.pack.json",
+      "count": 177
+    }
+  ]
+}

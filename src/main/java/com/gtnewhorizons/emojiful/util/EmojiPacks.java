@@ -22,16 +22,17 @@ import com.gtnewhorizons.emojiful.EmojifulConfig;
 import com.gtnewhorizons.emojiful.api.EmojiDefinition;
 
 /**
- * Downloads emoji packs. The index file is a json document like
- *
- * <pre>
- * {"packs": [{"name": "Twemoji", "url": "https://example.com/twemoji.pack.json", "count": 1835}]}
- * </pre>
+ * The emoji packs that can be added in the pack browser. Packs either ship inside the mod (listed in
+ * {@code assets/emojiful/packs/index.json}) or come from the optional remote index that is configured with
+ * {@code packs.index_url}. Added packs are copied into {@code config/emojiful/packs} and loaded from there.
  */
 public final class EmojiPacks {
 
+    public static final String PACK_SUFFIX = ".pack.json";
+
     private static final Gson GSON = new Gson();
     private static final TypeToken<Map<String, EmojiDefinition>> PACK_TYPE = new TypeToken<Map<String, EmojiDefinition>>() {};
+    private static final String BUNDLED_INDEX = "assets/emojiful/packs/index.json";
 
     private EmojiPacks() {}
 
@@ -39,6 +40,8 @@ public final class EmojiPacks {
 
         public String name;
         public String url;
+        public String resource;
+        public String file;
         public int count;
     }
 
@@ -52,12 +55,38 @@ public final class EmojiPacks {
     }
 
     public static File installedFile(Pack pack) {
-        return new File(directory(), safeName(pack.name) + ".pack.json");
+        String file = pack.file == null || pack.file.trim().isEmpty() ? safeName(pack.name) + PACK_SUFFIX
+                : pack.file.trim();
+        return new File(directory(), file);
     }
 
     public static boolean hasIndex() {
         String url = EmojifulConfig.getPackIndexUrl();
         return url != null && !url.trim().isEmpty();
+    }
+
+    /**
+     * @return the packs that ship with the mod, they are only used after they were added in the browser
+     */
+    public static List<Pack> bundled() {
+        List<Pack> packs = new ArrayList<>();
+        try (InputStream stream = EmojiPacks.class.getClassLoader().getResourceAsStream(BUNDLED_INDEX)) {
+            if (stream == null) {
+                return packs;
+            }
+            Index index = GSON.fromJson(IOUtils.toString(stream, "UTF-8"), Index.class);
+            if (index == null || index.packs == null) {
+                return packs;
+            }
+            for (Pack pack : index.packs) {
+                if (pack != null && pack.resource != null && !pack.resource.trim().isEmpty()) {
+                    packs.add(pack);
+                }
+            }
+        } catch (Exception e) {
+            Constants.LOG.warn("Could not read the bundled emoji pack index", e);
+        }
+        return packs;
     }
 
     public static List<Pack> fetchIndex() throws IOException {
@@ -78,17 +107,16 @@ public final class EmojiPacks {
                 packs.add(pack);
             }
         }
-        if (packs.isEmpty()) {
-            throw new IOException("The pack index at " + url + " lists no packs");
-        }
         return packs;
     }
 
     /**
-     * Downloads a pack into the config folder and makes sure it is a readable pack before it is stored.
+     * Copies a bundled pack into the config folder or downloads a remote one, then makes sure it is a readable pack
+     * before it is stored.
      */
     public static File install(Pack pack) throws IOException {
-        String json = download(pack.url.trim());
+        String json = pack.resource != null && !pack.resource.trim().isEmpty() ? readResource(pack.resource.trim())
+                : download(pack.url.trim());
         Map<String, EmojiDefinition> definitions = GSON.fromJson(json, PACK_TYPE.getType());
         if (definitions == null || definitions.isEmpty()) {
             throw new IOException("The pack " + pack.name + " has no emoji definitions");
@@ -106,8 +134,17 @@ public final class EmojiPacks {
         if (!temporary.renameTo(target)) {
             throw new IOException("Could not store " + target);
         }
-        Constants.LOG.info("Downloaded the emoji pack " + pack.name + " with " + definitions.size() + " emojis");
+        Constants.LOG.info("Added the emoji pack " + pack.name + " with " + definitions.size() + " emojis");
         return target;
+    }
+
+    private static String readResource(String path) throws IOException {
+        try (InputStream stream = EmojiPacks.class.getClassLoader().getResourceAsStream(path)) {
+            if (stream == null) {
+                throw new IOException("Missing the bundled pack " + path);
+            }
+            return IOUtils.toString(stream, "UTF-8");
+        }
     }
 
     private static String download(String url) throws IOException {

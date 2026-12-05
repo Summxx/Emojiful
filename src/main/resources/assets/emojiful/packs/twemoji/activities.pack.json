@@ -1,12 +1,4 @@
 {
-  "jack_o_lantern": {
-    "group": "Activities",
-    "keys": [
-      ":jack_o_lantern:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f383"
-  },
   "christmas_tree": {
     "group": "Activities",
     "keys": [
@@ -39,14 +31,6 @@
     "api": "jsdelivr",
     "location": "1f9e8"
   },
-  "sparkles": {
-    "group": "Activities",
-    "keys": [
-      ":sparkles:"
-    ],
-    "api": "jsdelivr",
-    "location": "2728"
-  },
   "balloon": {
     "group": "Activities",
     "keys": [
@@ -54,14 +38,6 @@
     ],
     "api": "jsdelivr",
     "location": "1f388"
-  },
-  "tada": {
-    "group": "Activities",
-    "keys": [
-      ":tada:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f389"
   },
   "confetti_ball": {
     "group": "Activities",

@@ -1089,14 +1089,6 @@
     "api": "jsdelivr",
     "location": "1f6f0"
   },
-  "rocket": {
-    "group": "Travel & Places",
-    "keys": [
-      ":rocket:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f680"
-  },
   "flying_saucer": {
     "group": "Travel & Places",
     "keys": [
@@ -1474,14 +1466,6 @@
     "api": "jsdelivr",
     "location": "1f321"
   },
-  "sunny": {
-    "group": "Travel & Places",
-    "keys": [
-      ":sunny:"
-    ],
-    "api": "jsdelivr",
-    "location": "2600"
-  },
   "full_moon_with_face": {
     "group": "Travel & Places",
     "keys": [
@@ -1505,14 +1489,6 @@
     ],
     "api": "jsdelivr",
     "location": "1fa90"
-  },
-  "star": {
-    "group": "Travel & Places",
-    "keys": [
-      ":star:"
-    ],
-    "api": "jsdelivr",
-    "location": "2b50"
   },
   "star2": {
     "group": "Travel & Places",
@@ -1647,14 +1623,6 @@
     "api": "jsdelivr",
     "location": "1f300"
   },
-  "rainbow": {
-    "group": "Travel & Places",
-    "keys": [
-      ":rainbow:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f308"
-  },
   "closed_umbrella": {
     "group": "Travel & Places",
     "keys": [
@@ -1687,14 +1655,6 @@
     "api": "jsdelivr",
     "location": "26f1"
   },
-  "zap": {
-    "group": "Travel & Places",
-    "keys": [
-      ":zap:"
-    ],
-    "api": "jsdelivr",
-    "location": "26a1"
-  },
   "snowflake": {
     "group": "Travel & Places",
     "keys": [
@@ -1726,14 +1686,6 @@
     ],
     "api": "jsdelivr",
     "location": "2604"
-  },
-  "fire": {
-    "group": "Travel & Places",
-    "keys": [
-      ":fire:"
-    ],
-    "api": "jsdelivr",
-    "location": "1f525"
   },
   "droplet": {
     "group": "Travel & Places",

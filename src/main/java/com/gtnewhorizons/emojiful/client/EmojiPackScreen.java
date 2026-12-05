@@ -135,7 +135,7 @@ public class EmojiPackScreen extends CustomModularScreen {
                     ? pack.count + (installed ? " · " + I18n.format("emojiful.menu.packs.installed") : "")
                     : installed ? I18n.format("emojiful.menu.packs.installed") : "";
             child(IKey.str(label).asWidget().right(6).top(4).color(TEXT_MUTED));
-            addTooltipLine(I18n.format("emojiful.menu.packs.download"));
+            addTooltipLine(I18n.format("emojiful.menu.packs.add"));
             onMouseTapped(mouseButton -> {
                 screen.download(pack);
                 return true;

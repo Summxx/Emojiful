@@ -57,9 +57,10 @@ public class EmojifulConfig {
                 "index_url",
                 CATEGORY_PACKS,
                 "",
-                "Url of a json index that lists downloadable emoji packs, used by the Online button in the emoji menu. "
-                        + "The file looks like {\"packs\": [{\"name\": \"Twemoji\", \"url\": "
-                        + "\"https://example.com/twemoji.pack.json\", \"count\": 1835}]}");
+                "Optional url of a json index with more emoji packs for the Online button in the emoji menu, the packs "
+                        + "that ship with the mod are listed even when this is empty. The file looks like "
+                        + "{\"packs\": [{\"name\": \"Twemoji\", \"url\": \"https://example.com/twemoji.pack.json\", "
+                        + "\"count\": 1835}]}");
         profanityFilter = config
                 .getBoolean("enabled", CATEGORY_PROFANITY_FILTER, false, "Replace bad words with an emoji");
         profanityFilterDownload = config.getBoolean(
