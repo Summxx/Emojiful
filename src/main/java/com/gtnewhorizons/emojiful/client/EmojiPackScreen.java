@@ -59,6 +59,8 @@ public class EmojiPackScreen extends CustomModularScreen {
         if (error != null) {
             this.status = error;
             this.failed = true;
+        } else if (this.packs.isEmpty()) {
+            this.status = I18n.format("emojiful.menu.packs.no_index");
         }
     }
 

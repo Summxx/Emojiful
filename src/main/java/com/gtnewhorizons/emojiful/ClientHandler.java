@@ -38,6 +38,10 @@ public class ClientHandler {
         if (fetchingPacks) {
             return;
         }
+        if (!EmojiPacks.hasIndex()) {
+            ClientGUI.open(new EmojiPackScreen(null, null));
+            return;
+        }
         fetchingPacks = true;
         Thread thread = new Thread(() -> {
             List<EmojiPacks.Pack> packs = null;
@@ -45,8 +49,8 @@ public class ClientHandler {
             try {
                 packs = EmojiPacks.fetchIndex();
             } catch (Exception e) {
-                Constants.LOG.warn("Could not read the emoji pack index", e);
                 error = e.getMessage() == null ? e.toString() : e.getMessage();
+                Constants.LOG.warn("Could not read the emoji pack index: " + error);
             }
             final List<EmojiPacks.Pack> result = packs;
             final String message = error;

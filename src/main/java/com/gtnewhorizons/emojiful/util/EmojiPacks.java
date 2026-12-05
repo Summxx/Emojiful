@@ -55,6 +55,11 @@ public final class EmojiPacks {
         return new File(directory(), safeName(pack.name) + ".pack.json");
     }
 
+    public static boolean hasIndex() {
+        String url = EmojifulConfig.getPackIndexUrl();
+        return url != null && !url.trim().isEmpty();
+    }
+
     public static List<Pack> fetchIndex() throws IOException {
         String url = EmojifulConfig.getPackIndexUrl();
         if (url == null || url.trim().isEmpty()) {

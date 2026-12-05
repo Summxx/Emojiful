@@ -13,3 +13,4 @@ emojiful.menu.packs.installed=installed
 emojiful.menu.packs.downloading=Downloading %s..
 emojiful.menu.packs.done=Installed %s
 emojiful.menu.packs.failed=Download failed: %s
+emojiful.menu.packs.no_index=No pack index set, add packs.index_url in config/emojiful.cfg
