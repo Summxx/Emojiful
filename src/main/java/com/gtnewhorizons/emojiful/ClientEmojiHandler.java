@@ -14,6 +14,7 @@ import com.google.gson.Gson;
 import com.gtnewhorizons.emojiful.api.Emoji;
 import com.gtnewhorizons.emojiful.api.EmojiCategory;
 import com.gtnewhorizons.emojiful.api.EmojiDefinition;
+import com.gtnewhorizons.emojiful.api.EmojiProvider;
 import com.gtnewhorizons.emojiful.render.EmojiRenderer;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 
@@ -80,26 +81,34 @@ public class ClientEmojiHandler {
             if (definition == null || definition.name == null) {
                 continue;
             }
-            String source = definition.resolveSource();
             List<String> keys = definition.resolveKeys();
-            if (source == null || keys.isEmpty()) {
-                Constants.LOG.warn(
-                        "Skipping the emoji " + definition.name + ", it needs a key and a url or a path to a texture");
+            if (keys.isEmpty()) {
+                Constants.LOG.warn("Skipping the emoji " + definition.name + ", it needs at least one key");
                 continue;
             }
             if (find(definition.name) != null) {
                 Constants.LOG.warn("Skipping the emoji " + definition.name + ", it is defined more than once");
                 continue;
             }
-            Emoji emoji = new Emoji();
+            Emoji emoji = EmojiProvider.create(definition);
+            if (emoji == null) {
+                Constants.LOG.warn(
+                        "Skipping the emoji " + definition.name
+                                + ", unknown api "
+                                + definition.api
+                                + ", available are "
+                                + String.join(", ", EmojiProvider.names()));
+                continue;
+            }
             emoji.name = definition.name;
             emoji.group = definition.group == null || definition.group.trim().isEmpty() ? DEFAULT_GROUP
                     : definition.group.trim();
             emoji.keys.addAll(keys);
-            if (source.startsWith("http://") || source.startsWith("https://")) {
-                emoji.url = source;
-            } else {
-                emoji.path = source;
+            emoji.url = definition.url;
+            emoji.path = definition.path;
+            if (!emoji.hasSource()) {
+                Constants.LOG.warn("Skipping the emoji " + definition.name + ", it needs a url, a path or an api");
+                continue;
             }
             Constants.EMOJI_LIST.add(emoji);
             Constants.EMOJI_MAP.computeIfAbsent(emoji.group, name -> new ArrayList<>()).add(emoji);

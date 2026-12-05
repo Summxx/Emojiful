@@ -17,6 +17,7 @@ public class EmojiDefinition {
     public List<String> keys;
     public String url;
     public String path;
+    public String api;
 
     public List<String> resolveKeys() {
         Set<String> resolved = new LinkedHashSet<>();
@@ -33,16 +34,6 @@ public class EmojiDefinition {
         return new ArrayList<>(resolved);
     }
 
-    public String resolveSource() {
-        if (url != null && !url.trim().isEmpty()) {
-            return url.trim();
-        }
-        if (path != null && !path.trim().isEmpty()) {
-            return path.trim();
-        }
-        return null;
-    }
-
     public void writeTo(ByteBuf buf) {
         write(buf, name);
         write(buf, group);
@@ -50,6 +41,7 @@ public class EmojiDefinition {
         write(buf, alias);
         write(buf, url);
         write(buf, path);
+        write(buf, api);
         buf.writeInt(keys == null ? 0 : keys.size());
         if (keys != null) {
             for (String key : keys) {
@@ -66,6 +58,7 @@ public class EmojiDefinition {
         definition.alias = read(buf);
         definition.url = read(buf);
         definition.path = read(buf);
+        definition.api = read(buf);
         int size = buf.readInt();
         definition.keys = new ArrayList<>(size);
         for (int i = 0; i < size; ++i) {
