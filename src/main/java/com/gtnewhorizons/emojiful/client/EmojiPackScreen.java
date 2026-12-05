@@ -9,10 +9,9 @@ import net.minecraft.client.resources.I18n;
 import com.cleanroommc.modularui.api.drawable.IDrawable;
 import com.cleanroommc.modularui.api.drawable.IKey;
 import com.cleanroommc.modularui.drawable.Rectangle;
-import com.cleanroommc.modularui.screen.CustomModularScreen;
 import com.cleanroommc.modularui.screen.ModularPanel;
+import com.cleanroommc.modularui.screen.ModularScreen;
 import com.cleanroommc.modularui.screen.viewport.GuiContext;
-import com.cleanroommc.modularui.screen.viewport.ModularGuiContext;
 import com.cleanroommc.modularui.theme.WidgetTheme;
 import com.cleanroommc.modularui.widget.scroll.VerticalScrollData;
 import com.cleanroommc.modularui.widgets.ButtonWidget;
@@ -27,9 +26,13 @@ import cpw.mods.fml.relauncher.SideOnly;
 
 /**
  * Lists the packs of the configured pack index and downloads the one that gets clicked.
+ * <p>
+ * ModularUI builds the panel inside the screen constructor, before any field of this class is assigned. The panel is
+ * therefore created by a static method that receives the pack list and the index error as arguments instead of reading
+ * instance state.
  */
 @SideOnly(Side.CLIENT)
-public class EmojiPackScreen extends CustomModularScreen {
+public class EmojiPackScreen extends ModularScreen {
 
     private static final int PANEL_W = 320;
     private static final int PANEL_H = 220;
@@ -44,28 +47,14 @@ public class EmojiPackScreen extends CustomModularScreen {
     private static final int TEXT_ERROR = 0xFFFF6A6A;
     private static final int ACCENT = 0xFF5EA8FF;
 
-    private final List<EmojiPacks.Pack> packs;
-    private final String error;
-
-    private volatile String status;
-    private volatile boolean failed;
-    private volatile boolean busy;
-
     public EmojiPackScreen(List<EmojiPacks.Pack> packs, String error) {
-        super(Constants.MOD_ID);
+        super(Constants.MOD_ID, context -> buildPanel(packs, error));
         useTheme("vanilla_dark");
-        this.packs = packs == null ? new ArrayList<>() : packs;
-        this.error = error;
-        if (error != null) {
-            this.status = error;
-            this.failed = true;
-        } else if (this.packs.isEmpty()) {
-            this.status = I18n.format("emojiful.menu.packs.no_index");
-        }
     }
 
-    @Override
-    public ModularPanel buildUI(ModularGuiContext context) {
+    private static ModularPanel buildPanel(List<EmojiPacks.Pack> packs, String error) {
+        Browser browser = new Browser(packs, error);
+
         ModularPanel panel = ModularPanel.defaultPanel("emojiful_packs").size(PANEL_W, PANEL_H)
                 .background(new Rectangle().color(PANEL_FILL));
         panel.child(bar(PANEL_W, 1).top(0));
@@ -78,54 +67,76 @@ public class EmojiPackScreen extends CustomModularScreen {
         panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
 
         List<PackRow> rows = new ArrayList<>();
-        for (EmojiPacks.Pack pack : this.packs) {
-            rows.add(new PackRow(this, pack));
+        for (EmojiPacks.Pack pack : browser.packs) {
+            rows.add(new PackRow(browser, pack));
         }
         if (!rows.isEmpty()) {
             panel.child(
                     new Grid().width(PANEL_W - 10).height(PANEL_H - TOOLBAR_H - 24).left(5).top(TOOLBAR_H + 3)
                             .scrollable(new VerticalScrollData(true)).gridOf(1, rows));
         }
-        panel.child(Flow.row().size(PANEL_W - 10, 10).left(5).bottom(4).overlay(new StatusLine()));
+        panel.child(Flow.row().size(PANEL_W - 10, 10).left(5).bottom(4).overlay(new StatusLine(browser)));
         panel.child(bar(PANEL_W - 2, 1).left(1).bottom(TOOLBAR_H));
         return panel;
-    }
-
-    private void download(EmojiPacks.Pack pack) {
-        if (this.busy) {
-            return;
-        }
-        this.busy = true;
-        this.failed = false;
-        this.status = I18n.format("emojiful.menu.packs.downloading", pack.name);
-        Thread thread = new Thread(() -> {
-            try {
-                EmojiPacks.install(pack);
-                Minecraft.getMinecraft().func_152344_a(() -> {
-                    this.busy = false;
-                    this.status = I18n.format("emojiful.menu.packs.done", pack.name);
-                    ClientEmojiHandler.reload();
-                });
-            } catch (Exception e) {
-                Constants.LOG.warn("Could not download the emoji pack " + pack.name, e);
-                Minecraft.getMinecraft().func_152344_a(() -> {
-                    this.busy = false;
-                    this.failed = true;
-                    this.status = I18n.format("emojiful.menu.packs.failed", String.valueOf(e.getMessage()));
-                });
-            }
-        }, "Emojiful Pack Download");
-        thread.setDaemon(true);
-        thread.start();
     }
 
     private static Flow bar(int width, int height) {
         return Flow.row().size(width, height).background(new Rectangle().color(PANEL_BORDER));
     }
 
+    /**
+     * Holds the packs and the download state that the rows and the status line of the panel share.
+     */
+    private static final class Browser {
+
+        private final List<EmojiPacks.Pack> packs;
+
+        private volatile String status;
+        private volatile boolean failed;
+        private volatile boolean busy;
+
+        private Browser(List<EmojiPacks.Pack> packs, String error) {
+            this.packs = packs == null ? new ArrayList<>() : packs;
+            if (error != null) {
+                this.status = error;
+                this.failed = true;
+            } else if (this.packs.isEmpty()) {
+                this.status = I18n.format("emojiful.menu.packs.no_index");
+            }
+        }
+
+        private void download(EmojiPacks.Pack pack) {
+            if (this.busy) {
+                return;
+            }
+            this.busy = true;
+            this.failed = false;
+            this.status = I18n.format("emojiful.menu.packs.downloading", pack.name);
+            Thread thread = new Thread(() -> {
+                try {
+                    EmojiPacks.install(pack);
+                    Minecraft.getMinecraft().func_152344_a(() -> {
+                        this.busy = false;
+                        this.status = I18n.format("emojiful.menu.packs.done", pack.name);
+                        ClientEmojiHandler.reload();
+                    });
+                } catch (Exception e) {
+                    Constants.LOG.warn("Could not download the emoji pack " + pack.name, e);
+                    Minecraft.getMinecraft().func_152344_a(() -> {
+                        this.busy = false;
+                        this.failed = true;
+                        this.status = I18n.format("emojiful.menu.packs.failed", String.valueOf(e.getMessage()));
+                    });
+                }
+            }, "Emojiful Pack Download");
+            thread.setDaemon(true);
+            thread.start();
+        }
+    }
+
     private static final class PackRow extends ButtonWidget<PackRow> {
 
-        private PackRow(EmojiPackScreen screen, EmojiPacks.Pack pack) {
+        private PackRow(Browser browser, EmojiPacks.Pack pack) {
             boolean installed = EmojiPacks.installedFile(pack).isFile();
             size(PANEL_W - 10, ROW_H);
             background(new Rectangle().color(0x00000000));
@@ -137,17 +148,23 @@ public class EmojiPackScreen extends CustomModularScreen {
             child(IKey.str(label).asWidget().right(6).top(4).color(TEXT_MUTED));
             addTooltipLine(I18n.format("emojiful.menu.packs.add"));
             onMouseTapped(mouseButton -> {
-                screen.download(pack);
+                browser.download(pack);
                 return true;
             });
         }
     }
 
-    private final class StatusLine implements IDrawable {
+    private static final class StatusLine implements IDrawable {
+
+        private final Browser browser;
+
+        private StatusLine(Browser browser) {
+            this.browser = browser;
+        }
 
         @Override
         public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
-            String text = EmojiPackScreen.this.status;
+            String text = this.browser.status;
             if (text == null || text.isEmpty()) {
                 return;
             }
@@ -157,7 +174,7 @@ public class EmojiPackScreen extends CustomModularScreen {
                 fitted = fitted.substring(0, fitted.length() - 3) + "...";
             }
             minecraft.fontRenderer
-                    .drawStringWithShadow(fitted, x, y + 1, EmojiPackScreen.this.failed ? TEXT_ERROR : TEXT_MUTED);
+                    .drawStringWithShadow(fitted, x, y + 1, this.browser.failed ? TEXT_ERROR : TEXT_MUTED);
         }
     }
 }

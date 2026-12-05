@@ -40,7 +40,7 @@ public class ClientHandler {
             return;
         }
         if (!EmojiPacks.hasIndex()) {
-            ClientGUI.open(new EmojiPackScreen(EmojiPacks.bundled(), null));
+            openPackBrowser(EmojiPacks.bundled(), null);
             return;
         }
         fetchingPacks = true;
@@ -57,11 +57,22 @@ public class ClientHandler {
             final String message = error;
             Minecraft.getMinecraft().func_152344_a(() -> {
                 fetchingPacks = false;
-                ClientGUI.open(new EmojiPackScreen(result, message));
+                openPackBrowser(result, message);
             });
         }, "Emojiful Pack Index");
         thread.setDaemon(true);
         thread.start();
+    }
+
+    /**
+     * Opens the browser and keeps a broken screen from taking the running game down with it.
+     */
+    private static void openPackBrowser(List<EmojiPacks.Pack> packs, String error) {
+        try {
+            ClientGUI.open(new EmojiPackScreen(packs, error));
+        } catch (Exception e) {
+            Constants.LOG.error("Could not open the emoji pack browser", e);
+        }
     }
 
     @SubscribeEvent
