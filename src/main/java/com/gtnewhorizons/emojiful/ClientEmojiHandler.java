@@ -1,87 +1,68 @@
 package com.gtnewhorizons.emojiful;
 
-import java.io.StringReader;
+import java.io.InputStreamReader;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.Comparator;
-import java.util.HashMap;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.stream.Collectors;
 
-import com.esotericsoftware.yamlbeans.YamlReader;
-import com.google.gson.JsonElement;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.resources.IResource;
+import net.minecraft.util.ResourceLocation;
+
+import com.google.gson.Gson;
 import com.gtnewhorizons.emojiful.api.Emoji;
 import com.gtnewhorizons.emojiful.api.EmojiCategory;
-import com.gtnewhorizons.emojiful.api.EmojiFromGithub;
-import com.gtnewhorizons.emojiful.api.EmojiFromTwitmoji;
-import com.gtnewhorizons.emojiful.network.PacketEmojiSync;
+import com.gtnewhorizons.emojiful.api.EmojiDefinition;
 import com.gtnewhorizons.emojiful.render.EmojiRenderer;
-import com.gtnewhorizons.emojiful.util.EmojifulUtil;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 
 public class ClientEmojiHandler {
 
+    public static final String DEFAULT_GROUP = "General";
     public static final List<EmojiCategory> CATEGORIES = new ArrayList<>();
-    public static List<String> ALL_EMOJIS = new ArrayList<>();
-    public static HashMap<EmojiCategory, List<Emoji[]>> SORTED_EMOJIS_FOR_SELECTION = new LinkedHashMap<>();
-    public static List<Emoji> EMOJI_WITH_TEXTS = new ArrayList<>();
     public static final List<Emoji> SERVER_EMOJIS = new ArrayList<>();
-    public static int lineAmount;
+
+    private static final List<EmojiCategory> SERVER_CATEGORIES = new ArrayList<>();
+    private static final ResourceLocation DEFINITIONS = new ResourceLocation(Constants.MOD_ID, "emojis.json");
 
     public static void setup() {
-        preInitEmojis();
+        if (EmojifulConfig.getProfanityFilter()) {
+            ProfanityFilter.loadConfigs();
+        }
+        loadFromResourcePacks();
         indexEmojis();
-        Constants.LOG.info("Loaded " + Constants.EMOJI_LIST.size() + " emojis");
     }
 
     public static void indexEmojis() {
-        lineAmount = 0;
-        ALL_EMOJIS = Constants.EMOJI_LIST.stream().map(emoji -> emoji.strings).flatMap(Collection::stream)
-                .collect(Collectors.toList());
-        SORTED_EMOJIS_FOR_SELECTION = new LinkedHashMap<>();
-        for (EmojiCategory category : CATEGORIES) {
-            ++lineAmount;
-            Emoji[] array = new Emoji[9];
-            int i = 0;
-            for (Emoji emoji : Constants.EMOJI_MAP.getOrDefault(category.name(), new ArrayList<>())) {
-                array[i] = emoji;
-                ++i;
-                if (i >= array.length) {
-                    SORTED_EMOJIS_FOR_SELECTION.computeIfAbsent(category, s -> new ArrayList<>()).add(array);
-                    array = new Emoji[9];
-                    i = 0;
-                    ++lineAmount;
-                }
-            }
-            if (i > 0) {
-                SORTED_EMOJIS_FOR_SELECTION.computeIfAbsent(category, s -> new ArrayList<>()).add(array);
-                ++lineAmount;
-            }
-        }
         EmojiRenderer.rebuildIndex();
     }
 
-    public static void addServerEmojis(List<PacketEmojiSync.EmojiEntry> entries) {
-        removeServerEmojis();
-        for (PacketEmojiSync.EmojiEntry entry : entries) {
-            if (entry.name == null || entry.strings.isEmpty()) {
-                continue;
-            }
-            EmojiFromGithub emoji = new EmojiFromGithub();
-            emoji.name = entry.name;
-            emoji.url = entry.url;
-            emoji.strings.addAll(entry.strings);
-            emoji.worldBased = true;
-            String category = entry.category == null ? "Server" : entry.category;
-            if (CATEGORIES.stream().noneMatch(c -> c.name().equals(category))) {
-                CATEGORIES.add(0, new EmojiCategory(category, true));
-            }
-            Constants.EMOJI_MAP.computeIfAbsent(category, s -> new ArrayList<>()).add(emoji);
-            Constants.EMOJI_LIST.add(emoji);
-            SERVER_EMOJIS.add(emoji);
+    public static void loadFromResourcePacks() {
+        if (!EmojifulConfig.loadResourcepack()) {
+            return;
         }
+        int loaded = Constants.EMOJI_LIST.size();
+        try {
+            for (IResource resource : Minecraft.getMinecraft().getResourceManager().getAllResources(DEFINITIONS)) {
+                try (Reader reader = new InputStreamReader(resource.getInputStream(), StandardCharsets.UTF_8)) {
+                    addDefinitions(new Gson().fromJson(reader, EmojiDefinition[].class), false);
+                } catch (Exception e) {
+                    Constants.LOG.error("Could not read an emoji definition", e);
+                }
+            }
+        } catch (Exception e) {
+            Constants.LOG.info(
+                    "No emoji definitions found, add assets/" + Constants.MOD_ID
+                            + "/emojis.json to a resource pack to create emojis");
+            return;
+        }
+        Constants.LOG.info("Loaded " + (Constants.EMOJI_LIST.size() - loaded) + " emojis from resource packs");
+    }
+
+    public static void addServerEmojis(List<EmojiDefinition> definitions) {
+        removeServerEmojis();
+        addDefinitions(definitions.toArray(new EmojiDefinition[0]), true);
         indexEmojis();
         Constants.LOG.info("Loaded " + SERVER_EMOJIS.size() + " emojis from the server");
     }
@@ -89,6 +70,66 @@ public class ClientEmojiHandler {
     public static void clearServerEmojis() {
         removeServerEmojis();
         indexEmojis();
+    }
+
+    private static void addDefinitions(EmojiDefinition[] definitions, boolean worldBased) {
+        if (definitions == null) {
+            return;
+        }
+        for (EmojiDefinition definition : definitions) {
+            if (definition == null || definition.name == null) {
+                continue;
+            }
+            String source = definition.resolveSource();
+            List<String> keys = definition.resolveKeys();
+            if (source == null || keys.isEmpty()) {
+                Constants.LOG.warn(
+                        "Skipping the emoji " + definition.name + ", it needs a key and a url or a path to a texture");
+                continue;
+            }
+            if (find(definition.name) != null) {
+                Constants.LOG.warn("Skipping the emoji " + definition.name + ", it is defined more than once");
+                continue;
+            }
+            Emoji emoji = new Emoji();
+            emoji.name = definition.name;
+            emoji.group = definition.group == null || definition.group.trim().isEmpty() ? DEFAULT_GROUP
+                    : definition.group.trim();
+            emoji.keys.addAll(keys);
+            if (source.startsWith("http://") || source.startsWith("https://")) {
+                emoji.url = source;
+            } else {
+                emoji.path = source;
+            }
+            Constants.EMOJI_LIST.add(emoji);
+            Constants.EMOJI_MAP.computeIfAbsent(emoji.group, name -> new ArrayList<>()).add(emoji);
+            addCategory(emoji.group, worldBased);
+            if (worldBased) {
+                SERVER_EMOJIS.add(emoji);
+            }
+        }
+    }
+
+    private static Emoji find(String name) {
+        for (Emoji emoji : Constants.EMOJI_LIST) {
+            if (name.equals(emoji.name)) {
+                return emoji;
+            }
+        }
+        return null;
+    }
+
+    private static void addCategory(String name, boolean worldBased) {
+        for (EmojiCategory category : CATEGORIES) {
+            if (category.name().equals(name)) {
+                return;
+            }
+        }
+        EmojiCategory category = new EmojiCategory(name);
+        CATEGORIES.add(category);
+        if (worldBased) {
+            SERVER_CATEGORIES.add(category);
+        }
     }
 
     private static void removeServerEmojis() {
@@ -103,84 +144,8 @@ public class ClientEmojiHandler {
         }
         SERVER_EMOJIS.clear();
         Constants.EMOJI_MAP.entrySet().removeIf(entry -> entry.getValue().isEmpty());
-        CATEGORIES.removeIf(category -> category.worldBased() && !Constants.EMOJI_MAP.containsKey(category.name()));
-    }
-
-    private static void preInitEmojis() {
-        CATEGORIES.addAll(
-                Arrays.asList(
-                        "Smileys & Emotion",
-                        "Animals & Nature",
-                        "Food & Drink",
-                        "Activities",
-                        "Travel & Places",
-                        "Objects",
-                        "Symbols",
-                        "Flags").stream().map(s -> new EmojiCategory(s, false)).collect(Collectors.toList()));
-        if (EmojifulConfig.loadCustom()) {
-            loadCustomEmojis();
-        }
-        if (EmojifulConfig.loadTwemoji()) {
-            loadTwemojis();
-        }
-        if (EmojifulConfig.getProfanityFilter()) {
-            ProfanityFilter.loadConfigs();
-        }
-    }
-
-    @SuppressWarnings("unchecked")
-    private static void loadCustomEmojis() {
-        try {
-            YamlReader reader = new YamlReader(
-                    new StringReader(
-                            EmojifulUtil.readStringFromURL(
-                                    "https://raw.githubusercontent.com/InnovativeOnlineIndustries/emojiful-assets/master/Categories.yml")));
-            ArrayList<String> categories = (ArrayList<String>) reader.read();
-            for (String category : categories) {
-                CATEGORIES.add(0, new EmojiCategory(category.replace(".yml", ""), false));
-                List<Emoji> emojis = EmojifulUtil.readCategory(category);
-                Constants.EMOJI_LIST.addAll(emojis);
-                Constants.EMOJI_MAP.put(category.replace(".yml", ""), emojis);
-            }
-        } catch (Exception e) {
-            Constants.error = true;
-            Constants.LOG.error("An exception was caught whilst loading custom emojis", e);
-        }
-    }
-
-    public static void loadTwemojis() {
-        try {
-            for (JsonElement element : EmojifulUtil
-                    .readJsonFromUrl("https://raw.githubusercontent.com/iamcal/emoji-data/master/emoji.json")
-                    .getAsJsonArray()) {
-                if (element.getAsJsonObject().get("has_img_twitter").getAsBoolean()) {
-                    EmojiFromTwitmoji emoji = new EmojiFromTwitmoji();
-                    emoji.name = element.getAsJsonObject().get("short_name").getAsString();
-                    emoji.location = element.getAsJsonObject().get("image").getAsString();
-                    emoji.sort = element.getAsJsonObject().get("sort_order").getAsInt();
-                    element.getAsJsonObject().get("short_names").getAsJsonArray()
-                            .forEach(jsonElement -> emoji.strings.add(":" + jsonElement.getAsString() + ":"));
-                    if (emoji.strings.contains(":face_with_symbols_on_mouth:")) {
-                        emoji.strings.add(":swear:");
-                    }
-                    if (!element.getAsJsonObject().get("texts").isJsonNull()) {
-                        element.getAsJsonObject().get("texts").getAsJsonArray()
-                                .forEach(jsonElement -> emoji.texts.add(jsonElement.getAsString()));
-                    }
-                    Constants.EMOJI_MAP.computeIfAbsent(
-                            element.getAsJsonObject().get("category").getAsString(),
-                            s -> new ArrayList<>()).add(emoji);
-                    Constants.EMOJI_LIST.add(emoji);
-                    if (!emoji.texts.isEmpty()) {
-                        EMOJI_WITH_TEXTS.add(emoji);
-                    }
-                }
-            }
-            EMOJI_WITH_TEXTS.sort(Comparator.comparingInt(o -> o.sort));
-            Constants.EMOJI_MAP.values().forEach(emojis -> emojis.sort(Comparator.comparingInt(o -> o.sort)));
-        } catch (Exception e) {
-            Constants.error = true;
-            Constants.LOG.error("Emojiful found an error while loading", e);
-        }
+        CATEGORIES.removeIf(
+                category -> SERVER_CATEGORIES.contains(category) && !Constants.EMOJI_MAP.containsKey(category.name()));
+        SERVER_CATEGORIES.clear();
     }
 }

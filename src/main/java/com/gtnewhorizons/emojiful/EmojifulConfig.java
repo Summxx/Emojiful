@@ -11,11 +11,9 @@ public class EmojifulConfig {
     private static boolean renderEmoji = true;
     private static boolean showEmojiSelector = true;
     private static boolean showEmojiAutocomplete = true;
-    private static boolean loadTwemoji = true;
-    private static boolean loadCustom = true;
+    private static boolean loadResourcepack = true;
     private static boolean loadDatapack = true;
     private static boolean loadGifEmojis = true;
-    private static boolean shortEmojiReplacement = true;
     private static boolean profanityFilter = false;
     private static String profanityFilterReplacement = ":swear:";
 
@@ -37,23 +35,13 @@ public class EmojifulConfig {
                 CATEGORY_GENERAL,
                 true,
                 "Load animated emojis, if disabled they will be a still image");
-        shortEmojiReplacement = config.getBoolean(
-                "short_emoji_replacement",
-                CATEGORY_GENERAL,
-                true,
-                "Replace short versions of emoji like :) into :smile: so they can be rendered as emoji");
-        loadTwemoji = config.getBoolean(
-                "twemoji",
+        loadResourcepack = config.getBoolean(
+                "resourcepack",
                 CATEGORY_EMOJI_TYPES,
                 true,
-                "Loads Twemojis used in sites like Twitter and Discord");
-        loadCustom = config
-                .getBoolean("custom", CATEGORY_EMOJI_TYPES, true, "Loads custom emojis provided by Emojiful");
-        loadDatapack = config.getBoolean(
-                "datapack",
-                CATEGORY_EMOJI_TYPES,
-                true,
-                "Loads datapack emojis provided by the server you join");
+                "Loads emojis defined by resource packs in assets/<modid>/emojis.json");
+        loadDatapack = config
+                .getBoolean("datapack", CATEGORY_EMOJI_TYPES, true, "Loads emojis defined by the server you join");
         profanityFilter = config
                 .getBoolean("enabled", CATEGORY_PROFANITY_FILTER, false, "Replace bad words with an emoji");
         profanityFilterReplacement = config.getString(
@@ -90,16 +78,8 @@ public class EmojifulConfig {
         return renderEmoji;
     }
 
-    public static boolean shortEmojiReplacement() {
-        return shortEmojiReplacement;
-    }
-
-    public static boolean loadTwemoji() {
-        return loadTwemoji;
-    }
-
-    public static boolean loadCustom() {
-        return loadCustom;
+    public static boolean loadResourcepack() {
+        return loadResourcepack;
     }
 
     public static boolean loadDatapack() {
