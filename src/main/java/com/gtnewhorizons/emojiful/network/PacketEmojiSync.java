@@ -49,7 +49,10 @@ public class PacketEmojiSync implements IMessage {
         @Override
         public IMessage onMessage(PacketEmojiSync message, MessageContext ctx) {
             final List<EmojiDefinition> definitions = message.getDefinitions();
-            Minecraft.getMinecraft().func_152344_a(() -> ClientEmojiHandler.addServerEmojis(definitions));
+            Minecraft.getMinecraft().func_152344_a(() -> {
+                ClientEmojiHandler.addServerEmojis(definitions);
+                ClientEmojiHandler.logSummary();
+            });
             return null;
         }
     }

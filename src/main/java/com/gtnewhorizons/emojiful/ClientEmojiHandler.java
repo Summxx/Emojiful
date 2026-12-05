@@ -114,7 +114,7 @@ public class ClientEmojiHandler {
         RESOURCEPACK_COUNT = 0;
     }
 
-    private static void logSummary() {
+    public static void logSummary() {
         Constants.LOG.info(
                 "Emojiful loaded {} emojis in {} categories; resource packs: {}, server: {}, profanity filter: {}",
                 Constants.EMOJI_LIST.size(),
