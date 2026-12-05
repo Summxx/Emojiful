@@ -13,4 +13,3 @@ pluginManagement {
 }
 
 rootProject.name = 'Emojiful'
-include("Common", "Forge")

@@ -1,17 +1,132 @@
-subprojects {
-    
-    apply plugin: 'java'
-    
-    java.toolchain.languageVersion = JavaLanguageVersion.of(17)
-    java.withSourcesJar()
-    java.withJavadocJar()
-        
-    jar {
-        from(rootProject.file("LICENSE")) {
-            rename { "${it}_${mod_name}" }
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+        maven { url = 'https://maven.parchmentmc.org' }
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath group: 'net.minecraftforge.gradle', name: 'ForgeGradle', version: '6.0.54'
+        classpath 'org.parchmentmc:librarian:1.+'
+        classpath 'org.spongepowered:mixingradle:0.7.+'
+        classpath 'gradle.plugin.com.github.johnrengelman:shadow:7.1.2'
+    }
+}
+
+apply plugin: 'java'
+apply plugin: 'eclipse'
+apply plugin: 'maven-publish'
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'org.parchmentmc.librarian.forgegradle'
+apply plugin: 'org.spongepowered.mixin'
+apply plugin: 'com.github.johnrengelman.shadow'
+
+archivesBaseName = "${build_file_name}-Forge-${minecraft_version}"
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    withSourcesJar()
+    withJavadocJar()
+}
+
+minecraft {
+    accessTransformer = file("src/main/resources/META-INF/accesstransformer.cfg")
+    mappings channel: 'parchment', version: "${parchment_version}-${parchment_minecraft_version}"
+    runs {
+        client {
+            workingDirectory project.file('run')
+            ideaModule "${rootProject.name}.${project.name}.main"
+            taskName 'Client'
+            args("--username", "Dev####")
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                modClientRun {
+                    source sourceSets.main
+                }
+            }
         }
-        manifest {
-            attributes([
+
+        server {
+            workingDirectory project.file('runServer')
+            ideaModule "${rootProject.name}.${project.name}.main"
+            taskName 'Server'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                modServerRun {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        data {
+            workingDirectory project.file('run')
+            ideaModule "${rootProject.name}.${project.name}.main"
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+            taskName 'Data'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                modDataRun {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+
+configurations {
+    shade
+    implementation.extendsFrom shade
+}
+
+repositories {
+
+    mavenCentral()
+
+    maven {
+        name = 'Sponge / Mixin'
+        url = 'https://repo.spongepowered.org/repository/maven-public/'
+    }
+
+    maven {
+        name = 'BlameJared Maven (CrT / Bookshelf)'
+        url = 'https://maven.blamejared.com'
+    }
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+    maven {
+        name = 'ParchmentMC'
+        url = 'https://maven.parchmentmc.org'
+    }
+    maven {
+        // location of the maven that hosts JEI files
+        name = "Progwml6 maven"
+        url = "https://dvs1.progwml6.com/files/maven/"
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    compileOnly group: 'com.google.code.findbugs', name: 'jsr305', version: '3.0.1'
+    annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
+    minecraftLibrary 'com.esotericsoftware.yamlbeans:yamlbeans:1.15'
+    shade 'com.esotericsoftware.yamlbeans:yamlbeans:1.15'
+}
+
+jar {
+    from(file("LICENSE.md")) {
+        rename { "${it}_${mod_name}" }
+    }
+    manifest {
+        attributes([
                 'Specification-Title'     : mod_name,
                 'Specification-Vendor'    : mod_author,
                 'Specification-Version'   : project.jar.archiveVersion,
@@ -22,75 +137,56 @@ subprojects {
                 'Timestampe'              : System.currentTimeMillis(),
                 'Built-On-Java'           : "${System.getProperty('java.vm.version')} (${System.getProperty('java.vm.vendor')})",
                 'Build-On-Minecraft'      : minecraft_version
-            ])
-        }
+        ])
     }
+    destinationDirectory = layout.buildDirectory.dir('devlibs')
+    finalizedBy 'reobfJar'
+}
 
-    sourcesJar {
-        from(rootProject.file("LICENSE")) {
-            rename { "${it}_${mod_name}" }
-        }
+sourcesJar {
+    from(file("LICENSE.md")) {
+        rename { "${it}_${mod_name}" }
     }
+}
 
-    repositories {
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 17
+}
 
-        mavenCentral()
+// Disables Gradle's custom module metadata from being published to maven. The
+// metadata includes mapped dependencies which are not reasonably consumable by
+// other mod developers.
+tasks.withType(GenerateModuleMetadata) {
+    enabled = false
+}
 
-        maven {
-            name = 'Sponge / Mixin'
-            url = 'https://repo.spongepowered.org/repository/maven-public/'
-        }
+shadowJar {
+    configurations = [project.configurations.shade]
+    archiveClassifier = ""
+    relocate 'com.esoteric.yamlbeans', 'com.hrznstudio.emojiful.shaded.yamlbeans'
+    finalizedBy 'reobfShadowJar'
+}
 
-        maven {
-            name = 'BlameJared Maven (CrT / Bookshelf)'
-            url = 'https://maven.blamejared.com'
-        }
-        maven {
-            url "https://cursemaven.com"
-            content {
-                includeGroup "curse.maven"
-            }
-        }
-        maven {
-            name = 'ParchmentMC'
-            url = 'https://maven.parchmentmc.org'
-        }
-        maven {
-            // location of the maven that hosts JEI files
-            name = "Progwml6 maven"
-            url = "https://dvs1.progwml6.com/files/maven/"
-        }
+assemble.dependsOn shadowJar
+
+reobf {
+    shadowJar {}
+}
+
+processResources {
+
+    def buildProps = project.properties.clone()
+
+    inputs.property "version", project.version
+
+    filesMatching(['pack.mcmeta']) {
+
+        expand buildProps
     }
+}
 
-    tasks.withType(JavaCompile).configureEach {
-    
-        it.options.encoding = 'UTF-8'
-        it.options.release = 17
-    }
-
-    // Disables Gradle's custom module metadata from being published to maven. The
-    // metadata includes mapped dependencies which are not reasonably consumable by
-    // other mod developers.
-    tasks.withType(GenerateModuleMetadata) {
-        enabled = false
-    }
-    task assembleSubProjects() {
-        var props = rootProject.getProperties()
-        if (!rootProject.file("buildOutput").exists()){
-            rootProject.file("buildOutput").mkdir()
-        }
-        var finalProjectName = project.getName().substring(0, 1).toUpperCase() + project.getName().substring(1)
-        var fileName = "${props.get("built_name")}-${finalProjectName}-${minecraft_version}-${props.get("version")}.jar"
-        var sourceFileName = "${props.get("built_name")}-${finalProjectName}-${minecraft_version}-${props.get("version")}-sources.jar"
-        project.file("build/libs/${fileName}").renameTo(rootProject.file("buildOutput/${fileName}"))
-        if (project.getName().equals("Forge")){
-            project.file("build/libs/${sourceFileName}").renameTo(rootProject.file("buildOutput/${sourceFileName}"))
-        }
-        else {
-            project.file("build/devlibs/${sourceFileName}").renameTo(rootProject.file("buildOutput/${sourceFileName}"))
-        }
-    }
-
-    assembleSubProjects.group = "build"
-
+mixin {
+    add sourceSets.main, "emojiful.refmap.json"
+    config "emojiful.mixins.json"
 }
