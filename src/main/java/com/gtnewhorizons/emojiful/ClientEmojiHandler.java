@@ -1,46 +1,95 @@
 package com.gtnewhorizons.emojiful;
 
-import java.io.InputStreamReader;
-import java.io.Reader;
-import java.nio.charset.StandardCharsets;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.net.JarURLConnection;
+import java.net.URL;
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.Enumeration;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.jar.JarEntry;
+import java.util.jar.JarFile;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.resources.IResource;
-import net.minecraft.util.ResourceLocation;
+
+import org.apache.commons.io.IOUtils;
 
 import com.google.gson.Gson;
+import com.google.gson.reflect.TypeToken;
 import com.gtnewhorizons.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.EmojiCache;
 import com.gtnewhorizons.emojiful.api.EmojiCategory;
 import com.gtnewhorizons.emojiful.api.EmojiDefinition;
 import com.gtnewhorizons.emojiful.api.EmojiProvider;
+import com.gtnewhorizons.emojiful.client.EmojiFavorites;
 import com.gtnewhorizons.emojiful.render.EmojiRenderer;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 
 public class ClientEmojiHandler {
 
     public static final String DEFAULT_GROUP = "General";
+    public static final String DEFINITIONS_DIR = "assets/" + Constants.MOD_ID + "/emoji";
     public static final List<EmojiCategory> CATEGORIES = new ArrayList<>();
     public static final List<Emoji> SERVER_EMOJIS = new ArrayList<>();
 
+    private static final String DEFINITIONS_SUFFIX = ".json";
+    private static final String PACK_SUFFIX = ".pack.json";
+    private static final String PACKS_DIR = "config/emojiful/packs";
+    private static final TypeToken<Map<String, EmojiDefinition>> PACK_TYPE = new TypeToken<Map<String, EmojiDefinition>>() {};
+    private static final Set<String> NAMES = new HashSet<>();
+    private static final int PRELOAD_LIMIT = 64;
     private static final List<EmojiCategory> SERVER_CATEGORIES = new ArrayList<>();
     private static List<EmojiDefinition> SERVER_DEFINITIONS = new ArrayList<>();
     private static int RESOURCEPACK_COUNT;
     private static int SKIPPED_COUNT;
-    private static final ResourceLocation DEFINITIONS = new ResourceLocation(Constants.MOD_ID, "emojis.json");
 
     public static void setup() {
         if (EmojifulConfig.getProfanityFilter()) {
             ProfanityFilter.loadConfigs();
         }
+        EmojiFavorites.load();
         loadFromResourcePacks();
         indexEmojis();
         logSummary();
+        preload(Constants.EMOJI_LIST, PRELOAD_LIMIT);
+    }
+
+    /**
+     * Only the first few emojis are loaded up front, everything else is streamed in when it is drawn for the first
+     * time. With thousands of emojis in the packs this keeps the start of the game responsive.
+     */
+    private static void preload(List<Emoji> emojis, int limit) {
+        int count = Math.min(limit, emojis.size());
+        for (int i = 0; i < count; ++i) {
+            emojis.get(i).checkLoad();
+        }
     }
 
     public static void indexEmojis() {
+        sortEmojis();
         EmojiRenderer.rebuildIndex();
+    }
+
+    private static void sortEmojis() {
+        Comparator<Emoji> byName = Comparator.comparing(emoji -> lower(emoji.name));
+        Constants.EMOJI_LIST.sort(Comparator.comparing((Emoji emoji) -> lower(emoji.group)).thenComparing(byName));
+        for (List<Emoji> emojis : Constants.EMOJI_MAP.values()) {
+            emojis.sort(byName);
+        }
+        CATEGORIES.sort(Comparator.comparing(category -> lower(category.name())));
+    }
+
+    private static String lower(String value) {
+        return value == null ? "" : value.toLowerCase(Locale.ROOT);
     }
 
     public static void loadFromResourcePacks() {
@@ -48,22 +97,156 @@ public class ClientEmojiHandler {
             return;
         }
         int loaded = Constants.EMOJI_LIST.size();
-        try {
-            for (IResource resource : Minecraft.getMinecraft().getResourceManager().getAllResources(DEFINITIONS)) {
-                try (Reader reader = new InputStreamReader(resource.getInputStream(), StandardCharsets.UTF_8)) {
-                    addDefinitions(new Gson().fromJson(reader, EmojiDefinition[].class), false);
-                } catch (Exception e) {
-                    Constants.LOG.error("Could not read an emoji definition", e);
+        Map<String, String> files = readDefinitionFiles();
+        Gson gson = new Gson();
+        int packs = 0;
+        for (Map.Entry<String, String> file : files.entrySet()) {
+            String name = file.getKey();
+            try {
+                if (name.toLowerCase(Locale.ROOT).endsWith(PACK_SUFFIX)) {
+                    ++packs;
+                    addPack(gson, file.getValue());
+                } else {
+                    addDefinitions(
+                            new EmojiDefinition[] { gson.fromJson(file.getValue(), EmojiDefinition.class) },
+                            false);
                 }
+            } catch (Exception e) {
+                Constants.LOG.error("Could not read the emoji definition " + name, e);
             }
-        } catch (Exception e) {
-            Constants.LOG.info(
-                    "No emoji definitions found, add assets/" + Constants.MOD_ID
-                            + "/emojis.json to a resource pack to create emojis");
-            return;
         }
         RESOURCEPACK_COUNT = Constants.EMOJI_LIST.size() - loaded;
-        Constants.LOG.info("Loaded " + RESOURCEPACK_COUNT + " emojis from resource packs");
+        if (files.isEmpty()) {
+            Constants.LOG.info(
+                    "No emoji definitions found, add a pack or a json file per emoji to " + DEFINITIONS_DIR
+                            + " to create emojis");
+        } else {
+            Constants.LOG.info(
+                    "Loaded " + RESOURCEPACK_COUNT
+                            + " emojis from "
+                            + files.size()
+                            + " definition files and "
+                            + packs
+                            + " packs");
+        }
+    }
+
+    /**
+     * A pack maps every emoji name to its definition, so one file can hold thousands of emojis.
+     */
+    private static void addPack(Gson gson, String json) {
+        Map<String, EmojiDefinition> pack = gson.fromJson(json, PACK_TYPE.getType());
+        if (pack == null || pack.isEmpty()) {
+            return;
+        }
+        List<EmojiDefinition> definitions = new ArrayList<>(pack.size());
+        for (Map.Entry<String, EmojiDefinition> entry : pack.entrySet()) {
+            EmojiDefinition definition = entry.getValue();
+            if (definition == null) {
+                continue;
+            }
+            if (definition.name == null || definition.name.trim().isEmpty()) {
+                definition.name = entry.getKey();
+            }
+            definitions.add(definition);
+        }
+        addDefinitions(definitions.toArray(new EmojiDefinition[0]), false);
+    }
+
+    private static Map<String, String> readDefinitionFiles() {
+        Map<String, String> files = new LinkedHashMap<>();
+        try {
+            Enumeration<URL> roots = ClientEmojiHandler.class.getClassLoader().getResources(DEFINITIONS_DIR);
+            while (roots.hasMoreElements()) {
+                URL root = roots.nextElement();
+                try {
+                    if ("jar".equals(root.getProtocol())) {
+                        readFromJar(root, files);
+                    } else if ("file".equals(root.getProtocol())) {
+                        readFromDirectory(new File(root.toURI()), files);
+                    }
+                } catch (Exception e) {
+                    Constants.LOG.warn("Could not read the emoji definitions at " + root, e);
+                }
+            }
+        } catch (IOException e) {
+            Constants.LOG.warn("Could not look up the emoji definitions", e);
+        }
+        readConfigPacks(files);
+        return files;
+    }
+
+    private static void readConfigPacks(Map<String, String> files) {
+        File directory = new File(Minecraft.getMinecraft().mcDataDir, PACKS_DIR);
+        File[] children = directory.listFiles();
+        if (children == null) {
+            return;
+        }
+        Arrays.sort(children);
+        for (File child : children) {
+            String name = child.getName();
+            if (!child.isFile() || !name.toLowerCase(Locale.ROOT).endsWith(PACK_SUFFIX)) {
+                continue;
+            }
+            try (InputStream stream = new FileInputStream(child)) {
+                files.put(PACKS_DIR + "/" + name, IOUtils.toString(stream, "UTF-8"));
+            } catch (IOException e) {
+                Constants.LOG.warn("Could not read the emoji pack " + child, e);
+            }
+        }
+    }
+
+    private static void readFromJar(URL root, Map<String, String> files) throws IOException {
+        JarURLConnection connection = (JarURLConnection) root.openConnection();
+        connection.setUseCaches(false);
+        String prefix = connection.getEntryName();
+        try (JarFile jar = connection.getJarFile()) {
+            Enumeration<JarEntry> entries = jar.entries();
+            while (entries.hasMoreElements()) {
+                JarEntry entry = entries.nextElement();
+                String name = entry.getName();
+                if (!name.startsWith(prefix + "/") || !name.toLowerCase(Locale.ROOT).endsWith(DEFINITIONS_SUFFIX)) {
+                    continue;
+                }
+                String key = name.substring(prefix.length() + 1);
+                if (files.containsKey(key)) {
+                    continue;
+                }
+                try (InputStream stream = jar.getInputStream(entry)) {
+                    files.put(key, IOUtils.toString(stream, "UTF-8"));
+                }
+            }
+        }
+    }
+
+    private static void readFromDirectory(File directory, Map<String, String> files) throws IOException {
+        readFromDirectory(directory, directory, files);
+    }
+
+    private static void readFromDirectory(File root, File directory, Map<String, String> files) throws IOException {
+        File[] children = directory.listFiles();
+        if (children == null) {
+            return;
+        }
+        Arrays.sort(children);
+        String rootPath = root.getAbsolutePath();
+        for (File child : children) {
+            if (child.isDirectory()) {
+                readFromDirectory(root, child, files);
+                continue;
+            }
+            if (!child.getName().toLowerCase(Locale.ROOT).endsWith(DEFINITIONS_SUFFIX)) {
+                continue;
+            }
+            // The style folders hold files with the same name, so the key keeps the relative path.
+            String key = child.getAbsolutePath().substring(rootPath.length() + 1).replace('\\', '/');
+            if (files.containsKey(key)) {
+                continue;
+            }
+            try (InputStream stream = new FileInputStream(child)) {
+                files.put(key, IOUtils.toString(stream, "UTF-8"));
+            }
+        }
     }
 
     public static void addServerEmojis(List<EmojiDefinition> definitions) {
@@ -71,6 +254,7 @@ public class ClientEmojiHandler {
         SERVER_DEFINITIONS = new ArrayList<>(definitions);
         addDefinitions(definitions.toArray(new EmojiDefinition[0]), true);
         indexEmojis();
+        preload(SERVER_EMOJIS, Integer.MAX_VALUE);
         Constants.LOG.info("Loaded " + SERVER_EMOJIS.size() + " emojis from the server");
     }
 
@@ -80,17 +264,10 @@ public class ClientEmojiHandler {
         indexEmojis();
     }
 
-    /**
-     * Drops every loaded emoji and reads the resource packs again. The definitions synced from the server are applied
-     * again as well, so no reconnect is needed.
-     */
     public static void reload() {
         reload(null);
     }
 
-    /**
-     * @param serverDefinitions definitions to apply as the server ones, null reuses the ones already synced
-     */
     public static void reload(List<EmojiDefinition> serverDefinitions) {
         resetEmojis();
         if (EmojifulConfig.getProfanityFilter()) {
@@ -109,6 +286,7 @@ public class ClientEmojiHandler {
     private static void resetEmojis() {
         Constants.EMOJI_LIST.clear();
         Constants.EMOJI_MAP.clear();
+        NAMES.clear();
         CATEGORIES.clear();
         SERVER_EMOJIS.clear();
         SERVER_CATEGORIES.clear();
@@ -153,7 +331,7 @@ public class ClientEmojiHandler {
                 skip("Skipping the emoji " + definition.name + ", it needs at least one key");
                 continue;
             }
-            if (find(definition.name) != null) {
+            if (!NAMES.add(definition.name)) {
                 skip("Skipping the emoji " + definition.name + ", it is defined more than once");
                 continue;
             }
@@ -173,6 +351,7 @@ public class ClientEmojiHandler {
             emoji.keys.addAll(keys);
             emoji.url = definition.url;
             emoji.path = definition.path;
+            emoji.cacheDirectory = worldBased ? EmojiCache.worldDirectory() : EmojiCache.globalDirectory();
             if (!emoji.hasSource()) {
                 skip("Skipping the emoji " + definition.name + ", it needs a url, a path or an api");
                 continue;
@@ -184,15 +363,6 @@ public class ClientEmojiHandler {
                 SERVER_EMOJIS.add(emoji);
             }
         }
-    }
-
-    private static Emoji find(String name) {
-        for (Emoji emoji : Constants.EMOJI_LIST) {
-            if (name.equals(emoji.name)) {
-                return emoji;
-            }
-        }
-        return null;
     }
 
     private static void addCategory(String name, boolean worldBased) {
@@ -216,6 +386,7 @@ public class ClientEmojiHandler {
             return;
         }
         for (Emoji emoji : SERVER_EMOJIS) {
+            NAMES.remove(emoji.name);
             Constants.EMOJI_LIST.remove(emoji);
             for (List<Emoji> emojis : Constants.EMOJI_MAP.values()) {
                 emojis.remove(emoji);

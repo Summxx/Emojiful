@@ -1,0 +1,2154 @@
+{
+  "checkered_flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":checkered_flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c1"
+  },
+  "triangular_flag_on_post_apple": {
+    "group": "Flags",
+    "keys": [
+      ":triangular_flag_on_post_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6a9"
+  },
+  "crossed_flags_apple": {
+    "group": "Flags",
+    "keys": [
+      ":crossed_flags_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38c"
+  },
+  "waving_black_flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":waving_black_flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f4"
+  },
+  "waving_white_flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":waving_white_flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f3-fe0f"
+  },
+  "rainbow-flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":rainbow-flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f3-fe0f-200d-1f308"
+  },
+  "transgender_flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":transgender_flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f3-fe0f-200d-26a7-fe0f"
+  },
+  "pirate_flag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":pirate_flag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f4-200d-2620-fe0f"
+  },
+  "flag-ac_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ac_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1e8"
+  },
+  "flag-ad_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ad_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1e9"
+  },
+  "flag-ae_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ae_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1ea"
+  },
+  "flag-af_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-af_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1eb"
+  },
+  "flag-ag_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ag_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1ec"
+  },
+  "flag-ai_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ai_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1ee"
+  },
+  "flag-al_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-al_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f1"
+  },
+  "flag-am_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-am_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f2"
+  },
+  "flag-ao_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ao_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f4"
+  },
+  "flag-aq_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aq_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f6"
+  },
+  "flag-ar_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ar_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f7"
+  },
+  "flag-as_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-as_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f8"
+  },
+  "flag-at_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-at_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1f9"
+  },
+  "flag-au_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-au_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1fa"
+  },
+  "flag-aw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1fc"
+  },
+  "flag-ax_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ax_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1fd"
+  },
+  "flag-az_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-az_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e6-1f1ff"
+  },
+  "flag-ba_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ba_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1e6"
+  },
+  "flag-bb_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bb_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1e7"
+  },
+  "flag-bd_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1e9"
+  },
+  "flag-be_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-be_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ea"
+  },
+  "flag-bf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1eb"
+  },
+  "flag-bg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ec"
+  },
+  "flag-bh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ed"
+  },
+  "flag-bi_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bi_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ee"
+  },
+  "flag-bj_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bj_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ef"
+  },
+  "flag-bl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f1"
+  },
+  "flag-bm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f2"
+  },
+  "flag-bn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f3"
+  },
+  "flag-bo_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f4"
+  },
+  "flag-bq_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bq_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f6"
+  },
+  "flag-br_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-br_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f7"
+  },
+  "flag-bs_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bs_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f8"
+  },
+  "flag-bt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1f9"
+  },
+  "flag-bv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1fb"
+  },
+  "flag-bw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1fc"
+  },
+  "flag-by_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-by_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1fe"
+  },
+  "flag-bz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e7-1f1ff"
+  },
+  "flag-ca_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ca_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1e6"
+  },
+  "flag-cc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1e8"
+  },
+  "flag-cd_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1e9"
+  },
+  "flag-cf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1eb"
+  },
+  "flag-cg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1ec"
+  },
+  "flag-ch_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ch_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1ed"
+  },
+  "flag-ci_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ci_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1ee"
+  },
+  "flag-ck_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ck_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f0"
+  },
+  "flag-cl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f1"
+  },
+  "flag-cm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f2"
+  },
+  "cn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":cn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f3"
+  },
+  "flag-co_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-co_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f4"
+  },
+  "flag-cp_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f5"
+  },
+  "flag-cr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1f7"
+  },
+  "flag-cu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1fa"
+  },
+  "flag-cv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1fb"
+  },
+  "flag-cw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1fc"
+  },
+  "flag-cx_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cx_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1fd"
+  },
+  "flag-cy_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1fe"
+  },
+  "flag-cz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e8-1f1ff"
+  },
+  "de_apple": {
+    "group": "Flags",
+    "keys": [
+      ":de_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1ea"
+  },
+  "flag-dg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1ec"
+  },
+  "flag-dj_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dj_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1ef"
+  },
+  "flag-dk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1f0"
+  },
+  "flag-dm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1f2"
+  },
+  "flag-do_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-do_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1f4"
+  },
+  "flag-dz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1e9-1f1ff"
+  },
+  "flag-ea_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ea_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1e6"
+  },
+  "flag-ec_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ec_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1e8"
+  },
+  "flag-ee_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ee_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1ea"
+  },
+  "flag-eg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1ec"
+  },
+  "flag-eh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1ed"
+  },
+  "flag-er_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-er_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1f7"
+  },
+  "es_apple": {
+    "group": "Flags",
+    "keys": [
+      ":es_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1f8"
+  },
+  "flag-et_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-et_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1f9"
+  },
+  "flag-eu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ea-1f1fa"
+  },
+  "flag-fi_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fi_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1ee"
+  },
+  "flag-fj_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fj_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1ef"
+  },
+  "flag-fk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1f0"
+  },
+  "flag-fm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1f2"
+  },
+  "flag-fo_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1f4"
+  },
+  "fr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":fr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1eb-1f1f7"
+  },
+  "flag-ga_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ga_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1e6"
+  },
+  "gb_apple": {
+    "group": "Flags",
+    "keys": [
+      ":gb_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1e7"
+  },
+  "flag-gd_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1e9"
+  },
+  "flag-ge_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1ea"
+  },
+  "flag-gf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1eb"
+  },
+  "flag-gg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1ec"
+  },
+  "flag-gh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1ed"
+  },
+  "flag-gi_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gi_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1ee"
+  },
+  "flag-gl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f1"
+  },
+  "flag-gm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f2"
+  },
+  "flag-gn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f3"
+  },
+  "flag-gp_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f5"
+  },
+  "flag-gq_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gq_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f6"
+  },
+  "flag-gr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f7"
+  },
+  "flag-gs_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gs_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f8"
+  },
+  "flag-gt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1f9"
+  },
+  "flag-gu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1fa"
+  },
+  "flag-gw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1fc"
+  },
+  "flag-gy_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ec-1f1fe"
+  },
+  "flag-hk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1f0"
+  },
+  "flag-hm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1f2"
+  },
+  "flag-hn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1f3"
+  },
+  "flag-hr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1f7"
+  },
+  "flag-ht_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ht_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1f9"
+  },
+  "flag-hu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ed-1f1fa"
+  },
+  "flag-ic_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ic_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1e8"
+  },
+  "flag-id_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-id_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1e9"
+  },
+  "flag-ie_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1ea"
+  },
+  "flag-il_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-il_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f1"
+  },
+  "flag-im_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-im_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f2"
+  },
+  "flag-in_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-in_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f3"
+  },
+  "flag-io_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-io_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f4"
+  },
+  "flag-iq_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-iq_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f6"
+  },
+  "flag-ir_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ir_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f7"
+  },
+  "flag-is_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-is_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f8"
+  },
+  "it_apple": {
+    "group": "Flags",
+    "keys": [
+      ":it_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ee-1f1f9"
+  },
+  "flag-je_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-je_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ef-1f1ea"
+  },
+  "flag-jm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ef-1f1f2"
+  },
+  "flag-jo_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ef-1f1f4"
+  },
+  "jp_apple": {
+    "group": "Flags",
+    "keys": [
+      ":jp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ef-1f1f5"
+  },
+  "flag-ke_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ke_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1ea"
+  },
+  "flag-kg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1ec"
+  },
+  "flag-kh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1ed"
+  },
+  "flag-ki_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ki_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1ee"
+  },
+  "flag-km_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-km_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1f2"
+  },
+  "flag-kn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1f3"
+  },
+  "flag-kp_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1f5"
+  },
+  "kr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":kr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1f7"
+  },
+  "flag-kw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1fc"
+  },
+  "flag-ky_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ky_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1fe"
+  },
+  "flag-kz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f0-1f1ff"
+  },
+  "flag-la_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-la_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1e6"
+  },
+  "flag-lb_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lb_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1e7"
+  },
+  "flag-lc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1e8"
+  },
+  "flag-li_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-li_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1ee"
+  },
+  "flag-lk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1f0"
+  },
+  "flag-lr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1f7"
+  },
+  "flag-ls_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ls_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1f8"
+  },
+  "flag-lt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1f9"
+  },
+  "flag-lu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1fa"
+  },
+  "flag-lv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1fb"
+  },
+  "flag-ly_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ly_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f1-1f1fe"
+  },
+  "flag-ma_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ma_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1e6"
+  },
+  "flag-mc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1e8"
+  },
+  "flag-md_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-md_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1e9"
+  },
+  "flag-me_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-me_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1ea"
+  },
+  "flag-mf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1eb"
+  },
+  "flag-mg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1ec"
+  },
+  "flag-mh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1ed"
+  },
+  "flag-mk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f0"
+  },
+  "flag-ml_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ml_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f1"
+  },
+  "flag-mm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f2"
+  },
+  "flag-mn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f3"
+  },
+  "flag-mo_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f4"
+  },
+  "flag-mp_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f5"
+  },
+  "flag-mq_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mq_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f6"
+  },
+  "flag-mr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f7"
+  },
+  "flag-ms_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ms_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f8"
+  },
+  "flag-mt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1f9"
+  },
+  "flag-mu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1fa"
+  },
+  "flag-mv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1fb"
+  },
+  "flag-mw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1fc"
+  },
+  "flag-mx_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mx_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1fd"
+  },
+  "flag-my_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-my_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1fe"
+  },
+  "flag-mz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f2-1f1ff"
+  },
+  "flag-na_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-na_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1e6"
+  },
+  "flag-nc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1e8"
+  },
+  "flag-ne_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ne_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1ea"
+  },
+  "flag-nf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1eb"
+  },
+  "flag-ng_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ng_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1ec"
+  },
+  "flag-ni_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ni_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1ee"
+  },
+  "flag-nl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1f1"
+  },
+  "flag-no_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-no_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1f4"
+  },
+  "flag-np_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-np_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1f5"
+  },
+  "flag-nr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1f7"
+  },
+  "flag-nu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1fa"
+  },
+  "flag-nz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f3-1f1ff"
+  },
+  "flag-om_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-om_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f4-1f1f2"
+  },
+  "flag-pa_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pa_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1e6"
+  },
+  "flag-pe_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pe_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1ea"
+  },
+  "flag-pf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1eb"
+  },
+  "flag-pg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1ec"
+  },
+  "flag-ph_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ph_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1ed"
+  },
+  "flag-pk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f0"
+  },
+  "flag-pl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f1"
+  },
+  "flag-pm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f2"
+  },
+  "flag-pn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f3"
+  },
+  "flag-pr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f7"
+  },
+  "flag-ps_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ps_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f8"
+  },
+  "flag-pt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1f9"
+  },
+  "flag-pw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1fc"
+  },
+  "flag-py_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-py_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f5-1f1fe"
+  },
+  "flag-qa_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-qa_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f6-1f1e6"
+  },
+  "flag-re_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-re_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f7-1f1ea"
+  },
+  "flag-ro_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ro_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f7-1f1f4"
+  },
+  "flag-rs_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rs_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f7-1f1f8"
+  },
+  "ru_apple": {
+    "group": "Flags",
+    "keys": [
+      ":ru_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f7-1f1fa"
+  },
+  "flag-rw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f7-1f1fc"
+  },
+  "flag-sa_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sa_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1e6"
+  },
+  "flag-sb_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sb_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1e7"
+  },
+  "flag-sc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1e8"
+  },
+  "flag-sd_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1e9"
+  },
+  "flag-se_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-se_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ea"
+  },
+  "flag-sg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ec"
+  },
+  "flag-sh_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sh_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ed"
+  },
+  "flag-si_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-si_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ee"
+  },
+  "flag-sj_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sj_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ef"
+  },
+  "flag-sk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f0"
+  },
+  "flag-sl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f1"
+  },
+  "flag-sm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f2"
+  },
+  "flag-sn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f3"
+  },
+  "flag-so_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-so_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f4"
+  },
+  "flag-sr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f7"
+  },
+  "flag-ss_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ss_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f8"
+  },
+  "flag-st_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-st_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1f9"
+  },
+  "flag-sv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1fb"
+  },
+  "flag-sx_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sx_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1fd"
+  },
+  "flag-sy_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1fe"
+  },
+  "flag-sz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f8-1f1ff"
+  },
+  "flag-ta_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ta_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1e6"
+  },
+  "flag-tc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1e8"
+  },
+  "flag-td_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-td_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1e9"
+  },
+  "flag-tf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1eb"
+  },
+  "flag-tg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1ec"
+  },
+  "flag-th_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-th_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1ed"
+  },
+  "flag-tj_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tj_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1ef"
+  },
+  "flag-tk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f0"
+  },
+  "flag-tl_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f1"
+  },
+  "flag-tm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f2"
+  },
+  "flag-tn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f3"
+  },
+  "flag-to_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-to_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f4"
+  },
+  "flag-tr_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tr_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f7"
+  },
+  "flag-tt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1f9"
+  },
+  "flag-tv_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tv_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1fb"
+  },
+  "flag-tw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1fc"
+  },
+  "flag-tz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1f9-1f1ff"
+  },
+  "flag-ua_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ua_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1e6"
+  },
+  "flag-ug_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ug_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1ec"
+  },
+  "flag-um_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-um_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1f2"
+  },
+  "flag-un_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-un_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1f3"
+  },
+  "us_apple": {
+    "group": "Flags",
+    "keys": [
+      ":us_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1f8"
+  },
+  "flag-uy_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1fe"
+  },
+  "flag-uz_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uz_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fa-1f1ff"
+  },
+  "flag-va_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-va_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1e6"
+  },
+  "flag-vc_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1e8"
+  },
+  "flag-ve_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ve_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1ea"
+  },
+  "flag-vg_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1ec"
+  },
+  "flag-vi_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vi_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1ee"
+  },
+  "flag-vn_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1f3"
+  },
+  "flag-vu_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vu_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fb-1f1fa"
+  },
+  "flag-wf_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fc-1f1eb"
+  },
+  "flag-ws_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ws_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fc-1f1f8"
+  },
+  "flag-xk_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-xk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fd-1f1f0"
+  },
+  "flag-ye_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ye_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fe-1f1ea"
+  },
+  "flag-yt_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-yt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1fe-1f1f9"
+  },
+  "flag-za_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-za_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ff-1f1e6"
+  },
+  "flag-zm_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ff-1f1f2"
+  },
+  "flag-zw_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f1ff-1f1fc"
+  },
+  "flag-england_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-england_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f4-e0067-e0062-e0065-e006e-e0067-e007f"
+  },
+  "flag-scotland_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-scotland_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f4-e0067-e0062-e0073-e0063-e0074-e007f"
+  },
+  "flag-wales_apple": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wales_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f4-e0067-e0062-e0077-e006c-e0073-e007f"
+  }
+}

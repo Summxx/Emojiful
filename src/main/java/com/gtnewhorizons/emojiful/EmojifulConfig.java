@@ -7,6 +7,7 @@ public class EmojifulConfig {
     private static final String CATEGORY_GENERAL = "general";
     private static final String CATEGORY_EMOJI_TYPES = "emoji_types";
     private static final String CATEGORY_PROFANITY_FILTER = "profanity_filter";
+    private static final String CATEGORY_PACKS = "packs";
 
     private static boolean renderEmoji = true;
     private static boolean showEmojiSelector = true;
@@ -19,6 +20,7 @@ public class EmojifulConfig {
     private static boolean profanityFilterDownload = true;
     private static String profanityFilterFile = "";
     private static String profanityFilterReplacement = ":swear:";
+    private static String packIndexUrl = "";
 
     public static void load(Configuration config) {
         config.load();
@@ -42,7 +44,7 @@ public class EmojifulConfig {
                 "resourcepack",
                 CATEGORY_EMOJI_TYPES,
                 true,
-                "Loads emojis defined by resource packs in assets/<modid>/emojis.json");
+                "Loads emojis defined by json files, one emoji per file, in assets/<modid>/emoji");
         loadDatapack = config
                 .getBoolean("datapack", CATEGORY_EMOJI_TYPES, true, "Loads emojis defined by the server you join");
         logSkippedEmojis = config.getBoolean(
@@ -51,6 +53,13 @@ public class EmojifulConfig {
                 false,
                 "Logs every emoji definition that gets skipped with the reason, so broken entries in a resource pack "
                         + "or a config file are easy to find. The number of skipped entries is always logged");
+        packIndexUrl = config.getString(
+                "index_url",
+                CATEGORY_PACKS,
+                "",
+                "Url of a json index that lists downloadable emoji packs, used by the Online button in the emoji menu. "
+                        + "The file looks like {\"packs\": [{\"name\": \"Twemoji\", \"url\": "
+                        + "\"https://example.com/twemoji.pack.json\", \"count\": 1835}]}");
         profanityFilter = config
                 .getBoolean("enabled", CATEGORY_PROFANITY_FILTER, false, "Replace bad words with an emoji");
         profanityFilterDownload = config.getBoolean(
@@ -73,6 +82,10 @@ public class EmojifulConfig {
         if (config.hasChanged()) {
             config.save();
         }
+    }
+
+    public static String getPackIndexUrl() {
+        return packIndexUrl;
     }
 
     public static boolean getProfanityFilter() {

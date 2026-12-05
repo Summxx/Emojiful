@@ -3,6 +3,7 @@
 /.idea/
 /.vscode/
 /run/
+/run.sh
 /build/
 /eclipse/
 .classpath

@@ -297,8 +297,15 @@ public class EmojiChatOverlay {
             if (i >= MAX_SUGGESTIONS) {
                 break;
             }
-            int color = i == this.cycleIndex ? 0xFFFF55 : 0xAAAAAA;
-            this.fontRenderer.drawStringWithShadow(suggestion, 4, this.screen.height - 26 - i * 9, color);
+            Emoji emoji = EmojiRenderer.getEmoji(suggestion);
+            if (emoji == null) {
+                continue;
+            }
+            int y = this.screen.height - 26 - i * 9;
+            if (i == this.cycleIndex) {
+                Gui.drawRect(2, y - 1, EmojiRenderer.EMOJI_SIZE + 5, y + EmojiRenderer.EMOJI_SIZE, 0x60FFFFFF);
+            }
+            EmojiRenderer.drawEmoji(emoji, 4, y, false);
             ++i;
         }
     }

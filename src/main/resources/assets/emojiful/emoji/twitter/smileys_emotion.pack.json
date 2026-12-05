@@ -1,0 +1,1330 @@
+{
+  "grinning_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grinning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f600"
+  },
+  "smiley_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiley_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f603"
+  },
+  "smile_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smile_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f604"
+  },
+  "grin_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f601"
+  },
+  "laughing_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":laughing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f606"
+  },
+  "sweat_smile_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat_smile_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f605"
+  },
+  "rolling_on_the_floor_laughing_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":rolling_on_the_floor_laughing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f923"
+  },
+  "joy_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":joy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f602"
+  },
+  "slightly_smiling_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":slightly_smiling_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f642"
+  },
+  "upside_down_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":upside_down_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f643"
+  },
+  "melting_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":melting_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae0"
+  },
+  "wink_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":wink_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f609"
+  },
+  "blush_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":blush_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60a"
+  },
+  "innocent_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":innocent_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f607"
+  },
+  "smiling_face_with_3_hearts_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_face_with_3_hearts_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f970"
+  },
+  "heart_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60d"
+  },
+  "star-struck_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":star-struck_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f929"
+  },
+  "kissing_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f618"
+  },
+  "kissing_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f617"
+  },
+  "relaxed_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":relaxed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "263a-fe0f"
+  },
+  "kissing_closed_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_closed_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61a"
+  },
+  "kissing_smiling_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_smiling_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f619"
+  },
+  "smiling_face_with_tear_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_face_with_tear_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f972"
+  },
+  "yum_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yum_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60b"
+  },
+  "stuck_out_tongue_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61b"
+  },
+  "stuck_out_tongue_winking_eye_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue_winking_eye_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61c"
+  },
+  "zany_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zany_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92a"
+  },
+  "stuck_out_tongue_closed_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue_closed_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61d"
+  },
+  "money_mouth_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":money_mouth_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f911"
+  },
+  "hugging_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hugging_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f917"
+  },
+  "face_with_hand_over_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_hand_over_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92d"
+  },
+  "face_with_open_eyes_and_hand_over_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_open_eyes_and_hand_over_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae2"
+  },
+  "face_with_peeking_eye_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_peeking_eye_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae3"
+  },
+  "shushing_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":shushing_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92b"
+  },
+  "thinking_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":thinking_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f914"
+  },
+  "saluting_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":saluting_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae1"
+  },
+  "zipper_mouth_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zipper_mouth_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f910"
+  },
+  "face_with_raised_eyebrow_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_raised_eyebrow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f928"
+  },
+  "neutral_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":neutral_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f610"
+  },
+  "expressionless_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":expressionless_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f611"
+  },
+  "no_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":no_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f636"
+  },
+  "dotted_line_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dotted_line_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae5"
+  },
+  "face_in_clouds_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_in_clouds_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f636-200d-1f32b-fe0f"
+  },
+  "smirk_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smirk_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60f"
+  },
+  "unamused_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":unamused_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f612"
+  },
+  "face_with_rolling_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_rolling_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f644"
+  },
+  "grimacing_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grimacing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62c"
+  },
+  "face_exhaling_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_exhaling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62e-200d-1f4a8"
+  },
+  "lying_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":lying_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f925"
+  },
+  "shaking_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":shaking_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae8"
+  },
+  "relieved_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":relieved_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60c"
+  },
+  "pensive_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pensive_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f614"
+  },
+  "sleepy_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sleepy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62a"
+  },
+  "drooling_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":drooling_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f924"
+  },
+  "sleeping_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sleeping_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f634"
+  },
+  "mask_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":mask_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f637"
+  },
+  "face_with_thermometer_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_thermometer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f912"
+  },
+  "face_with_head_bandage_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_head_bandage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f915"
+  },
+  "nauseated_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":nauseated_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f922"
+  },
+  "face_vomiting_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_vomiting_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92e"
+  },
+  "sneezing_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sneezing_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f927"
+  },
+  "hot_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hot_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f975"
+  },
+  "cold_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cold_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f976"
+  },
+  "woozy_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":woozy_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f974"
+  },
+  "dizzy_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dizzy_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f635"
+  },
+  "face_with_spiral_eyes_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_spiral_eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f635-200d-1f4ab"
+  },
+  "exploding_head_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":exploding_head_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92f"
+  },
+  "face_with_cowboy_hat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_cowboy_hat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f920"
+  },
+  "partying_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":partying_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f973"
+  },
+  "disguised_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disguised_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f978"
+  },
+  "sunglasses_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sunglasses_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f60e"
+  },
+  "nerd_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":nerd_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f913"
+  },
+  "face_with_monocle_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_monocle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d0"
+  },
+  "confused_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":confused_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f615"
+  },
+  "face_with_diagonal_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_diagonal_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae4"
+  },
+  "worried_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":worried_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61f"
+  },
+  "slightly_frowning_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":slightly_frowning_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f641"
+  },
+  "white_frowning_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":white_frowning_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2639-fe0f"
+  },
+  "open_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":open_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62e"
+  },
+  "hushed_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hushed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62f"
+  },
+  "astonished_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":astonished_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f632"
+  },
+  "flushed_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":flushed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f633"
+  },
+  "pleading_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pleading_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97a"
+  },
+  "face_holding_back_tears_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_holding_back_tears_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f979"
+  },
+  "frowning_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":frowning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f626"
+  },
+  "anguished_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":anguished_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f627"
+  },
+  "fearful_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":fearful_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f628"
+  },
+  "cold_sweat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cold_sweat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f630"
+  },
+  "disappointed_relieved_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disappointed_relieved_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f625"
+  },
+  "cry_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cry_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f622"
+  },
+  "sob_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sob_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62d"
+  },
+  "scream_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":scream_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f631"
+  },
+  "confounded_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":confounded_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f616"
+  },
+  "persevere_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":persevere_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f623"
+  },
+  "disappointed_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disappointed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f61e"
+  },
+  "sweat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f613"
+  },
+  "weary_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":weary_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f629"
+  },
+  "tired_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":tired_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f62b"
+  },
+  "yawning_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yawning_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f971"
+  },
+  "triumph_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":triumph_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f624"
+  },
+  "rage_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":rage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f621"
+  },
+  "angry_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":angry_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f620"
+  },
+  "face_with_symbols_on_mouth_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_symbols_on_mouth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f92c"
+  },
+  "smiling_imp_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_imp_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f608"
+  },
+  "imp_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":imp_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47f"
+  },
+  "skull_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":skull_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f480"
+  },
+  "skull_and_crossbones_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":skull_and_crossbones_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2620-fe0f"
+  },
+  "hankey_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hankey_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a9"
+  },
+  "clown_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":clown_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f921"
+  },
+  "japanese_ogre_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":japanese_ogre_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f479"
+  },
+  "japanese_goblin_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":japanese_goblin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47a"
+  },
+  "ghost_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":ghost_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47b"
+  },
+  "alien_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":alien_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47d"
+  },
+  "space_invader_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":space_invader_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47e"
+  },
+  "robot_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":robot_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f916"
+  },
+  "smiley_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiley_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63a"
+  },
+  "smile_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smile_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f638"
+  },
+  "joy_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":joy_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f639"
+  },
+  "heart_eyes_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_eyes_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63b"
+  },
+  "smirk_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smirk_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63c"
+  },
+  "kissing_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63d"
+  },
+  "scream_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":scream_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f640"
+  },
+  "crying_cat_face_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":crying_cat_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63f"
+  },
+  "pouting_cat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pouting_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f63e"
+  },
+  "see_no_evil_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":see_no_evil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f648"
+  },
+  "hear_no_evil_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hear_no_evil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f649"
+  },
+  "speak_no_evil_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":speak_no_evil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64a"
+  },
+  "love_letter_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":love_letter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48c"
+  },
+  "cupid_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cupid_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f498"
+  },
+  "gift_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":gift_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49d"
+  },
+  "sparkling_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sparkling_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f496"
+  },
+  "heartpulse_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heartpulse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f497"
+  },
+  "heartbeat_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heartbeat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f493"
+  },
+  "revolving_hearts_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":revolving_hearts_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49e"
+  },
+  "two_hearts_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":two_hearts_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f495"
+  },
+  "heart_decoration_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_decoration_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49f"
+  },
+  "heavy_heart_exclamation_mark_ornament_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heavy_heart_exclamation_mark_ornament_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2763-fe0f"
+  },
+  "broken_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":broken_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f494"
+  },
+  "heart_on_fire_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_on_fire_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2764-fe0f-200d-1f525"
+  },
+  "mending_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":mending_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2764-fe0f-200d-1fa79"
+  },
+  "heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2764-fe0f"
+  },
+  "pink_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pink_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa77"
+  },
+  "orange_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":orange_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e1"
+  },
+  "yellow_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yellow_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49b"
+  },
+  "green_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":green_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49a"
+  },
+  "blue_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":blue_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f499"
+  },
+  "light_blue_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":light_blue_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa75"
+  },
+  "purple_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":purple_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f49c"
+  },
+  "brown_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":brown_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f90e"
+  },
+  "black_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":black_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5a4"
+  },
+  "grey_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grey_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa76"
+  },
+  "white_heart_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":white_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f90d"
+  },
+  "kiss_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kiss_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48b"
+  },
+  "100_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":100_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4af"
+  },
+  "anger_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":anger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a2"
+  },
+  "boom_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":boom_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a5"
+  },
+  "dizzy_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dizzy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ab"
+  },
+  "sweat_drops_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat_drops_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a6"
+  },
+  "dash_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dash_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a8"
+  },
+  "hole_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hole_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f573-fe0f"
+  },
+  "speech_balloon_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":speech_balloon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ac"
+  },
+  "eye-in-speech-bubble_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":eye-in-speech-bubble_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f441-fe0f-200d-1f5e8-fe0f"
+  },
+  "left_speech_bubble_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":left_speech_bubble_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5e8-fe0f"
+  },
+  "right_anger_bubble_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":right_anger_bubble_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5ef-fe0f"
+  },
+  "thought_balloon_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":thought_balloon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ad"
+  },
+  "zzz_twitter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zzz_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a4"
+  }
+}

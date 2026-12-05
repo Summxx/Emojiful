@@ -1,0 +1,2165 @@
+{
+  "checkered_flag": {
+    "group": "Flags",
+    "keys": [
+      ":checkered_flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c1"
+  },
+  "triangular_flag_on_post": {
+    "group": "Flags",
+    "keys": [
+      ":triangular_flag_on_post:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6a9"
+  },
+  "crossed_flags": {
+    "group": "Flags",
+    "keys": [
+      ":crossed_flags:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f38c"
+  },
+  "waving_black_flag": {
+    "group": "Flags",
+    "keys": [
+      ":waving_black_flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f4"
+  },
+  "waving_white_flag": {
+    "group": "Flags",
+    "keys": [
+      ":waving_white_flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f3"
+  },
+  "rainbow-flag": {
+    "group": "Flags",
+    "keys": [
+      ":rainbow-flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f3-fe0f-200d-1f308"
+  },
+  "transgender_flag": {
+    "group": "Flags",
+    "keys": [
+      ":transgender_flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f3-fe0f-200d-26a7-fe0f"
+  },
+  "pirate_flag": {
+    "group": "Flags",
+    "keys": [
+      ":pirate_flag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f4-200d-2620-fe0f"
+  },
+  "flag-ac": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ac:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1e8"
+  },
+  "flag-ad": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ad:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1e9"
+  },
+  "flag-ae": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ae:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1ea"
+  },
+  "flag-af": {
+    "group": "Flags",
+    "keys": [
+      ":flag-af:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1eb"
+  },
+  "flag-ag": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ag:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1ec"
+  },
+  "flag-ai": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ai:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1ee"
+  },
+  "flag-al": {
+    "group": "Flags",
+    "keys": [
+      ":flag-al:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f1"
+  },
+  "flag-am": {
+    "group": "Flags",
+    "keys": [
+      ":flag-am:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f2"
+  },
+  "flag-ao": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ao:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f4"
+  },
+  "flag-aq": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aq:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f6"
+  },
+  "flag-ar": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ar:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f7"
+  },
+  "flag-as": {
+    "group": "Flags",
+    "keys": [
+      ":flag-as:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f8"
+  },
+  "flag-at": {
+    "group": "Flags",
+    "keys": [
+      ":flag-at:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1f9"
+  },
+  "flag-au": {
+    "group": "Flags",
+    "keys": [
+      ":flag-au:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1fa"
+  },
+  "flag-aw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1fc"
+  },
+  "flag-ax": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ax:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1fd"
+  },
+  "flag-az": {
+    "group": "Flags",
+    "keys": [
+      ":flag-az:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e6-1f1ff"
+  },
+  "flag-ba": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ba:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1e6"
+  },
+  "flag-bb": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bb:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1e7"
+  },
+  "flag-bd": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1e9"
+  },
+  "flag-be": {
+    "group": "Flags",
+    "keys": [
+      ":flag-be:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ea"
+  },
+  "flag-bf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1eb"
+  },
+  "flag-bg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ec"
+  },
+  "flag-bh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ed"
+  },
+  "flag-bi": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bi:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ee"
+  },
+  "flag-bj": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bj:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ef"
+  },
+  "flag-bl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f1"
+  },
+  "flag-bm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f2"
+  },
+  "flag-bn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f3"
+  },
+  "flag-bo": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f4"
+  },
+  "flag-bq": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bq:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f6"
+  },
+  "flag-br": {
+    "group": "Flags",
+    "keys": [
+      ":flag-br:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f7"
+  },
+  "flag-bs": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f8"
+  },
+  "flag-bt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1f9"
+  },
+  "flag-bv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1fb"
+  },
+  "flag-bw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1fc"
+  },
+  "flag-by": {
+    "group": "Flags",
+    "keys": [
+      ":flag-by:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1fe"
+  },
+  "flag-bz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e7-1f1ff"
+  },
+  "flag-ca": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ca:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1e6"
+  },
+  "flag-cc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1e8"
+  },
+  "flag-cd": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1e9"
+  },
+  "flag-cf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1eb"
+  },
+  "flag-cg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1ec"
+  },
+  "flag-ch": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ch:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1ed"
+  },
+  "flag-ci": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ci:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1ee"
+  },
+  "flag-ck": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ck:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f0"
+  },
+  "flag-cl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f1"
+  },
+  "flag-cm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f2"
+  },
+  "cn": {
+    "group": "Flags",
+    "keys": [
+      ":cn:",
+      ":flag-cn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f3"
+  },
+  "flag-co": {
+    "group": "Flags",
+    "keys": [
+      ":flag-co:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f4"
+  },
+  "flag-cp": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f5"
+  },
+  "flag-cr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1f7"
+  },
+  "flag-cu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1fa"
+  },
+  "flag-cv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1fb"
+  },
+  "flag-cw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1fc"
+  },
+  "flag-cx": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cx:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1fd"
+  },
+  "flag-cy": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1fe"
+  },
+  "flag-cz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e8-1f1ff"
+  },
+  "de": {
+    "group": "Flags",
+    "keys": [
+      ":de:",
+      ":flag-de:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1ea"
+  },
+  "flag-dg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1ec"
+  },
+  "flag-dj": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dj:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1ef"
+  },
+  "flag-dk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1f0"
+  },
+  "flag-dm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1f2"
+  },
+  "flag-do": {
+    "group": "Flags",
+    "keys": [
+      ":flag-do:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1f4"
+  },
+  "flag-dz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1e9-1f1ff"
+  },
+  "flag-ea": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ea:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1e6"
+  },
+  "flag-ec": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ec:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1e8"
+  },
+  "flag-ee": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ee:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1ea"
+  },
+  "flag-eg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1ec"
+  },
+  "flag-eh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1ed"
+  },
+  "flag-er": {
+    "group": "Flags",
+    "keys": [
+      ":flag-er:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1f7"
+  },
+  "es": {
+    "group": "Flags",
+    "keys": [
+      ":es:",
+      ":flag-es:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1f8"
+  },
+  "flag-et": {
+    "group": "Flags",
+    "keys": [
+      ":flag-et:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1f9"
+  },
+  "flag-eu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ea-1f1fa"
+  },
+  "flag-fi": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fi:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1ee"
+  },
+  "flag-fj": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fj:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1ef"
+  },
+  "flag-fk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1f0"
+  },
+  "flag-fm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1f2"
+  },
+  "flag-fo": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1f4"
+  },
+  "fr": {
+    "group": "Flags",
+    "keys": [
+      ":fr:",
+      ":flag-fr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1eb-1f1f7"
+  },
+  "flag-ga": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ga:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1e6"
+  },
+  "gb": {
+    "group": "Flags",
+    "keys": [
+      ":gb:",
+      ":uk:",
+      ":flag-gb:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1e7"
+  },
+  "flag-gd": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1e9"
+  },
+  "flag-ge": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ge:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1ea"
+  },
+  "flag-gf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1eb"
+  },
+  "flag-gg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1ec"
+  },
+  "flag-gh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1ed"
+  },
+  "flag-gi": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gi:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1ee"
+  },
+  "flag-gl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f1"
+  },
+  "flag-gm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f2"
+  },
+  "flag-gn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f3"
+  },
+  "flag-gp": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f5"
+  },
+  "flag-gq": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gq:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f6"
+  },
+  "flag-gr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f7"
+  },
+  "flag-gs": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f8"
+  },
+  "flag-gt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1f9"
+  },
+  "flag-gu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1fa"
+  },
+  "flag-gw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1fc"
+  },
+  "flag-gy": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ec-1f1fe"
+  },
+  "flag-hk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1f0"
+  },
+  "flag-hm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1f2"
+  },
+  "flag-hn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1f3"
+  },
+  "flag-hr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1f7"
+  },
+  "flag-ht": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ht:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1f9"
+  },
+  "flag-hu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ed-1f1fa"
+  },
+  "flag-ic": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ic:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1e8"
+  },
+  "flag-id": {
+    "group": "Flags",
+    "keys": [
+      ":flag-id:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1e9"
+  },
+  "flag-ie": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1ea"
+  },
+  "flag-il": {
+    "group": "Flags",
+    "keys": [
+      ":flag-il:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f1"
+  },
+  "flag-im": {
+    "group": "Flags",
+    "keys": [
+      ":flag-im:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f2"
+  },
+  "flag-in": {
+    "group": "Flags",
+    "keys": [
+      ":flag-in:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f3"
+  },
+  "flag-io": {
+    "group": "Flags",
+    "keys": [
+      ":flag-io:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f4"
+  },
+  "flag-iq": {
+    "group": "Flags",
+    "keys": [
+      ":flag-iq:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f6"
+  },
+  "flag-ir": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ir:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f7"
+  },
+  "flag-is": {
+    "group": "Flags",
+    "keys": [
+      ":flag-is:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f8"
+  },
+  "it": {
+    "group": "Flags",
+    "keys": [
+      ":it:",
+      ":flag-it:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ee-1f1f9"
+  },
+  "flag-je": {
+    "group": "Flags",
+    "keys": [
+      ":flag-je:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ef-1f1ea"
+  },
+  "flag-jm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ef-1f1f2"
+  },
+  "flag-jo": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ef-1f1f4"
+  },
+  "jp": {
+    "group": "Flags",
+    "keys": [
+      ":jp:",
+      ":flag-jp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ef-1f1f5"
+  },
+  "flag-ke": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ke:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1ea"
+  },
+  "flag-kg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1ec"
+  },
+  "flag-kh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1ed"
+  },
+  "flag-ki": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ki:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1ee"
+  },
+  "flag-km": {
+    "group": "Flags",
+    "keys": [
+      ":flag-km:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1f2"
+  },
+  "flag-kn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1f3"
+  },
+  "flag-kp": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1f5"
+  },
+  "kr": {
+    "group": "Flags",
+    "keys": [
+      ":kr:",
+      ":flag-kr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1f7"
+  },
+  "flag-kw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1fc"
+  },
+  "flag-ky": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ky:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1fe"
+  },
+  "flag-kz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f0-1f1ff"
+  },
+  "flag-la": {
+    "group": "Flags",
+    "keys": [
+      ":flag-la:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1e6"
+  },
+  "flag-lb": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lb:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1e7"
+  },
+  "flag-lc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1e8"
+  },
+  "flag-li": {
+    "group": "Flags",
+    "keys": [
+      ":flag-li:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1ee"
+  },
+  "flag-lk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1f0"
+  },
+  "flag-lr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1f7"
+  },
+  "flag-ls": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ls:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1f8"
+  },
+  "flag-lt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1f9"
+  },
+  "flag-lu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1fa"
+  },
+  "flag-lv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1fb"
+  },
+  "flag-ly": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ly:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f1-1f1fe"
+  },
+  "flag-ma": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ma:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1e6"
+  },
+  "flag-mc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1e8"
+  },
+  "flag-md": {
+    "group": "Flags",
+    "keys": [
+      ":flag-md:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1e9"
+  },
+  "flag-me": {
+    "group": "Flags",
+    "keys": [
+      ":flag-me:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1ea"
+  },
+  "flag-mf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1eb"
+  },
+  "flag-mg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1ec"
+  },
+  "flag-mh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1ed"
+  },
+  "flag-mk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f0"
+  },
+  "flag-ml": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ml:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f1"
+  },
+  "flag-mm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f2"
+  },
+  "flag-mn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f3"
+  },
+  "flag-mo": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f4"
+  },
+  "flag-mp": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f5"
+  },
+  "flag-mq": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mq:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f6"
+  },
+  "flag-mr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f7"
+  },
+  "flag-ms": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ms:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f8"
+  },
+  "flag-mt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1f9"
+  },
+  "flag-mu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1fa"
+  },
+  "flag-mv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1fb"
+  },
+  "flag-mw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1fc"
+  },
+  "flag-mx": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mx:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1fd"
+  },
+  "flag-my": {
+    "group": "Flags",
+    "keys": [
+      ":flag-my:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1fe"
+  },
+  "flag-mz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f2-1f1ff"
+  },
+  "flag-na": {
+    "group": "Flags",
+    "keys": [
+      ":flag-na:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1e6"
+  },
+  "flag-nc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1e8"
+  },
+  "flag-ne": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ne:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1ea"
+  },
+  "flag-nf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1eb"
+  },
+  "flag-ng": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ng:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1ec"
+  },
+  "flag-ni": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ni:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1ee"
+  },
+  "flag-nl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1f1"
+  },
+  "flag-no": {
+    "group": "Flags",
+    "keys": [
+      ":flag-no:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1f4"
+  },
+  "flag-np": {
+    "group": "Flags",
+    "keys": [
+      ":flag-np:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1f5"
+  },
+  "flag-nr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1f7"
+  },
+  "flag-nu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1fa"
+  },
+  "flag-nz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f3-1f1ff"
+  },
+  "flag-om": {
+    "group": "Flags",
+    "keys": [
+      ":flag-om:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f4-1f1f2"
+  },
+  "flag-pa": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pa:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1e6"
+  },
+  "flag-pe": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pe:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1ea"
+  },
+  "flag-pf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1eb"
+  },
+  "flag-pg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1ec"
+  },
+  "flag-ph": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ph:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1ed"
+  },
+  "flag-pk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f0"
+  },
+  "flag-pl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f1"
+  },
+  "flag-pm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f2"
+  },
+  "flag-pn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f3"
+  },
+  "flag-pr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f7"
+  },
+  "flag-ps": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ps:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f8"
+  },
+  "flag-pt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1f9"
+  },
+  "flag-pw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1fc"
+  },
+  "flag-py": {
+    "group": "Flags",
+    "keys": [
+      ":flag-py:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f5-1f1fe"
+  },
+  "flag-qa": {
+    "group": "Flags",
+    "keys": [
+      ":flag-qa:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f6-1f1e6"
+  },
+  "flag-re": {
+    "group": "Flags",
+    "keys": [
+      ":flag-re:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f7-1f1ea"
+  },
+  "flag-ro": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ro:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f7-1f1f4"
+  },
+  "flag-rs": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f7-1f1f8"
+  },
+  "ru": {
+    "group": "Flags",
+    "keys": [
+      ":ru:",
+      ":flag-ru:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f7-1f1fa"
+  },
+  "flag-rw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f7-1f1fc"
+  },
+  "flag-sa": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sa:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1e6"
+  },
+  "flag-sb": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sb:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1e7"
+  },
+  "flag-sc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1e8"
+  },
+  "flag-sd": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1e9"
+  },
+  "flag-se": {
+    "group": "Flags",
+    "keys": [
+      ":flag-se:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ea"
+  },
+  "flag-sg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ec"
+  },
+  "flag-sh": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sh:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ed"
+  },
+  "flag-si": {
+    "group": "Flags",
+    "keys": [
+      ":flag-si:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ee"
+  },
+  "flag-sj": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sj:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ef"
+  },
+  "flag-sk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f0"
+  },
+  "flag-sl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f1"
+  },
+  "flag-sm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f2"
+  },
+  "flag-sn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f3"
+  },
+  "flag-so": {
+    "group": "Flags",
+    "keys": [
+      ":flag-so:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f4"
+  },
+  "flag-sr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f7"
+  },
+  "flag-ss": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ss:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f8"
+  },
+  "flag-st": {
+    "group": "Flags",
+    "keys": [
+      ":flag-st:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1f9"
+  },
+  "flag-sv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1fb"
+  },
+  "flag-sx": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sx:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1fd"
+  },
+  "flag-sy": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1fe"
+  },
+  "flag-sz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f8-1f1ff"
+  },
+  "flag-ta": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ta:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1e6"
+  },
+  "flag-tc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1e8"
+  },
+  "flag-td": {
+    "group": "Flags",
+    "keys": [
+      ":flag-td:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1e9"
+  },
+  "flag-tf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1eb"
+  },
+  "flag-tg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1ec"
+  },
+  "flag-th": {
+    "group": "Flags",
+    "keys": [
+      ":flag-th:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1ed"
+  },
+  "flag-tj": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tj:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1ef"
+  },
+  "flag-tk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f0"
+  },
+  "flag-tl": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f1"
+  },
+  "flag-tm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f2"
+  },
+  "flag-tn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f3"
+  },
+  "flag-to": {
+    "group": "Flags",
+    "keys": [
+      ":flag-to:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f4"
+  },
+  "flag-tr": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tr:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f7"
+  },
+  "flag-tt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1f9"
+  },
+  "flag-tv": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tv:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1fb"
+  },
+  "flag-tw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1fc"
+  },
+  "flag-tz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1f9-1f1ff"
+  },
+  "flag-ua": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ua:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1e6"
+  },
+  "flag-ug": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ug:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1ec"
+  },
+  "flag-um": {
+    "group": "Flags",
+    "keys": [
+      ":flag-um:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1f2"
+  },
+  "flag-un": {
+    "group": "Flags",
+    "keys": [
+      ":flag-un:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1f3"
+  },
+  "us": {
+    "group": "Flags",
+    "keys": [
+      ":us:",
+      ":flag-us:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1f8"
+  },
+  "flag-uy": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1fe"
+  },
+  "flag-uz": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fa-1f1ff"
+  },
+  "flag-va": {
+    "group": "Flags",
+    "keys": [
+      ":flag-va:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1e6"
+  },
+  "flag-vc": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1e8"
+  },
+  "flag-ve": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ve:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1ea"
+  },
+  "flag-vg": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1ec"
+  },
+  "flag-vi": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vi:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1ee"
+  },
+  "flag-vn": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vn:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1f3"
+  },
+  "flag-vu": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vu:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fb-1f1fa"
+  },
+  "flag-wf": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fc-1f1eb"
+  },
+  "flag-ws": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ws:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fc-1f1f8"
+  },
+  "flag-xk": {
+    "group": "Flags",
+    "keys": [
+      ":flag-xk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fd-1f1f0"
+  },
+  "flag-ye": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ye:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fe-1f1ea"
+  },
+  "flag-yt": {
+    "group": "Flags",
+    "keys": [
+      ":flag-yt:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1fe-1f1f9"
+  },
+  "flag-za": {
+    "group": "Flags",
+    "keys": [
+      ":flag-za:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ff-1f1e6"
+  },
+  "flag-zm": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ff-1f1f2"
+  },
+  "flag-zw": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zw:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f1ff-1f1fc"
+  },
+  "flag-england": {
+    "group": "Flags",
+    "keys": [
+      ":flag-england:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f4-e0067-e0062-e0065-e006e-e0067-e007f"
+  },
+  "flag-scotland": {
+    "group": "Flags",
+    "keys": [
+      ":flag-scotland:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f4-e0067-e0062-e0073-e0063-e0074-e007f"
+  },
+  "flag-wales": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wales:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f4-e0067-e0062-e0077-e006c-e0073-e007f"
+  }
+}

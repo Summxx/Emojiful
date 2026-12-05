@@ -1,0 +1,1166 @@
+{
+  "monkey_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f435"
+  },
+  "monkey": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f412"
+  },
+  "gorilla": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":gorilla:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98d"
+  },
+  "orangutan": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":orangutan:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a7"
+  },
+  "dog": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f436"
+  },
+  "dog2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f415"
+  },
+  "guide_dog": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":guide_dog:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ae"
+  },
+  "service_dog": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":service_dog:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f415-200d-1f9ba"
+  },
+  "poodle": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":poodle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f429"
+  },
+  "wolf": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wolf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43a"
+  },
+  "fox_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fox_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98a"
+  },
+  "raccoon": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":raccoon:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f99d"
+  },
+  "cat": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f431"
+  },
+  "cat2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f408"
+  },
+  "black_cat": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":black_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f408-200d-2b1b"
+  },
+  "lion_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lion_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f981"
+  },
+  "tiger": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42f"
+  },
+  "tiger2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f405"
+  },
+  "leopard": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leopard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f406"
+  },
+  "horse": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":horse:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f434"
+  },
+  "racehorse": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":racehorse:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40e"
+  },
+  "unicorn_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":unicorn_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f984"
+  },
+  "zebra_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":zebra_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f993"
+  },
+  "deer": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98c"
+  },
+  "bison": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bison:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ac"
+  },
+  "cow": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42e"
+  },
+  "ox": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ox:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f402"
+  },
+  "water_buffalo": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":water_buffalo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f403"
+  },
+  "cow2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f404"
+  },
+  "pig": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f437"
+  },
+  "pig2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f416"
+  },
+  "boar": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":boar:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f417"
+  },
+  "pig_nose": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig_nose:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43d"
+  },
+  "ram": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ram:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40f"
+  },
+  "sheep": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sheep:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f411"
+  },
+  "goat": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":goat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f410"
+  },
+  "dromedary_camel": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dromedary_camel:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42a"
+  },
+  "camel": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":camel:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42b"
+  },
+  "llama": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":llama:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f999"
+  },
+  "giraffe_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":giraffe_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f992"
+  },
+  "elephant": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":elephant:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f418"
+  },
+  "mammoth": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mammoth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a3"
+  },
+  "rhinoceros": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rhinoceros:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98f"
+  },
+  "hippopotamus": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hippopotamus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f99b"
+  },
+  "mouse": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42d"
+  },
+  "mouse2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f401"
+  },
+  "rat": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f400"
+  },
+  "hamster": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hamster:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f439"
+  },
+  "rabbit": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f430"
+  },
+  "rabbit2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f407"
+  },
+  "chipmunk": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":chipmunk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43f"
+  },
+  "beaver": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beaver:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ab"
+  },
+  "hedgehog": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hedgehog:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f994"
+  },
+  "bat": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f987"
+  },
+  "bear": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bear:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43b"
+  },
+  "polar_bear": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":polar_bear:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43b-200d-2744-fe0f"
+  },
+  "koala": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":koala:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f428"
+  },
+  "panda_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":panda_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43c"
+  },
+  "sloth": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sloth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a5"
+  },
+  "otter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":otter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a6"
+  },
+  "skunk": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":skunk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a8"
+  },
+  "kangaroo": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":kangaroo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f998"
+  },
+  "badger": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":badger:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a1"
+  },
+  "feet": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feet:",
+      ":paw_prints:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f43e"
+  },
+  "turkey": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turkey:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f983"
+  },
+  "chicken": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":chicken:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f414"
+  },
+  "rooster": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rooster:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f413"
+  },
+  "hatching_chick": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatching_chick:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f423"
+  },
+  "baby_chick": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":baby_chick:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f424"
+  },
+  "hatched_chick": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatched_chick:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f425"
+  },
+  "bird": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bird:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f426"
+  },
+  "penguin": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":penguin:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f427"
+  },
+  "dove_of_peace": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dove_of_peace:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f54a"
+  },
+  "eagle": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":eagle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f985"
+  },
+  "duck": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":duck:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f986"
+  },
+  "swan": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":swan:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a2"
+  },
+  "owl": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":owl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f989"
+  },
+  "dodo": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dodo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a4"
+  },
+  "feather": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feather:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab6"
+  },
+  "flamingo": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":flamingo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a9"
+  },
+  "peacock": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":peacock:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f99a"
+  },
+  "parrot": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":parrot:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f99c"
+  },
+  "frog": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":frog:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f438"
+  },
+  "crocodile": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":crocodile:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40a"
+  },
+  "turtle": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turtle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f422"
+  },
+  "lizard": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lizard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98e"
+  },
+  "snake": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snake:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40d"
+  },
+  "dragon_face": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f432"
+  },
+  "dragon": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f409"
+  },
+  "sauropod": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sauropod:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f995"
+  },
+  "t-rex": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":t-rex:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f996"
+  },
+  "whale": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f433"
+  },
+  "whale2": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40b"
+  },
+  "dolphin": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dolphin:",
+      ":flipper:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f42c"
+  },
+  "seal": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seal:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ad"
+  },
+  "fish": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fish:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41f"
+  },
+  "tropical_fish": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tropical_fish:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f420"
+  },
+  "blowfish": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blowfish:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f421"
+  },
+  "shark": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shark:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f988"
+  },
+  "octopus": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":octopus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f419"
+  },
+  "shell": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shell:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41a"
+  },
+  "coral": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":coral:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab8"
+  },
+  "snail": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snail:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f40c"
+  },
+  "butterfly": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":butterfly:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f98b"
+  },
+  "bug": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bug:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41b"
+  },
+  "ant": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ant:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41c"
+  },
+  "bee": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bee:",
+      ":honeybee:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41d"
+  },
+  "beetle": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beetle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab2"
+  },
+  "ladybug": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ladybug:",
+      ":lady_beetle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f41e"
+  },
+  "cricket": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cricket:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f997"
+  },
+  "cockroach": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cockroach:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab3"
+  },
+  "spider": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":spider:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f577"
+  },
+  "spider_web": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":spider_web:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f578"
+  },
+  "scorpion": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":scorpion:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f982"
+  },
+  "mosquito": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mosquito:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f99f"
+  },
+  "fly": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fly:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab0"
+  },
+  "worm": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":worm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab1"
+  },
+  "microbe": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":microbe:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9a0"
+  },
+  "bouquet": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bouquet:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f490"
+  },
+  "cherry_blossom": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cherry_blossom:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f338"
+  },
+  "white_flower": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":white_flower:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4ae"
+  },
+  "lotus": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lotus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab7"
+  },
+  "rosette": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rosette:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3f5"
+  },
+  "rose": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rose:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f339"
+  },
+  "wilted_flower": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wilted_flower:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f940"
+  },
+  "hibiscus": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hibiscus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f33a"
+  },
+  "sunflower": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sunflower:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f33b"
+  },
+  "blossom": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blossom:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f33c"
+  },
+  "tulip": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tulip:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f337"
+  },
+  "seedling": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seedling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f331"
+  },
+  "potted_plant": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":potted_plant:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab4"
+  },
+  "evergreen_tree": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":evergreen_tree:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f332"
+  },
+  "deciduous_tree": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deciduous_tree:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f333"
+  },
+  "palm_tree": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":palm_tree:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f334"
+  },
+  "cactus": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cactus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f335"
+  },
+  "ear_of_rice": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ear_of_rice:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f33e"
+  },
+  "herb": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":herb:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f33f"
+  },
+  "shamrock": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shamrock:"
+    ],
+    "api": "jsdelivr",
+    "location": "2618"
+  },
+  "four_leaf_clover": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":four_leaf_clover:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f340"
+  },
+  "maple_leaf": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":maple_leaf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f341"
+  },
+  "fallen_leaf": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fallen_leaf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f342"
+  },
+  "leaves": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leaves:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f343"
+  },
+  "empty_nest": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":empty_nest:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fab9"
+  },
+  "nest_with_eggs": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":nest_with_eggs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faba"
+  },
+  "mushroom": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mushroom:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f344"
+  }
+}

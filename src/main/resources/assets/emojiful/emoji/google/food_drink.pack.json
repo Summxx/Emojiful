@@ -1,0 +1,1082 @@
+{
+  "grapes_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":grapes_google:"
+    ],
+    "api": "google",
+    "location": "1f347"
+  },
+  "melon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":melon_google:"
+    ],
+    "api": "google",
+    "location": "1f348"
+  },
+  "watermelon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":watermelon_google:"
+    ],
+    "api": "google",
+    "location": "1f349"
+  },
+  "tangerine_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tangerine_google:"
+    ],
+    "api": "google",
+    "location": "1f34a"
+  },
+  "lemon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lemon_google:"
+    ],
+    "api": "google",
+    "location": "1f34b"
+  },
+  "lime_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lime_google:"
+    ],
+    "api": "google",
+    "location": "1f34b-200d-1f7e9"
+  },
+  "banana_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":banana_google:"
+    ],
+    "api": "google",
+    "location": "1f34c"
+  },
+  "pineapple_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pineapple_google:"
+    ],
+    "api": "google",
+    "location": "1f34d"
+  },
+  "mango_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":mango_google:"
+    ],
+    "api": "google",
+    "location": "1f96d"
+  },
+  "apple_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":apple_google:"
+    ],
+    "api": "google",
+    "location": "1f34e"
+  },
+  "green_apple_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":green_apple_google:"
+    ],
+    "api": "google",
+    "location": "1f34f"
+  },
+  "pear_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pear_google:"
+    ],
+    "api": "google",
+    "location": "1f350"
+  },
+  "peach_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":peach_google:"
+    ],
+    "api": "google",
+    "location": "1f351"
+  },
+  "cherries_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cherries_google:"
+    ],
+    "api": "google",
+    "location": "1f352"
+  },
+  "strawberry_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":strawberry_google:"
+    ],
+    "api": "google",
+    "location": "1f353"
+  },
+  "blueberries_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":blueberries_google:"
+    ],
+    "api": "google",
+    "location": "1fad0"
+  },
+  "kiwifruit_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":kiwifruit_google:"
+    ],
+    "api": "google",
+    "location": "1f95d"
+  },
+  "tomato_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tomato_google:"
+    ],
+    "api": "google",
+    "location": "1f345"
+  },
+  "olive_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":olive_google:"
+    ],
+    "api": "google",
+    "location": "1fad2"
+  },
+  "coconut_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":coconut_google:"
+    ],
+    "api": "google",
+    "location": "1f965"
+  },
+  "avocado_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":avocado_google:"
+    ],
+    "api": "google",
+    "location": "1f951"
+  },
+  "eggplant_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":eggplant_google:"
+    ],
+    "api": "google",
+    "location": "1f346"
+  },
+  "potato_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":potato_google:"
+    ],
+    "api": "google",
+    "location": "1f954"
+  },
+  "carrot_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":carrot_google:"
+    ],
+    "api": "google",
+    "location": "1f955"
+  },
+  "corn_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":corn_google:"
+    ],
+    "api": "google",
+    "location": "1f33d"
+  },
+  "hot_pepper_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hot_pepper_google:"
+    ],
+    "api": "google",
+    "location": "1f336-fe0f"
+  },
+  "bell_pepper_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bell_pepper_google:"
+    ],
+    "api": "google",
+    "location": "1fad1"
+  },
+  "cucumber_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cucumber_google:"
+    ],
+    "api": "google",
+    "location": "1f952"
+  },
+  "leafy_green_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":leafy_green_google:"
+    ],
+    "api": "google",
+    "location": "1f96c"
+  },
+  "broccoli_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":broccoli_google:"
+    ],
+    "api": "google",
+    "location": "1f966"
+  },
+  "garlic_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":garlic_google:"
+    ],
+    "api": "google",
+    "location": "1f9c4"
+  },
+  "onion_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":onion_google:"
+    ],
+    "api": "google",
+    "location": "1f9c5"
+  },
+  "peanuts_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":peanuts_google:"
+    ],
+    "api": "google",
+    "location": "1f95c"
+  },
+  "beans_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beans_google:"
+    ],
+    "api": "google",
+    "location": "1fad8"
+  },
+  "chestnut_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chestnut_google:"
+    ],
+    "api": "google",
+    "location": "1f330"
+  },
+  "ginger_root_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ginger_root_google:"
+    ],
+    "api": "google",
+    "location": "1fada"
+  },
+  "pea_pod_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pea_pod_google:"
+    ],
+    "api": "google",
+    "location": "1fadb"
+  },
+  "brown_mushroom_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":brown_mushroom_google:"
+    ],
+    "api": "google",
+    "location": "1f344-200d-1f7eb"
+  },
+  "bread_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bread_google:"
+    ],
+    "api": "google",
+    "location": "1f35e"
+  },
+  "croissant_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":croissant_google:"
+    ],
+    "api": "google",
+    "location": "1f950"
+  },
+  "baguette_bread_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":baguette_bread_google:"
+    ],
+    "api": "google",
+    "location": "1f956"
+  },
+  "flatbread_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":flatbread_google:"
+    ],
+    "api": "google",
+    "location": "1fad3"
+  },
+  "pretzel_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pretzel_google:"
+    ],
+    "api": "google",
+    "location": "1f968"
+  },
+  "bagel_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bagel_google:"
+    ],
+    "api": "google",
+    "location": "1f96f"
+  },
+  "pancakes_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pancakes_google:"
+    ],
+    "api": "google",
+    "location": "1f95e"
+  },
+  "waffle_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":waffle_google:"
+    ],
+    "api": "google",
+    "location": "1f9c7"
+  },
+  "cheese_wedge_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cheese_wedge_google:"
+    ],
+    "api": "google",
+    "location": "1f9c0"
+  },
+  "meat_on_bone_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":meat_on_bone_google:"
+    ],
+    "api": "google",
+    "location": "1f356"
+  },
+  "poultry_leg_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":poultry_leg_google:"
+    ],
+    "api": "google",
+    "location": "1f357"
+  },
+  "cut_of_meat_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cut_of_meat_google:"
+    ],
+    "api": "google",
+    "location": "1f969"
+  },
+  "bacon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bacon_google:"
+    ],
+    "api": "google",
+    "location": "1f953"
+  },
+  "hamburger_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hamburger_google:"
+    ],
+    "api": "google",
+    "location": "1f354"
+  },
+  "fries_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fries_google:"
+    ],
+    "api": "google",
+    "location": "1f35f"
+  },
+  "pizza_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pizza_google:"
+    ],
+    "api": "google",
+    "location": "1f355"
+  },
+  "hotdog_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hotdog_google:"
+    ],
+    "api": "google",
+    "location": "1f32d"
+  },
+  "sandwich_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sandwich_google:"
+    ],
+    "api": "google",
+    "location": "1f96a"
+  },
+  "taco_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":taco_google:"
+    ],
+    "api": "google",
+    "location": "1f32e"
+  },
+  "burrito_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":burrito_google:"
+    ],
+    "api": "google",
+    "location": "1f32f"
+  },
+  "tamale_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tamale_google:"
+    ],
+    "api": "google",
+    "location": "1fad4"
+  },
+  "stuffed_flatbread_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":stuffed_flatbread_google:"
+    ],
+    "api": "google",
+    "location": "1f959"
+  },
+  "falafel_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":falafel_google:"
+    ],
+    "api": "google",
+    "location": "1f9c6"
+  },
+  "egg_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":egg_google:"
+    ],
+    "api": "google",
+    "location": "1f95a"
+  },
+  "fried_egg_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fried_egg_google:"
+    ],
+    "api": "google",
+    "location": "1f373"
+  },
+  "shallow_pan_of_food_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shallow_pan_of_food_google:"
+    ],
+    "api": "google",
+    "location": "1f958"
+  },
+  "stew_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":stew_google:"
+    ],
+    "api": "google",
+    "location": "1f372"
+  },
+  "fondue_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fondue_google:"
+    ],
+    "api": "google",
+    "location": "1fad5"
+  },
+  "bowl_with_spoon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bowl_with_spoon_google:"
+    ],
+    "api": "google",
+    "location": "1f963"
+  },
+  "green_salad_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":green_salad_google:"
+    ],
+    "api": "google",
+    "location": "1f957"
+  },
+  "popcorn_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":popcorn_google:"
+    ],
+    "api": "google",
+    "location": "1f37f"
+  },
+  "butter_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":butter_google:"
+    ],
+    "api": "google",
+    "location": "1f9c8"
+  },
+  "salt_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":salt_google:"
+    ],
+    "api": "google",
+    "location": "1f9c2"
+  },
+  "canned_food_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":canned_food_google:"
+    ],
+    "api": "google",
+    "location": "1f96b"
+  },
+  "bento_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bento_google:"
+    ],
+    "api": "google",
+    "location": "1f371"
+  },
+  "rice_cracker_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_cracker_google:"
+    ],
+    "api": "google",
+    "location": "1f358"
+  },
+  "rice_ball_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_ball_google:"
+    ],
+    "api": "google",
+    "location": "1f359"
+  },
+  "rice_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_google:"
+    ],
+    "api": "google",
+    "location": "1f35a"
+  },
+  "curry_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":curry_google:"
+    ],
+    "api": "google",
+    "location": "1f35b"
+  },
+  "ramen_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ramen_google:"
+    ],
+    "api": "google",
+    "location": "1f35c"
+  },
+  "spaghetti_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":spaghetti_google:"
+    ],
+    "api": "google",
+    "location": "1f35d"
+  },
+  "sweet_potato_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sweet_potato_google:"
+    ],
+    "api": "google",
+    "location": "1f360"
+  },
+  "oden_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":oden_google:"
+    ],
+    "api": "google",
+    "location": "1f362"
+  },
+  "sushi_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sushi_google:"
+    ],
+    "api": "google",
+    "location": "1f363"
+  },
+  "fried_shrimp_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fried_shrimp_google:"
+    ],
+    "api": "google",
+    "location": "1f364"
+  },
+  "fish_cake_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fish_cake_google:"
+    ],
+    "api": "google",
+    "location": "1f365"
+  },
+  "moon_cake_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":moon_cake_google:"
+    ],
+    "api": "google",
+    "location": "1f96e"
+  },
+  "dango_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":dango_google:"
+    ],
+    "api": "google",
+    "location": "1f361"
+  },
+  "dumpling_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":dumpling_google:"
+    ],
+    "api": "google",
+    "location": "1f95f"
+  },
+  "fortune_cookie_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fortune_cookie_google:"
+    ],
+    "api": "google",
+    "location": "1f960"
+  },
+  "takeout_box_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":takeout_box_google:"
+    ],
+    "api": "google",
+    "location": "1f961"
+  },
+  "crab_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":crab_google:"
+    ],
+    "api": "google",
+    "location": "1f980"
+  },
+  "lobster_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lobster_google:"
+    ],
+    "api": "google",
+    "location": "1f99e"
+  },
+  "shrimp_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shrimp_google:"
+    ],
+    "api": "google",
+    "location": "1f990"
+  },
+  "squid_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":squid_google:"
+    ],
+    "api": "google",
+    "location": "1f991"
+  },
+  "oyster_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":oyster_google:"
+    ],
+    "api": "google",
+    "location": "1f9aa"
+  },
+  "icecream_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":icecream_google:"
+    ],
+    "api": "google",
+    "location": "1f366"
+  },
+  "shaved_ice_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shaved_ice_google:"
+    ],
+    "api": "google",
+    "location": "1f367"
+  },
+  "ice_cream_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ice_cream_google:"
+    ],
+    "api": "google",
+    "location": "1f368"
+  },
+  "doughnut_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":doughnut_google:"
+    ],
+    "api": "google",
+    "location": "1f369"
+  },
+  "cookie_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cookie_google:"
+    ],
+    "api": "google",
+    "location": "1f36a"
+  },
+  "birthday_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":birthday_google:"
+    ],
+    "api": "google",
+    "location": "1f382"
+  },
+  "cake_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cake_google:"
+    ],
+    "api": "google",
+    "location": "1f370"
+  },
+  "cupcake_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cupcake_google:"
+    ],
+    "api": "google",
+    "location": "1f9c1"
+  },
+  "pie_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pie_google:"
+    ],
+    "api": "google",
+    "location": "1f967"
+  },
+  "chocolate_bar_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chocolate_bar_google:"
+    ],
+    "api": "google",
+    "location": "1f36b"
+  },
+  "candy_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":candy_google:"
+    ],
+    "api": "google",
+    "location": "1f36c"
+  },
+  "lollipop_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lollipop_google:"
+    ],
+    "api": "google",
+    "location": "1f36d"
+  },
+  "custard_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":custard_google:"
+    ],
+    "api": "google",
+    "location": "1f36e"
+  },
+  "honey_pot_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":honey_pot_google:"
+    ],
+    "api": "google",
+    "location": "1f36f"
+  },
+  "baby_bottle_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":baby_bottle_google:"
+    ],
+    "api": "google",
+    "location": "1f37c"
+  },
+  "glass_of_milk_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":glass_of_milk_google:"
+    ],
+    "api": "google",
+    "location": "1f95b"
+  },
+  "coffee_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":coffee_google:"
+    ],
+    "api": "google",
+    "location": "2615"
+  },
+  "teapot_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":teapot_google:"
+    ],
+    "api": "google",
+    "location": "1fad6"
+  },
+  "tea_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tea_google:"
+    ],
+    "api": "google",
+    "location": "1f375"
+  },
+  "sake_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sake_google:"
+    ],
+    "api": "google",
+    "location": "1f376"
+  },
+  "champagne_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":champagne_google:"
+    ],
+    "api": "google",
+    "location": "1f37e"
+  },
+  "wine_glass_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":wine_glass_google:"
+    ],
+    "api": "google",
+    "location": "1f377"
+  },
+  "cocktail_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cocktail_google:"
+    ],
+    "api": "google",
+    "location": "1f378"
+  },
+  "tropical_drink_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tropical_drink_google:"
+    ],
+    "api": "google",
+    "location": "1f379"
+  },
+  "beer_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beer_google:"
+    ],
+    "api": "google",
+    "location": "1f37a"
+  },
+  "beers_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beers_google:"
+    ],
+    "api": "google",
+    "location": "1f37b"
+  },
+  "clinking_glasses_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":clinking_glasses_google:"
+    ],
+    "api": "google",
+    "location": "1f942"
+  },
+  "tumbler_glass_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tumbler_glass_google:"
+    ],
+    "api": "google",
+    "location": "1f943"
+  },
+  "pouring_liquid_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pouring_liquid_google:"
+    ],
+    "api": "google",
+    "location": "1fad7"
+  },
+  "cup_with_straw_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cup_with_straw_google:"
+    ],
+    "api": "google",
+    "location": "1f964"
+  },
+  "bubble_tea_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bubble_tea_google:"
+    ],
+    "api": "google",
+    "location": "1f9cb"
+  },
+  "beverage_box_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beverage_box_google:"
+    ],
+    "api": "google",
+    "location": "1f9c3"
+  },
+  "mate_drink_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":mate_drink_google:"
+    ],
+    "api": "google",
+    "location": "1f9c9"
+  },
+  "ice_cube_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ice_cube_google:"
+    ],
+    "api": "google",
+    "location": "1f9ca"
+  },
+  "chopsticks_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chopsticks_google:"
+    ],
+    "api": "google",
+    "location": "1f962"
+  },
+  "knife_fork_plate_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":knife_fork_plate_google:"
+    ],
+    "api": "google",
+    "location": "1f37d-fe0f"
+  },
+  "fork_and_knife_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fork_and_knife_google:"
+    ],
+    "api": "google",
+    "location": "1f374"
+  },
+  "spoon_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":spoon_google:"
+    ],
+    "api": "google",
+    "location": "1f944"
+  },
+  "hocho_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hocho_google:"
+    ],
+    "api": "google",
+    "location": "1f52a"
+  },
+  "jar_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":jar_google:"
+    ],
+    "api": "google",
+    "location": "1fad9"
+  },
+  "amphora_google": {
+    "group": "Food & Drink",
+    "keys": [
+      ":amphora_google:"
+    ],
+    "api": "google",
+    "location": "1f3fa"
+  }
+}

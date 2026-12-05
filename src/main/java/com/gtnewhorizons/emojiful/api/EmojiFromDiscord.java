@@ -8,6 +8,9 @@ public class EmojiFromDiscord extends Emoji {
 
     @Override
     public String getUrl() {
+        if (url != null && !url.trim().isEmpty()) {
+            return url.trim();
+        }
         return ASSETS_URL + name + (animated ? ".gif" : ".png");
     }
 }

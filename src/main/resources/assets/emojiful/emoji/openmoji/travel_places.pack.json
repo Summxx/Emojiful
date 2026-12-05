@@ -1,0 +1,1418 @@
+{
+  "earth_africa_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_africa_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30D"
+  },
+  "earth_americas_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_americas_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30E"
+  },
+  "earth_asia_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_asia_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30F"
+  },
+  "globe_with_meridians_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":globe_with_meridians_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F310"
+  },
+  "japan_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japan_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F5FE"
+  },
+  "compass_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":compass_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9ED"
+  },
+  "volcano_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":volcano_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30B"
+  },
+  "mount_fuji_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mount_fuji_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F5FB"
+  },
+  "bricks_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bricks_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F1"
+  },
+  "rock_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA8"
+  },
+  "wood_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wood_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB5"
+  },
+  "hut_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6D6"
+  },
+  "house_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E0"
+  },
+  "house_with_garden_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_with_garden_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E1"
+  },
+  "office_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":office_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E2"
+  },
+  "post_office_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":post_office_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E3"
+  },
+  "european_post_office_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_post_office_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E4"
+  },
+  "hospital_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hospital_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E5"
+  },
+  "bank_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bank_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E6"
+  },
+  "hotel_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E8"
+  },
+  "love_hotel_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":love_hotel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3E9"
+  },
+  "convenience_store_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":convenience_store_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3EA"
+  },
+  "school_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":school_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3EB"
+  },
+  "department_store_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":department_store_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3EC"
+  },
+  "factory_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":factory_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3ED"
+  },
+  "japanese_castle_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japanese_castle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3EF"
+  },
+  "european_castle_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_castle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3F0"
+  },
+  "wedding_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wedding_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F492"
+  },
+  "tokyo_tower_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tokyo_tower_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F5FC"
+  },
+  "statue_of_liberty_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":statue_of_liberty_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F5FD"
+  },
+  "church_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":church_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26EA"
+  },
+  "mosque_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mosque_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F54C"
+  },
+  "hindu_temple_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hindu_temple_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6D5"
+  },
+  "synagogue_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":synagogue_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F54D"
+  },
+  "kaaba_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":kaaba_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F54B"
+  },
+  "fountain_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fountain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26F2"
+  },
+  "tent_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tent_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26FA"
+  },
+  "foggy_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":foggy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F301"
+  },
+  "night_with_stars_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":night_with_stars_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F303"
+  },
+  "sunrise_over_mountains_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_over_mountains_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F304"
+  },
+  "sunrise_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F305"
+  },
+  "city_sunset_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunset_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F306"
+  },
+  "city_sunrise_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunrise_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F307"
+  },
+  "bridge_at_night_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bridge_at_night_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F309"
+  },
+  "hotsprings_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotsprings_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2668"
+  },
+  "carousel_horse_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":carousel_horse_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A0"
+  },
+  "playground_slide_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":playground_slide_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6DD"
+  },
+  "ferris_wheel_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ferris_wheel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A1"
+  },
+  "roller_coaster_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_coaster_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A2"
+  },
+  "barber_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":barber_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F488"
+  },
+  "circus_tent_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":circus_tent_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3AA"
+  },
+  "steam_locomotive_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":steam_locomotive_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F682"
+  },
+  "railway_car_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":railway_car_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F683"
+  },
+  "bullettrain_side_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_side_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F684"
+  },
+  "bullettrain_front_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_front_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F685"
+  },
+  "train2_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F686"
+  },
+  "metro_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":metro_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F687"
+  },
+  "light_rail_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":light_rail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F688"
+  },
+  "station_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":station_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F689"
+  },
+  "tram_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tram_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68A"
+  },
+  "monorail_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":monorail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69D"
+  },
+  "mountain_railway_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_railway_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69E"
+  },
+  "train_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68B"
+  },
+  "bus_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68C"
+  },
+  "oncoming_bus_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_bus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68D"
+  },
+  "trolleybus_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":trolleybus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68E"
+  },
+  "minibus_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":minibus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F690"
+  },
+  "ambulance_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ambulance_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F691"
+  },
+  "fire_engine_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_engine_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F692"
+  },
+  "police_car_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":police_car_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F693"
+  },
+  "oncoming_police_car_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_police_car_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F694"
+  },
+  "taxi_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":taxi_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F695"
+  },
+  "oncoming_taxi_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_taxi_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F696"
+  },
+  "car_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":car_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F697"
+  },
+  "oncoming_automobile_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_automobile_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F698"
+  },
+  "blue_car_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":blue_car_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F699"
+  },
+  "pickup_truck_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":pickup_truck_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6FB"
+  },
+  "truck_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":truck_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69A"
+  },
+  "articulated_lorry_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":articulated_lorry_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69B"
+  },
+  "tractor_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tractor_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69C"
+  },
+  "motor_scooter_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motor_scooter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6F5"
+  },
+  "manual_wheelchair_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":manual_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BD"
+  },
+  "motorized_wheelchair_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motorized_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BC"
+  },
+  "auto_rickshaw_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":auto_rickshaw_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6FA"
+  },
+  "bike_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bike_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B2"
+  },
+  "scooter_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":scooter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6F4"
+  },
+  "skateboard_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":skateboard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6F9"
+  },
+  "roller_skate_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_skate_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6FC"
+  },
+  "busstop_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":busstop_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F68F"
+  },
+  "fuelpump_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fuelpump_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26FD"
+  },
+  "wheel_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wheel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6DE"
+  },
+  "rotating_light_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rotating_light_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A8"
+  },
+  "traffic_light_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":traffic_light_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A5"
+  },
+  "vertical_traffic_light_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":vertical_traffic_light_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A6"
+  },
+  "octagonal_sign_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":octagonal_sign_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6D1"
+  },
+  "construction_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":construction_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A7"
+  },
+  "anchor_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":anchor_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2693"
+  },
+  "ring_buoy_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ring_buoy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6DF"
+  },
+  "boat_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":boat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26F5"
+  },
+  "canoe_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":canoe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6F6"
+  },
+  "speedboat_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":speedboat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A4"
+  },
+  "ship_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ship_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A2"
+  },
+  "airplane_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2708"
+  },
+  "airplane_departure_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_departure_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6EB"
+  },
+  "airplane_arriving_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_arriving_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6EC"
+  },
+  "parachute_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":parachute_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA82"
+  },
+  "seat_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":seat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BA"
+  },
+  "helicopter_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":helicopter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F681"
+  },
+  "suspension_railway_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":suspension_railway_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F69F"
+  },
+  "mountain_cableway_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_cableway_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A0"
+  },
+  "aerial_tramway_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":aerial_tramway_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A1"
+  },
+  "rocket_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rocket_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F680"
+  },
+  "flying_saucer_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":flying_saucer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6F8"
+  },
+  "luggage_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":luggage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F3"
+  },
+  "hourglass_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "231B"
+  },
+  "hourglass_flowing_sand_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_flowing_sand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "23F3"
+  },
+  "watch_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":watch_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "231A"
+  },
+  "alarm_clock_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":alarm_clock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "23F0"
+  },
+  "clock12_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock12_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55B"
+  },
+  "clock1230_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1230_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F567"
+  },
+  "clock1_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F550"
+  },
+  "clock130_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock130_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55C"
+  },
+  "clock2_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F551"
+  },
+  "clock230_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock230_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55D"
+  },
+  "clock3_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock3_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F552"
+  },
+  "clock330_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock330_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55E"
+  },
+  "clock4_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock4_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F553"
+  },
+  "clock430_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock430_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55F"
+  },
+  "clock5_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock5_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F554"
+  },
+  "clock530_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock530_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F560"
+  },
+  "clock6_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock6_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F555"
+  },
+  "clock630_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock630_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F561"
+  },
+  "clock7_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock7_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F556"
+  },
+  "clock730_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock730_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F562"
+  },
+  "clock8_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock8_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F557"
+  },
+  "clock830_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock830_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F563"
+  },
+  "clock9_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock9_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F558"
+  },
+  "clock930_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock930_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F564"
+  },
+  "clock10_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock10_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F559"
+  },
+  "clock1030_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1030_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F565"
+  },
+  "clock11_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock11_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F55A"
+  },
+  "clock1130_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1130_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F566"
+  },
+  "new_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F311"
+  },
+  "waxing_crescent_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waxing_crescent_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F312"
+  },
+  "first_quarter_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F313"
+  },
+  "moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F314"
+  },
+  "full_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F315"
+  },
+  "waning_gibbous_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_gibbous_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F316"
+  },
+  "last_quarter_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F317"
+  },
+  "waning_crescent_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_crescent_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F318"
+  },
+  "crescent_moon_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":crescent_moon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F319"
+  },
+  "new_moon_with_face_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_with_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31A"
+  },
+  "first_quarter_moon_with_face_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_with_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31B"
+  },
+  "last_quarter_moon_with_face_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_with_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31C"
+  },
+  "sunny_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunny_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2600"
+  },
+  "full_moon_with_face_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_with_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31D"
+  },
+  "sun_with_face_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sun_with_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31E"
+  },
+  "ringed_planet_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ringed_planet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA90"
+  },
+  "star_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2B50"
+  },
+  "star2_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F31F"
+  },
+  "stars_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stars_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F320"
+  },
+  "milky_way_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":milky_way_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30C"
+  },
+  "cloud_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cloud_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2601"
+  },
+  "partly_sunny_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":partly_sunny_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26C5"
+  },
+  "cyclone_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cyclone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F300"
+  },
+  "rainbow_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rainbow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F308"
+  },
+  "closed_umbrella_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":closed_umbrella_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F302"
+  },
+  "umbrella_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2602"
+  },
+  "umbrella_with_rain_drops_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_with_rain_drops_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2614"
+  },
+  "zap_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":zap_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26A1"
+  },
+  "snowflake_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowflake_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2744"
+  },
+  "snowman_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2603"
+  },
+  "snowman_without_snow_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_without_snow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26C4"
+  },
+  "comet_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":comet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2604"
+  },
+  "fire_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F525"
+  },
+  "droplet_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":droplet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4A7"
+  },
+  "ocean_openmoji": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ocean_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F30A"
+  }
+}

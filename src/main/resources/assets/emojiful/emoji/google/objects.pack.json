@@ -1,0 +1,2098 @@
+{
+  "eyeglasses_google": {
+    "group": "Objects",
+    "keys": [
+      ":eyeglasses_google:"
+    ],
+    "api": "google",
+    "location": "1f453"
+  },
+  "dark_sunglasses_google": {
+    "group": "Objects",
+    "keys": [
+      ":dark_sunglasses_google:"
+    ],
+    "api": "google",
+    "location": "1f576-fe0f"
+  },
+  "goggles_google": {
+    "group": "Objects",
+    "keys": [
+      ":goggles_google:"
+    ],
+    "api": "google",
+    "location": "1f97d"
+  },
+  "lab_coat_google": {
+    "group": "Objects",
+    "keys": [
+      ":lab_coat_google:"
+    ],
+    "api": "google",
+    "location": "1f97c"
+  },
+  "safety_vest_google": {
+    "group": "Objects",
+    "keys": [
+      ":safety_vest_google:"
+    ],
+    "api": "google",
+    "location": "1f9ba"
+  },
+  "necktie_google": {
+    "group": "Objects",
+    "keys": [
+      ":necktie_google:"
+    ],
+    "api": "google",
+    "location": "1f454"
+  },
+  "shirt_google": {
+    "group": "Objects",
+    "keys": [
+      ":shirt_google:"
+    ],
+    "api": "google",
+    "location": "1f455"
+  },
+  "jeans_google": {
+    "group": "Objects",
+    "keys": [
+      ":jeans_google:"
+    ],
+    "api": "google",
+    "location": "1f456"
+  },
+  "scarf_google": {
+    "group": "Objects",
+    "keys": [
+      ":scarf_google:"
+    ],
+    "api": "google",
+    "location": "1f9e3"
+  },
+  "gloves_google": {
+    "group": "Objects",
+    "keys": [
+      ":gloves_google:"
+    ],
+    "api": "google",
+    "location": "1f9e4"
+  },
+  "coat_google": {
+    "group": "Objects",
+    "keys": [
+      ":coat_google:"
+    ],
+    "api": "google",
+    "location": "1f9e5"
+  },
+  "socks_google": {
+    "group": "Objects",
+    "keys": [
+      ":socks_google:"
+    ],
+    "api": "google",
+    "location": "1f9e6"
+  },
+  "dress_google": {
+    "group": "Objects",
+    "keys": [
+      ":dress_google:"
+    ],
+    "api": "google",
+    "location": "1f457"
+  },
+  "kimono_google": {
+    "group": "Objects",
+    "keys": [
+      ":kimono_google:"
+    ],
+    "api": "google",
+    "location": "1f458"
+  },
+  "sari_google": {
+    "group": "Objects",
+    "keys": [
+      ":sari_google:"
+    ],
+    "api": "google",
+    "location": "1f97b"
+  },
+  "one-piece_swimsuit_google": {
+    "group": "Objects",
+    "keys": [
+      ":one-piece_swimsuit_google:"
+    ],
+    "api": "google",
+    "location": "1fa71"
+  },
+  "briefs_google": {
+    "group": "Objects",
+    "keys": [
+      ":briefs_google:"
+    ],
+    "api": "google",
+    "location": "1fa72"
+  },
+  "shorts_google": {
+    "group": "Objects",
+    "keys": [
+      ":shorts_google:"
+    ],
+    "api": "google",
+    "location": "1fa73"
+  },
+  "bikini_google": {
+    "group": "Objects",
+    "keys": [
+      ":bikini_google:"
+    ],
+    "api": "google",
+    "location": "1f459"
+  },
+  "womans_clothes_google": {
+    "group": "Objects",
+    "keys": [
+      ":womans_clothes_google:"
+    ],
+    "api": "google",
+    "location": "1f45a"
+  },
+  "folding_hand_fan_google": {
+    "group": "Objects",
+    "keys": [
+      ":folding_hand_fan_google:"
+    ],
+    "api": "google",
+    "location": "1faad"
+  },
+  "purse_google": {
+    "group": "Objects",
+    "keys": [
+      ":purse_google:"
+    ],
+    "api": "google",
+    "location": "1f45b"
+  },
+  "handbag_google": {
+    "group": "Objects",
+    "keys": [
+      ":handbag_google:"
+    ],
+    "api": "google",
+    "location": "1f45c"
+  },
+  "pouch_google": {
+    "group": "Objects",
+    "keys": [
+      ":pouch_google:"
+    ],
+    "api": "google",
+    "location": "1f45d"
+  },
+  "shopping_bags_google": {
+    "group": "Objects",
+    "keys": [
+      ":shopping_bags_google:"
+    ],
+    "api": "google",
+    "location": "1f6cd-fe0f"
+  },
+  "school_satchel_google": {
+    "group": "Objects",
+    "keys": [
+      ":school_satchel_google:"
+    ],
+    "api": "google",
+    "location": "1f392"
+  },
+  "thong_sandal_google": {
+    "group": "Objects",
+    "keys": [
+      ":thong_sandal_google:"
+    ],
+    "api": "google",
+    "location": "1fa74"
+  },
+  "mans_shoe_google": {
+    "group": "Objects",
+    "keys": [
+      ":mans_shoe_google:"
+    ],
+    "api": "google",
+    "location": "1f45e"
+  },
+  "athletic_shoe_google": {
+    "group": "Objects",
+    "keys": [
+      ":athletic_shoe_google:"
+    ],
+    "api": "google",
+    "location": "1f45f"
+  },
+  "hiking_boot_google": {
+    "group": "Objects",
+    "keys": [
+      ":hiking_boot_google:"
+    ],
+    "api": "google",
+    "location": "1f97e"
+  },
+  "womans_flat_shoe_google": {
+    "group": "Objects",
+    "keys": [
+      ":womans_flat_shoe_google:"
+    ],
+    "api": "google",
+    "location": "1f97f"
+  },
+  "high_heel_google": {
+    "group": "Objects",
+    "keys": [
+      ":high_heel_google:"
+    ],
+    "api": "google",
+    "location": "1f460"
+  },
+  "sandal_google": {
+    "group": "Objects",
+    "keys": [
+      ":sandal_google:"
+    ],
+    "api": "google",
+    "location": "1f461"
+  },
+  "ballet_shoes_google": {
+    "group": "Objects",
+    "keys": [
+      ":ballet_shoes_google:"
+    ],
+    "api": "google",
+    "location": "1fa70"
+  },
+  "boot_google": {
+    "group": "Objects",
+    "keys": [
+      ":boot_google:"
+    ],
+    "api": "google",
+    "location": "1f462"
+  },
+  "hair_pick_google": {
+    "group": "Objects",
+    "keys": [
+      ":hair_pick_google:"
+    ],
+    "api": "google",
+    "location": "1faae"
+  },
+  "crown_google": {
+    "group": "Objects",
+    "keys": [
+      ":crown_google:"
+    ],
+    "api": "google",
+    "location": "1f451"
+  },
+  "womans_hat_google": {
+    "group": "Objects",
+    "keys": [
+      ":womans_hat_google:"
+    ],
+    "api": "google",
+    "location": "1f452"
+  },
+  "tophat_google": {
+    "group": "Objects",
+    "keys": [
+      ":tophat_google:"
+    ],
+    "api": "google",
+    "location": "1f3a9"
+  },
+  "mortar_board_google": {
+    "group": "Objects",
+    "keys": [
+      ":mortar_board_google:"
+    ],
+    "api": "google",
+    "location": "1f393"
+  },
+  "billed_cap_google": {
+    "group": "Objects",
+    "keys": [
+      ":billed_cap_google:"
+    ],
+    "api": "google",
+    "location": "1f9e2"
+  },
+  "military_helmet_google": {
+    "group": "Objects",
+    "keys": [
+      ":military_helmet_google:"
+    ],
+    "api": "google",
+    "location": "1fa96"
+  },
+  "helmet_with_white_cross_google": {
+    "group": "Objects",
+    "keys": [
+      ":helmet_with_white_cross_google:"
+    ],
+    "api": "google",
+    "location": "26d1-fe0f"
+  },
+  "prayer_beads_google": {
+    "group": "Objects",
+    "keys": [
+      ":prayer_beads_google:"
+    ],
+    "api": "google",
+    "location": "1f4ff"
+  },
+  "lipstick_google": {
+    "group": "Objects",
+    "keys": [
+      ":lipstick_google:"
+    ],
+    "api": "google",
+    "location": "1f484"
+  },
+  "ring_google": {
+    "group": "Objects",
+    "keys": [
+      ":ring_google:"
+    ],
+    "api": "google",
+    "location": "1f48d"
+  },
+  "gem_google": {
+    "group": "Objects",
+    "keys": [
+      ":gem_google:"
+    ],
+    "api": "google",
+    "location": "1f48e"
+  },
+  "mute_google": {
+    "group": "Objects",
+    "keys": [
+      ":mute_google:"
+    ],
+    "api": "google",
+    "location": "1f507"
+  },
+  "speaker_google": {
+    "group": "Objects",
+    "keys": [
+      ":speaker_google:"
+    ],
+    "api": "google",
+    "location": "1f508"
+  },
+  "sound_google": {
+    "group": "Objects",
+    "keys": [
+      ":sound_google:"
+    ],
+    "api": "google",
+    "location": "1f509"
+  },
+  "loud_sound_google": {
+    "group": "Objects",
+    "keys": [
+      ":loud_sound_google:"
+    ],
+    "api": "google",
+    "location": "1f50a"
+  },
+  "loudspeaker_google": {
+    "group": "Objects",
+    "keys": [
+      ":loudspeaker_google:"
+    ],
+    "api": "google",
+    "location": "1f4e2"
+  },
+  "mega_google": {
+    "group": "Objects",
+    "keys": [
+      ":mega_google:"
+    ],
+    "api": "google",
+    "location": "1f4e3"
+  },
+  "postal_horn_google": {
+    "group": "Objects",
+    "keys": [
+      ":postal_horn_google:"
+    ],
+    "api": "google",
+    "location": "1f4ef"
+  },
+  "bell_google": {
+    "group": "Objects",
+    "keys": [
+      ":bell_google:"
+    ],
+    "api": "google",
+    "location": "1f514"
+  },
+  "no_bell_google": {
+    "group": "Objects",
+    "keys": [
+      ":no_bell_google:"
+    ],
+    "api": "google",
+    "location": "1f515"
+  },
+  "musical_score_google": {
+    "group": "Objects",
+    "keys": [
+      ":musical_score_google:"
+    ],
+    "api": "google",
+    "location": "1f3bc"
+  },
+  "musical_note_google": {
+    "group": "Objects",
+    "keys": [
+      ":musical_note_google:"
+    ],
+    "api": "google",
+    "location": "1f3b5"
+  },
+  "notes_google": {
+    "group": "Objects",
+    "keys": [
+      ":notes_google:"
+    ],
+    "api": "google",
+    "location": "1f3b6"
+  },
+  "studio_microphone_google": {
+    "group": "Objects",
+    "keys": [
+      ":studio_microphone_google:"
+    ],
+    "api": "google",
+    "location": "1f399-fe0f"
+  },
+  "level_slider_google": {
+    "group": "Objects",
+    "keys": [
+      ":level_slider_google:"
+    ],
+    "api": "google",
+    "location": "1f39a-fe0f"
+  },
+  "control_knobs_google": {
+    "group": "Objects",
+    "keys": [
+      ":control_knobs_google:"
+    ],
+    "api": "google",
+    "location": "1f39b-fe0f"
+  },
+  "microphone_google": {
+    "group": "Objects",
+    "keys": [
+      ":microphone_google:"
+    ],
+    "api": "google",
+    "location": "1f3a4"
+  },
+  "headphones_google": {
+    "group": "Objects",
+    "keys": [
+      ":headphones_google:"
+    ],
+    "api": "google",
+    "location": "1f3a7"
+  },
+  "radio_google": {
+    "group": "Objects",
+    "keys": [
+      ":radio_google:"
+    ],
+    "api": "google",
+    "location": "1f4fb"
+  },
+  "saxophone_google": {
+    "group": "Objects",
+    "keys": [
+      ":saxophone_google:"
+    ],
+    "api": "google",
+    "location": "1f3b7"
+  },
+  "accordion_google": {
+    "group": "Objects",
+    "keys": [
+      ":accordion_google:"
+    ],
+    "api": "google",
+    "location": "1fa97"
+  },
+  "guitar_google": {
+    "group": "Objects",
+    "keys": [
+      ":guitar_google:"
+    ],
+    "api": "google",
+    "location": "1f3b8"
+  },
+  "musical_keyboard_google": {
+    "group": "Objects",
+    "keys": [
+      ":musical_keyboard_google:"
+    ],
+    "api": "google",
+    "location": "1f3b9"
+  },
+  "trumpet_google": {
+    "group": "Objects",
+    "keys": [
+      ":trumpet_google:"
+    ],
+    "api": "google",
+    "location": "1f3ba"
+  },
+  "violin_google": {
+    "group": "Objects",
+    "keys": [
+      ":violin_google:"
+    ],
+    "api": "google",
+    "location": "1f3bb"
+  },
+  "banjo_google": {
+    "group": "Objects",
+    "keys": [
+      ":banjo_google:"
+    ],
+    "api": "google",
+    "location": "1fa95"
+  },
+  "drum_with_drumsticks_google": {
+    "group": "Objects",
+    "keys": [
+      ":drum_with_drumsticks_google:"
+    ],
+    "api": "google",
+    "location": "1f941"
+  },
+  "long_drum_google": {
+    "group": "Objects",
+    "keys": [
+      ":long_drum_google:"
+    ],
+    "api": "google",
+    "location": "1fa98"
+  },
+  "maracas_google": {
+    "group": "Objects",
+    "keys": [
+      ":maracas_google:"
+    ],
+    "api": "google",
+    "location": "1fa87"
+  },
+  "flute_google": {
+    "group": "Objects",
+    "keys": [
+      ":flute_google:"
+    ],
+    "api": "google",
+    "location": "1fa88"
+  },
+  "iphone_google": {
+    "group": "Objects",
+    "keys": [
+      ":iphone_google:"
+    ],
+    "api": "google",
+    "location": "1f4f1"
+  },
+  "calling_google": {
+    "group": "Objects",
+    "keys": [
+      ":calling_google:"
+    ],
+    "api": "google",
+    "location": "1f4f2"
+  },
+  "phone_google": {
+    "group": "Objects",
+    "keys": [
+      ":phone_google:"
+    ],
+    "api": "google",
+    "location": "260e-fe0f"
+  },
+  "telephone_receiver_google": {
+    "group": "Objects",
+    "keys": [
+      ":telephone_receiver_google:"
+    ],
+    "api": "google",
+    "location": "1f4de"
+  },
+  "pager_google": {
+    "group": "Objects",
+    "keys": [
+      ":pager_google:"
+    ],
+    "api": "google",
+    "location": "1f4df"
+  },
+  "fax_google": {
+    "group": "Objects",
+    "keys": [
+      ":fax_google:"
+    ],
+    "api": "google",
+    "location": "1f4e0"
+  },
+  "battery_google": {
+    "group": "Objects",
+    "keys": [
+      ":battery_google:"
+    ],
+    "api": "google",
+    "location": "1f50b"
+  },
+  "low_battery_google": {
+    "group": "Objects",
+    "keys": [
+      ":low_battery_google:"
+    ],
+    "api": "google",
+    "location": "1faab"
+  },
+  "electric_plug_google": {
+    "group": "Objects",
+    "keys": [
+      ":electric_plug_google:"
+    ],
+    "api": "google",
+    "location": "1f50c"
+  },
+  "computer_google": {
+    "group": "Objects",
+    "keys": [
+      ":computer_google:"
+    ],
+    "api": "google",
+    "location": "1f4bb"
+  },
+  "desktop_computer_google": {
+    "group": "Objects",
+    "keys": [
+      ":desktop_computer_google:"
+    ],
+    "api": "google",
+    "location": "1f5a5-fe0f"
+  },
+  "printer_google": {
+    "group": "Objects",
+    "keys": [
+      ":printer_google:"
+    ],
+    "api": "google",
+    "location": "1f5a8-fe0f"
+  },
+  "keyboard_google": {
+    "group": "Objects",
+    "keys": [
+      ":keyboard_google:"
+    ],
+    "api": "google",
+    "location": "2328-fe0f"
+  },
+  "three_button_mouse_google": {
+    "group": "Objects",
+    "keys": [
+      ":three_button_mouse_google:"
+    ],
+    "api": "google",
+    "location": "1f5b1-fe0f"
+  },
+  "trackball_google": {
+    "group": "Objects",
+    "keys": [
+      ":trackball_google:"
+    ],
+    "api": "google",
+    "location": "1f5b2-fe0f"
+  },
+  "minidisc_google": {
+    "group": "Objects",
+    "keys": [
+      ":minidisc_google:"
+    ],
+    "api": "google",
+    "location": "1f4bd"
+  },
+  "floppy_disk_google": {
+    "group": "Objects",
+    "keys": [
+      ":floppy_disk_google:"
+    ],
+    "api": "google",
+    "location": "1f4be"
+  },
+  "cd_google": {
+    "group": "Objects",
+    "keys": [
+      ":cd_google:"
+    ],
+    "api": "google",
+    "location": "1f4bf"
+  },
+  "dvd_google": {
+    "group": "Objects",
+    "keys": [
+      ":dvd_google:"
+    ],
+    "api": "google",
+    "location": "1f4c0"
+  },
+  "abacus_google": {
+    "group": "Objects",
+    "keys": [
+      ":abacus_google:"
+    ],
+    "api": "google",
+    "location": "1f9ee"
+  },
+  "movie_camera_google": {
+    "group": "Objects",
+    "keys": [
+      ":movie_camera_google:"
+    ],
+    "api": "google",
+    "location": "1f3a5"
+  },
+  "film_frames_google": {
+    "group": "Objects",
+    "keys": [
+      ":film_frames_google:"
+    ],
+    "api": "google",
+    "location": "1f39e-fe0f"
+  },
+  "film_projector_google": {
+    "group": "Objects",
+    "keys": [
+      ":film_projector_google:"
+    ],
+    "api": "google",
+    "location": "1f4fd-fe0f"
+  },
+  "clapper_google": {
+    "group": "Objects",
+    "keys": [
+      ":clapper_google:"
+    ],
+    "api": "google",
+    "location": "1f3ac"
+  },
+  "tv_google": {
+    "group": "Objects",
+    "keys": [
+      ":tv_google:"
+    ],
+    "api": "google",
+    "location": "1f4fa"
+  },
+  "camera_google": {
+    "group": "Objects",
+    "keys": [
+      ":camera_google:"
+    ],
+    "api": "google",
+    "location": "1f4f7"
+  },
+  "camera_with_flash_google": {
+    "group": "Objects",
+    "keys": [
+      ":camera_with_flash_google:"
+    ],
+    "api": "google",
+    "location": "1f4f8"
+  },
+  "video_camera_google": {
+    "group": "Objects",
+    "keys": [
+      ":video_camera_google:"
+    ],
+    "api": "google",
+    "location": "1f4f9"
+  },
+  "vhs_google": {
+    "group": "Objects",
+    "keys": [
+      ":vhs_google:"
+    ],
+    "api": "google",
+    "location": "1f4fc"
+  },
+  "mag_google": {
+    "group": "Objects",
+    "keys": [
+      ":mag_google:"
+    ],
+    "api": "google",
+    "location": "1f50d"
+  },
+  "mag_right_google": {
+    "group": "Objects",
+    "keys": [
+      ":mag_right_google:"
+    ],
+    "api": "google",
+    "location": "1f50e"
+  },
+  "candle_google": {
+    "group": "Objects",
+    "keys": [
+      ":candle_google:"
+    ],
+    "api": "google",
+    "location": "1f56f-fe0f"
+  },
+  "bulb_google": {
+    "group": "Objects",
+    "keys": [
+      ":bulb_google:"
+    ],
+    "api": "google",
+    "location": "1f4a1"
+  },
+  "flashlight_google": {
+    "group": "Objects",
+    "keys": [
+      ":flashlight_google:"
+    ],
+    "api": "google",
+    "location": "1f526"
+  },
+  "izakaya_lantern_google": {
+    "group": "Objects",
+    "keys": [
+      ":izakaya_lantern_google:"
+    ],
+    "api": "google",
+    "location": "1f3ee"
+  },
+  "diya_lamp_google": {
+    "group": "Objects",
+    "keys": [
+      ":diya_lamp_google:"
+    ],
+    "api": "google",
+    "location": "1fa94"
+  },
+  "notebook_with_decorative_cover_google": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_with_decorative_cover_google:"
+    ],
+    "api": "google",
+    "location": "1f4d4"
+  },
+  "closed_book_google": {
+    "group": "Objects",
+    "keys": [
+      ":closed_book_google:"
+    ],
+    "api": "google",
+    "location": "1f4d5"
+  },
+  "book_google": {
+    "group": "Objects",
+    "keys": [
+      ":book_google:"
+    ],
+    "api": "google",
+    "location": "1f4d6"
+  },
+  "green_book_google": {
+    "group": "Objects",
+    "keys": [
+      ":green_book_google:"
+    ],
+    "api": "google",
+    "location": "1f4d7"
+  },
+  "blue_book_google": {
+    "group": "Objects",
+    "keys": [
+      ":blue_book_google:"
+    ],
+    "api": "google",
+    "location": "1f4d8"
+  },
+  "orange_book_google": {
+    "group": "Objects",
+    "keys": [
+      ":orange_book_google:"
+    ],
+    "api": "google",
+    "location": "1f4d9"
+  },
+  "books_google": {
+    "group": "Objects",
+    "keys": [
+      ":books_google:"
+    ],
+    "api": "google",
+    "location": "1f4da"
+  },
+  "notebook_google": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_google:"
+    ],
+    "api": "google",
+    "location": "1f4d3"
+  },
+  "ledger_google": {
+    "group": "Objects",
+    "keys": [
+      ":ledger_google:"
+    ],
+    "api": "google",
+    "location": "1f4d2"
+  },
+  "page_with_curl_google": {
+    "group": "Objects",
+    "keys": [
+      ":page_with_curl_google:"
+    ],
+    "api": "google",
+    "location": "1f4c3"
+  },
+  "scroll_google": {
+    "group": "Objects",
+    "keys": [
+      ":scroll_google:"
+    ],
+    "api": "google",
+    "location": "1f4dc"
+  },
+  "page_facing_up_google": {
+    "group": "Objects",
+    "keys": [
+      ":page_facing_up_google:"
+    ],
+    "api": "google",
+    "location": "1f4c4"
+  },
+  "newspaper_google": {
+    "group": "Objects",
+    "keys": [
+      ":newspaper_google:"
+    ],
+    "api": "google",
+    "location": "1f4f0"
+  },
+  "rolled_up_newspaper_google": {
+    "group": "Objects",
+    "keys": [
+      ":rolled_up_newspaper_google:"
+    ],
+    "api": "google",
+    "location": "1f5de-fe0f"
+  },
+  "bookmark_tabs_google": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_tabs_google:"
+    ],
+    "api": "google",
+    "location": "1f4d1"
+  },
+  "bookmark_google": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_google:"
+    ],
+    "api": "google",
+    "location": "1f516"
+  },
+  "label_google": {
+    "group": "Objects",
+    "keys": [
+      ":label_google:"
+    ],
+    "api": "google",
+    "location": "1f3f7-fe0f"
+  },
+  "moneybag_google": {
+    "group": "Objects",
+    "keys": [
+      ":moneybag_google:"
+    ],
+    "api": "google",
+    "location": "1f4b0"
+  },
+  "coin_google": {
+    "group": "Objects",
+    "keys": [
+      ":coin_google:"
+    ],
+    "api": "google",
+    "location": "1fa99"
+  },
+  "yen_google": {
+    "group": "Objects",
+    "keys": [
+      ":yen_google:"
+    ],
+    "api": "google",
+    "location": "1f4b4"
+  },
+  "dollar_google": {
+    "group": "Objects",
+    "keys": [
+      ":dollar_google:"
+    ],
+    "api": "google",
+    "location": "1f4b5"
+  },
+  "euro_google": {
+    "group": "Objects",
+    "keys": [
+      ":euro_google:"
+    ],
+    "api": "google",
+    "location": "1f4b6"
+  },
+  "pound_google": {
+    "group": "Objects",
+    "keys": [
+      ":pound_google:"
+    ],
+    "api": "google",
+    "location": "1f4b7"
+  },
+  "money_with_wings_google": {
+    "group": "Objects",
+    "keys": [
+      ":money_with_wings_google:"
+    ],
+    "api": "google",
+    "location": "1f4b8"
+  },
+  "credit_card_google": {
+    "group": "Objects",
+    "keys": [
+      ":credit_card_google:"
+    ],
+    "api": "google",
+    "location": "1f4b3"
+  },
+  "receipt_google": {
+    "group": "Objects",
+    "keys": [
+      ":receipt_google:"
+    ],
+    "api": "google",
+    "location": "1f9fe"
+  },
+  "chart_google": {
+    "group": "Objects",
+    "keys": [
+      ":chart_google:"
+    ],
+    "api": "google",
+    "location": "1f4b9"
+  },
+  "email_google": {
+    "group": "Objects",
+    "keys": [
+      ":email_google:"
+    ],
+    "api": "google",
+    "location": "2709-fe0f"
+  },
+  "e-mail_google": {
+    "group": "Objects",
+    "keys": [
+      ":e-mail_google:"
+    ],
+    "api": "google",
+    "location": "1f4e7"
+  },
+  "incoming_envelope_google": {
+    "group": "Objects",
+    "keys": [
+      ":incoming_envelope_google:"
+    ],
+    "api": "google",
+    "location": "1f4e8"
+  },
+  "envelope_with_arrow_google": {
+    "group": "Objects",
+    "keys": [
+      ":envelope_with_arrow_google:"
+    ],
+    "api": "google",
+    "location": "1f4e9"
+  },
+  "outbox_tray_google": {
+    "group": "Objects",
+    "keys": [
+      ":outbox_tray_google:"
+    ],
+    "api": "google",
+    "location": "1f4e4"
+  },
+  "inbox_tray_google": {
+    "group": "Objects",
+    "keys": [
+      ":inbox_tray_google:"
+    ],
+    "api": "google",
+    "location": "1f4e5"
+  },
+  "package_google": {
+    "group": "Objects",
+    "keys": [
+      ":package_google:"
+    ],
+    "api": "google",
+    "location": "1f4e6"
+  },
+  "mailbox_google": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_google:"
+    ],
+    "api": "google",
+    "location": "1f4eb"
+  },
+  "mailbox_closed_google": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_closed_google:"
+    ],
+    "api": "google",
+    "location": "1f4ea"
+  },
+  "mailbox_with_mail_google": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_mail_google:"
+    ],
+    "api": "google",
+    "location": "1f4ec"
+  },
+  "mailbox_with_no_mail_google": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_no_mail_google:"
+    ],
+    "api": "google",
+    "location": "1f4ed"
+  },
+  "postbox_google": {
+    "group": "Objects",
+    "keys": [
+      ":postbox_google:"
+    ],
+    "api": "google",
+    "location": "1f4ee"
+  },
+  "ballot_box_with_ballot_google": {
+    "group": "Objects",
+    "keys": [
+      ":ballot_box_with_ballot_google:"
+    ],
+    "api": "google",
+    "location": "1f5f3-fe0f"
+  },
+  "pencil2_google": {
+    "group": "Objects",
+    "keys": [
+      ":pencil2_google:"
+    ],
+    "api": "google",
+    "location": "270f-fe0f"
+  },
+  "black_nib_google": {
+    "group": "Objects",
+    "keys": [
+      ":black_nib_google:"
+    ],
+    "api": "google",
+    "location": "2712-fe0f"
+  },
+  "lower_left_fountain_pen_google": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_fountain_pen_google:"
+    ],
+    "api": "google",
+    "location": "1f58b-fe0f"
+  },
+  "lower_left_ballpoint_pen_google": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_ballpoint_pen_google:"
+    ],
+    "api": "google",
+    "location": "1f58a-fe0f"
+  },
+  "lower_left_paintbrush_google": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_paintbrush_google:"
+    ],
+    "api": "google",
+    "location": "1f58c-fe0f"
+  },
+  "lower_left_crayon_google": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_crayon_google:"
+    ],
+    "api": "google",
+    "location": "1f58d-fe0f"
+  },
+  "memo_google": {
+    "group": "Objects",
+    "keys": [
+      ":memo_google:"
+    ],
+    "api": "google",
+    "location": "1f4dd"
+  },
+  "briefcase_google": {
+    "group": "Objects",
+    "keys": [
+      ":briefcase_google:"
+    ],
+    "api": "google",
+    "location": "1f4bc"
+  },
+  "file_folder_google": {
+    "group": "Objects",
+    "keys": [
+      ":file_folder_google:"
+    ],
+    "api": "google",
+    "location": "1f4c1"
+  },
+  "open_file_folder_google": {
+    "group": "Objects",
+    "keys": [
+      ":open_file_folder_google:"
+    ],
+    "api": "google",
+    "location": "1f4c2"
+  },
+  "card_index_dividers_google": {
+    "group": "Objects",
+    "keys": [
+      ":card_index_dividers_google:"
+    ],
+    "api": "google",
+    "location": "1f5c2-fe0f"
+  },
+  "date_google": {
+    "group": "Objects",
+    "keys": [
+      ":date_google:"
+    ],
+    "api": "google",
+    "location": "1f4c5"
+  },
+  "calendar_google": {
+    "group": "Objects",
+    "keys": [
+      ":calendar_google:"
+    ],
+    "api": "google",
+    "location": "1f4c6"
+  },
+  "spiral_note_pad_google": {
+    "group": "Objects",
+    "keys": [
+      ":spiral_note_pad_google:"
+    ],
+    "api": "google",
+    "location": "1f5d2-fe0f"
+  },
+  "spiral_calendar_pad_google": {
+    "group": "Objects",
+    "keys": [
+      ":spiral_calendar_pad_google:"
+    ],
+    "api": "google",
+    "location": "1f5d3-fe0f"
+  },
+  "card_index_google": {
+    "group": "Objects",
+    "keys": [
+      ":card_index_google:"
+    ],
+    "api": "google",
+    "location": "1f4c7"
+  },
+  "chart_with_upwards_trend_google": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_upwards_trend_google:"
+    ],
+    "api": "google",
+    "location": "1f4c8"
+  },
+  "chart_with_downwards_trend_google": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_downwards_trend_google:"
+    ],
+    "api": "google",
+    "location": "1f4c9"
+  },
+  "bar_chart_google": {
+    "group": "Objects",
+    "keys": [
+      ":bar_chart_google:"
+    ],
+    "api": "google",
+    "location": "1f4ca"
+  },
+  "clipboard_google": {
+    "group": "Objects",
+    "keys": [
+      ":clipboard_google:"
+    ],
+    "api": "google",
+    "location": "1f4cb"
+  },
+  "pushpin_google": {
+    "group": "Objects",
+    "keys": [
+      ":pushpin_google:"
+    ],
+    "api": "google",
+    "location": "1f4cc"
+  },
+  "round_pushpin_google": {
+    "group": "Objects",
+    "keys": [
+      ":round_pushpin_google:"
+    ],
+    "api": "google",
+    "location": "1f4cd"
+  },
+  "paperclip_google": {
+    "group": "Objects",
+    "keys": [
+      ":paperclip_google:"
+    ],
+    "api": "google",
+    "location": "1f4ce"
+  },
+  "linked_paperclips_google": {
+    "group": "Objects",
+    "keys": [
+      ":linked_paperclips_google:"
+    ],
+    "api": "google",
+    "location": "1f587-fe0f"
+  },
+  "straight_ruler_google": {
+    "group": "Objects",
+    "keys": [
+      ":straight_ruler_google:"
+    ],
+    "api": "google",
+    "location": "1f4cf"
+  },
+  "triangular_ruler_google": {
+    "group": "Objects",
+    "keys": [
+      ":triangular_ruler_google:"
+    ],
+    "api": "google",
+    "location": "1f4d0"
+  },
+  "scissors_google": {
+    "group": "Objects",
+    "keys": [
+      ":scissors_google:"
+    ],
+    "api": "google",
+    "location": "2702-fe0f"
+  },
+  "card_file_box_google": {
+    "group": "Objects",
+    "keys": [
+      ":card_file_box_google:"
+    ],
+    "api": "google",
+    "location": "1f5c3-fe0f"
+  },
+  "file_cabinet_google": {
+    "group": "Objects",
+    "keys": [
+      ":file_cabinet_google:"
+    ],
+    "api": "google",
+    "location": "1f5c4-fe0f"
+  },
+  "wastebasket_google": {
+    "group": "Objects",
+    "keys": [
+      ":wastebasket_google:"
+    ],
+    "api": "google",
+    "location": "1f5d1-fe0f"
+  },
+  "lock_google": {
+    "group": "Objects",
+    "keys": [
+      ":lock_google:"
+    ],
+    "api": "google",
+    "location": "1f512"
+  },
+  "unlock_google": {
+    "group": "Objects",
+    "keys": [
+      ":unlock_google:"
+    ],
+    "api": "google",
+    "location": "1f513"
+  },
+  "lock_with_ink_pen_google": {
+    "group": "Objects",
+    "keys": [
+      ":lock_with_ink_pen_google:"
+    ],
+    "api": "google",
+    "location": "1f50f"
+  },
+  "closed_lock_with_key_google": {
+    "group": "Objects",
+    "keys": [
+      ":closed_lock_with_key_google:"
+    ],
+    "api": "google",
+    "location": "1f510"
+  },
+  "key_google": {
+    "group": "Objects",
+    "keys": [
+      ":key_google:"
+    ],
+    "api": "google",
+    "location": "1f511"
+  },
+  "old_key_google": {
+    "group": "Objects",
+    "keys": [
+      ":old_key_google:"
+    ],
+    "api": "google",
+    "location": "1f5dd-fe0f"
+  },
+  "hammer_google": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_google:"
+    ],
+    "api": "google",
+    "location": "1f528"
+  },
+  "axe_google": {
+    "group": "Objects",
+    "keys": [
+      ":axe_google:"
+    ],
+    "api": "google",
+    "location": "1fa93"
+  },
+  "pick_google": {
+    "group": "Objects",
+    "keys": [
+      ":pick_google:"
+    ],
+    "api": "google",
+    "location": "26cf-fe0f"
+  },
+  "hammer_and_pick_google": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_and_pick_google:"
+    ],
+    "api": "google",
+    "location": "2692-fe0f"
+  },
+  "hammer_and_wrench_google": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_and_wrench_google:"
+    ],
+    "api": "google",
+    "location": "1f6e0-fe0f"
+  },
+  "dagger_knife_google": {
+    "group": "Objects",
+    "keys": [
+      ":dagger_knife_google:"
+    ],
+    "api": "google",
+    "location": "1f5e1-fe0f"
+  },
+  "crossed_swords_google": {
+    "group": "Objects",
+    "keys": [
+      ":crossed_swords_google:"
+    ],
+    "api": "google",
+    "location": "2694-fe0f"
+  },
+  "bomb_google": {
+    "group": "Objects",
+    "keys": [
+      ":bomb_google:"
+    ],
+    "api": "google",
+    "location": "1f4a3"
+  },
+  "boomerang_google": {
+    "group": "Objects",
+    "keys": [
+      ":boomerang_google:"
+    ],
+    "api": "google",
+    "location": "1fa83"
+  },
+  "bow_and_arrow_google": {
+    "group": "Objects",
+    "keys": [
+      ":bow_and_arrow_google:"
+    ],
+    "api": "google",
+    "location": "1f3f9"
+  },
+  "shield_google": {
+    "group": "Objects",
+    "keys": [
+      ":shield_google:"
+    ],
+    "api": "google",
+    "location": "1f6e1-fe0f"
+  },
+  "carpentry_saw_google": {
+    "group": "Objects",
+    "keys": [
+      ":carpentry_saw_google:"
+    ],
+    "api": "google",
+    "location": "1fa9a"
+  },
+  "wrench_google": {
+    "group": "Objects",
+    "keys": [
+      ":wrench_google:"
+    ],
+    "api": "google",
+    "location": "1f527"
+  },
+  "screwdriver_google": {
+    "group": "Objects",
+    "keys": [
+      ":screwdriver_google:"
+    ],
+    "api": "google",
+    "location": "1fa9b"
+  },
+  "nut_and_bolt_google": {
+    "group": "Objects",
+    "keys": [
+      ":nut_and_bolt_google:"
+    ],
+    "api": "google",
+    "location": "1f529"
+  },
+  "gear_google": {
+    "group": "Objects",
+    "keys": [
+      ":gear_google:"
+    ],
+    "api": "google",
+    "location": "2699-fe0f"
+  },
+  "compression_google": {
+    "group": "Objects",
+    "keys": [
+      ":compression_google:"
+    ],
+    "api": "google",
+    "location": "1f5dc-fe0f"
+  },
+  "scales_google": {
+    "group": "Objects",
+    "keys": [
+      ":scales_google:"
+    ],
+    "api": "google",
+    "location": "2696-fe0f"
+  },
+  "probing_cane_google": {
+    "group": "Objects",
+    "keys": [
+      ":probing_cane_google:"
+    ],
+    "api": "google",
+    "location": "1f9af"
+  },
+  "link_google": {
+    "group": "Objects",
+    "keys": [
+      ":link_google:"
+    ],
+    "api": "google",
+    "location": "1f517"
+  },
+  "broken_chain_google": {
+    "group": "Objects",
+    "keys": [
+      ":broken_chain_google:"
+    ],
+    "api": "google",
+    "location": "26d3-fe0f-200d-1f4a5"
+  },
+  "chains_google": {
+    "group": "Objects",
+    "keys": [
+      ":chains_google:"
+    ],
+    "api": "google",
+    "location": "26d3-fe0f"
+  },
+  "hook_google": {
+    "group": "Objects",
+    "keys": [
+      ":hook_google:"
+    ],
+    "api": "google",
+    "location": "1fa9d"
+  },
+  "toolbox_google": {
+    "group": "Objects",
+    "keys": [
+      ":toolbox_google:"
+    ],
+    "api": "google",
+    "location": "1f9f0"
+  },
+  "magnet_google": {
+    "group": "Objects",
+    "keys": [
+      ":magnet_google:"
+    ],
+    "api": "google",
+    "location": "1f9f2"
+  },
+  "ladder_google": {
+    "group": "Objects",
+    "keys": [
+      ":ladder_google:"
+    ],
+    "api": "google",
+    "location": "1fa9c"
+  },
+  "alembic_google": {
+    "group": "Objects",
+    "keys": [
+      ":alembic_google:"
+    ],
+    "api": "google",
+    "location": "2697-fe0f"
+  },
+  "test_tube_google": {
+    "group": "Objects",
+    "keys": [
+      ":test_tube_google:"
+    ],
+    "api": "google",
+    "location": "1f9ea"
+  },
+  "petri_dish_google": {
+    "group": "Objects",
+    "keys": [
+      ":petri_dish_google:"
+    ],
+    "api": "google",
+    "location": "1f9eb"
+  },
+  "dna_google": {
+    "group": "Objects",
+    "keys": [
+      ":dna_google:"
+    ],
+    "api": "google",
+    "location": "1f9ec"
+  },
+  "microscope_google": {
+    "group": "Objects",
+    "keys": [
+      ":microscope_google:"
+    ],
+    "api": "google",
+    "location": "1f52c"
+  },
+  "telescope_google": {
+    "group": "Objects",
+    "keys": [
+      ":telescope_google:"
+    ],
+    "api": "google",
+    "location": "1f52d"
+  },
+  "satellite_antenna_google": {
+    "group": "Objects",
+    "keys": [
+      ":satellite_antenna_google:"
+    ],
+    "api": "google",
+    "location": "1f4e1"
+  },
+  "syringe_google": {
+    "group": "Objects",
+    "keys": [
+      ":syringe_google:"
+    ],
+    "api": "google",
+    "location": "1f489"
+  },
+  "drop_of_blood_google": {
+    "group": "Objects",
+    "keys": [
+      ":drop_of_blood_google:"
+    ],
+    "api": "google",
+    "location": "1fa78"
+  },
+  "pill_google": {
+    "group": "Objects",
+    "keys": [
+      ":pill_google:"
+    ],
+    "api": "google",
+    "location": "1f48a"
+  },
+  "adhesive_bandage_google": {
+    "group": "Objects",
+    "keys": [
+      ":adhesive_bandage_google:"
+    ],
+    "api": "google",
+    "location": "1fa79"
+  },
+  "crutch_google": {
+    "group": "Objects",
+    "keys": [
+      ":crutch_google:"
+    ],
+    "api": "google",
+    "location": "1fa7c"
+  },
+  "stethoscope_google": {
+    "group": "Objects",
+    "keys": [
+      ":stethoscope_google:"
+    ],
+    "api": "google",
+    "location": "1fa7a"
+  },
+  "x-ray_google": {
+    "group": "Objects",
+    "keys": [
+      ":x-ray_google:"
+    ],
+    "api": "google",
+    "location": "1fa7b"
+  },
+  "door_google": {
+    "group": "Objects",
+    "keys": [
+      ":door_google:"
+    ],
+    "api": "google",
+    "location": "1f6aa"
+  },
+  "elevator_google": {
+    "group": "Objects",
+    "keys": [
+      ":elevator_google:"
+    ],
+    "api": "google",
+    "location": "1f6d7"
+  },
+  "mirror_google": {
+    "group": "Objects",
+    "keys": [
+      ":mirror_google:"
+    ],
+    "api": "google",
+    "location": "1fa9e"
+  },
+  "window_google": {
+    "group": "Objects",
+    "keys": [
+      ":window_google:"
+    ],
+    "api": "google",
+    "location": "1fa9f"
+  },
+  "bed_google": {
+    "group": "Objects",
+    "keys": [
+      ":bed_google:"
+    ],
+    "api": "google",
+    "location": "1f6cf-fe0f"
+  },
+  "couch_and_lamp_google": {
+    "group": "Objects",
+    "keys": [
+      ":couch_and_lamp_google:"
+    ],
+    "api": "google",
+    "location": "1f6cb-fe0f"
+  },
+  "chair_google": {
+    "group": "Objects",
+    "keys": [
+      ":chair_google:"
+    ],
+    "api": "google",
+    "location": "1fa91"
+  },
+  "toilet_google": {
+    "group": "Objects",
+    "keys": [
+      ":toilet_google:"
+    ],
+    "api": "google",
+    "location": "1f6bd"
+  },
+  "plunger_google": {
+    "group": "Objects",
+    "keys": [
+      ":plunger_google:"
+    ],
+    "api": "google",
+    "location": "1faa0"
+  },
+  "shower_google": {
+    "group": "Objects",
+    "keys": [
+      ":shower_google:"
+    ],
+    "api": "google",
+    "location": "1f6bf"
+  },
+  "bathtub_google": {
+    "group": "Objects",
+    "keys": [
+      ":bathtub_google:"
+    ],
+    "api": "google",
+    "location": "1f6c1"
+  },
+  "mouse_trap_google": {
+    "group": "Objects",
+    "keys": [
+      ":mouse_trap_google:"
+    ],
+    "api": "google",
+    "location": "1faa4"
+  },
+  "razor_google": {
+    "group": "Objects",
+    "keys": [
+      ":razor_google:"
+    ],
+    "api": "google",
+    "location": "1fa92"
+  },
+  "lotion_bottle_google": {
+    "group": "Objects",
+    "keys": [
+      ":lotion_bottle_google:"
+    ],
+    "api": "google",
+    "location": "1f9f4"
+  },
+  "safety_pin_google": {
+    "group": "Objects",
+    "keys": [
+      ":safety_pin_google:"
+    ],
+    "api": "google",
+    "location": "1f9f7"
+  },
+  "broom_google": {
+    "group": "Objects",
+    "keys": [
+      ":broom_google:"
+    ],
+    "api": "google",
+    "location": "1f9f9"
+  },
+  "basket_google": {
+    "group": "Objects",
+    "keys": [
+      ":basket_google:"
+    ],
+    "api": "google",
+    "location": "1f9fa"
+  },
+  "roll_of_paper_google": {
+    "group": "Objects",
+    "keys": [
+      ":roll_of_paper_google:"
+    ],
+    "api": "google",
+    "location": "1f9fb"
+  },
+  "bucket_google": {
+    "group": "Objects",
+    "keys": [
+      ":bucket_google:"
+    ],
+    "api": "google",
+    "location": "1faa3"
+  },
+  "soap_google": {
+    "group": "Objects",
+    "keys": [
+      ":soap_google:"
+    ],
+    "api": "google",
+    "location": "1f9fc"
+  },
+  "bubbles_google": {
+    "group": "Objects",
+    "keys": [
+      ":bubbles_google:"
+    ],
+    "api": "google",
+    "location": "1fae7"
+  },
+  "toothbrush_google": {
+    "group": "Objects",
+    "keys": [
+      ":toothbrush_google:"
+    ],
+    "api": "google",
+    "location": "1faa5"
+  },
+  "sponge_google": {
+    "group": "Objects",
+    "keys": [
+      ":sponge_google:"
+    ],
+    "api": "google",
+    "location": "1f9fd"
+  },
+  "fire_extinguisher_google": {
+    "group": "Objects",
+    "keys": [
+      ":fire_extinguisher_google:"
+    ],
+    "api": "google",
+    "location": "1f9ef"
+  },
+  "shopping_trolley_google": {
+    "group": "Objects",
+    "keys": [
+      ":shopping_trolley_google:"
+    ],
+    "api": "google",
+    "location": "1f6d2"
+  },
+  "smoking_google": {
+    "group": "Objects",
+    "keys": [
+      ":smoking_google:"
+    ],
+    "api": "google",
+    "location": "1f6ac"
+  },
+  "coffin_google": {
+    "group": "Objects",
+    "keys": [
+      ":coffin_google:"
+    ],
+    "api": "google",
+    "location": "26b0-fe0f"
+  },
+  "headstone_google": {
+    "group": "Objects",
+    "keys": [
+      ":headstone_google:"
+    ],
+    "api": "google",
+    "location": "1faa6"
+  },
+  "funeral_urn_google": {
+    "group": "Objects",
+    "keys": [
+      ":funeral_urn_google:"
+    ],
+    "api": "google",
+    "location": "26b1-fe0f"
+  },
+  "nazar_amulet_google": {
+    "group": "Objects",
+    "keys": [
+      ":nazar_amulet_google:"
+    ],
+    "api": "google",
+    "location": "1f9ff"
+  },
+  "hamsa_google": {
+    "group": "Objects",
+    "keys": [
+      ":hamsa_google:"
+    ],
+    "api": "google",
+    "location": "1faac"
+  },
+  "moyai_google": {
+    "group": "Objects",
+    "keys": [
+      ":moyai_google:"
+    ],
+    "api": "google",
+    "location": "1f5ff"
+  },
+  "placard_google": {
+    "group": "Objects",
+    "keys": [
+      ":placard_google:"
+    ],
+    "api": "google",
+    "location": "1faa7"
+  },
+  "identification_card_google": {
+    "group": "Objects",
+    "keys": [
+      ":identification_card_google:"
+    ],
+    "api": "google",
+    "location": "1faaa"
+  }
+}

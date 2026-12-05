@@ -1,0 +1,2906 @@
+{
+  "wave_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":wave_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44b"
+  },
+  "raised_back_of_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_back_of_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91a"
+  },
+  "raised_hand_with_fingers_splayed_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hand_with_fingers_splayed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f590-fe0f"
+  },
+  "hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "270b"
+  },
+  "spock-hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":spock-hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f596"
+  },
+  "rightwards_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf1"
+  },
+  "leftwards_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf2"
+  },
+  "palm_down_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_down_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf3"
+  },
+  "palm_up_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_up_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf4"
+  },
+  "leftwards_pushing_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_pushing_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf7"
+  },
+  "rightwards_pushing_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_pushing_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf8"
+  },
+  "ok_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44c"
+  },
+  "pinched_fingers_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pinched_fingers_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f90c"
+  },
+  "pinching_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pinching_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f90f"
+  },
+  "v_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":v_twitter:"
+    ],
+    "api": "twitter",
+    "location": "270c-fe0f"
+  },
+  "crossed_fingers_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":crossed_fingers_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91e"
+  },
+  "hand_with_index_finger_and_thumb_crossed_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_with_index_finger_and_thumb_crossed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf0"
+  },
+  "i_love_you_hand_sign_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":i_love_you_hand_sign_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91f"
+  },
+  "the_horns_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":the_horns_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f918"
+  },
+  "call_me_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":call_me_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f919"
+  },
+  "point_left_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":point_left_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f448"
+  },
+  "point_right_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":point_right_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f449"
+  },
+  "point_up_2_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f446"
+  },
+  "middle_finger_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":middle_finger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f595"
+  },
+  "point_down_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":point_down_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f447"
+  },
+  "point_up_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_twitter:"
+    ],
+    "api": "twitter",
+    "location": "261d-fe0f"
+  },
+  "index_pointing_at_the_viewer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":index_pointing_at_the_viewer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf5"
+  },
+  "+1_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":+1_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44d"
+  },
+  "-1_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":-1_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44e"
+  },
+  "fist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":fist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "270a"
+  },
+  "facepunch_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":facepunch_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44a"
+  },
+  "left-facing_fist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":left-facing_fist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91b"
+  },
+  "right-facing_fist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":right-facing_fist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91c"
+  },
+  "clap_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":clap_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f44f"
+  },
+  "raised_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64c"
+  },
+  "heart_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":heart_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faf6"
+  },
+  "open_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":open_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f450"
+  },
+  "palms_up_together_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":palms_up_together_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f932"
+  },
+  "handshake_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":handshake_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f91d"
+  },
+  "pray_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pray_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64f"
+  },
+  "writing_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":writing_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "270d-fe0f"
+  },
+  "nail_care_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":nail_care_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f485"
+  },
+  "selfie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":selfie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f933"
+  },
+  "muscle_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":muscle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4aa"
+  },
+  "mechanical_arm_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_arm_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9be"
+  },
+  "mechanical_leg_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_leg_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9bf"
+  },
+  "leg_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":leg_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b5"
+  },
+  "foot_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":foot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b6"
+  },
+  "ear_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f442"
+  },
+  "ear_with_hearing_aid_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_with_hearing_aid_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9bb"
+  },
+  "nose_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":nose_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f443"
+  },
+  "brain_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":brain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e0"
+  },
+  "anatomical_heart_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":anatomical_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac0"
+  },
+  "lungs_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":lungs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac1"
+  },
+  "tooth_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":tooth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b7"
+  },
+  "bone_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b4"
+  },
+  "eyes_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":eyes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f440"
+  },
+  "eye_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":eye_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f441-fe0f"
+  },
+  "tongue_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":tongue_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f445"
+  },
+  "lips_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":lips_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f444"
+  },
+  "biting_lip_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":biting_lip_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae6"
+  },
+  "baby_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":baby_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f476"
+  },
+  "child_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":child_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d2"
+  },
+  "boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f466"
+  },
+  "girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f467"
+  },
+  "adult_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":adult_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1"
+  },
+  "person_with_blond_hair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_blond_hair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f471"
+  },
+  "man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468"
+  },
+  "bearded_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bearded_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d4"
+  },
+  "man_with_beard_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_beard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d4-200d-2642-fe0f"
+  },
+  "woman_with_beard_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_beard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d4-200d-2640-fe0f"
+  },
+  "red_haired_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9b0"
+  },
+  "curly_haired_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9b1"
+  },
+  "white_haired_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9b3"
+  },
+  "bald_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9b2"
+  },
+  "woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469"
+  },
+  "red_haired_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9b0"
+  },
+  "red_haired_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9b0"
+  },
+  "curly_haired_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9b1"
+  },
+  "curly_haired_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9b1"
+  },
+  "white_haired_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9b3"
+  },
+  "white_haired_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9b3"
+  },
+  "bald_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9b2"
+  },
+  "bald_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9b2"
+  },
+  "blond-haired-woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f471-200d-2640-fe0f"
+  },
+  "blond-haired-man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f471-200d-2642-fe0f"
+  },
+  "older_adult_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":older_adult_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d3"
+  },
+  "older_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":older_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f474"
+  },
+  "older_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":older_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f475"
+  },
+  "person_frowning_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_frowning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64d"
+  },
+  "man-frowning_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-frowning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64d-200d-2642-fe0f"
+  },
+  "woman-frowning_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-frowning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64d-200d-2640-fe0f"
+  },
+  "person_with_pouting_face_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_pouting_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64e"
+  },
+  "man-pouting_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-pouting_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64e-200d-2642-fe0f"
+  },
+  "woman-pouting_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-pouting_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64e-200d-2640-fe0f"
+  },
+  "no_good_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":no_good_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f645"
+  },
+  "man-gesturing-no_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-no_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f645-200d-2642-fe0f"
+  },
+  "woman-gesturing-no_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-no_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f645-200d-2640-fe0f"
+  },
+  "ok_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f646"
+  },
+  "man-gesturing-ok_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-ok_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f646-200d-2642-fe0f"
+  },
+  "woman-gesturing-ok_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-ok_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f646-200d-2640-fe0f"
+  },
+  "information_desk_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":information_desk_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f481"
+  },
+  "man-tipping-hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-tipping-hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f481-200d-2642-fe0f"
+  },
+  "woman-tipping-hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-tipping-hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f481-200d-2640-fe0f"
+  },
+  "raising_hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":raising_hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64b"
+  },
+  "man-raising-hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-raising-hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64b-200d-2642-fe0f"
+  },
+  "woman-raising-hand_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-raising-hand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f64b-200d-2640-fe0f"
+  },
+  "deaf_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cf"
+  },
+  "deaf_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cf-200d-2642-fe0f"
+  },
+  "deaf_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cf-200d-2640-fe0f"
+  },
+  "bow_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f647"
+  },
+  "man-bowing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bowing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f647-200d-2642-fe0f"
+  },
+  "woman-bowing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bowing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f647-200d-2640-fe0f"
+  },
+  "face_palm_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":face_palm_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f926"
+  },
+  "man-facepalming_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-facepalming_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f926-200d-2642-fe0f"
+  },
+  "woman-facepalming_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-facepalming_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f926-200d-2640-fe0f"
+  },
+  "shrug_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":shrug_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f937"
+  },
+  "man-shrugging_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-shrugging_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f937-200d-2642-fe0f"
+  },
+  "woman-shrugging_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-shrugging_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f937-200d-2640-fe0f"
+  },
+  "health_worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":health_worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-2695-fe0f"
+  },
+  "male-doctor_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-doctor_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-2695-fe0f"
+  },
+  "female-doctor_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-doctor_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2695-fe0f"
+  },
+  "student_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":student_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f393"
+  },
+  "male-student_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-student_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f393"
+  },
+  "female-student_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-student_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f393"
+  },
+  "teacher_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":teacher_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f3eb"
+  },
+  "male-teacher_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-teacher_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f3eb"
+  },
+  "female-teacher_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-teacher_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f3eb"
+  },
+  "judge_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":judge_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-2696-fe0f"
+  },
+  "male-judge_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-judge_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-2696-fe0f"
+  },
+  "female-judge_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-judge_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2696-fe0f"
+  },
+  "farmer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":farmer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f33e"
+  },
+  "male-farmer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-farmer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f33e"
+  },
+  "female-farmer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-farmer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f33e"
+  },
+  "cook_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":cook_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f373"
+  },
+  "male-cook_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-cook_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f373"
+  },
+  "female-cook_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-cook_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f373"
+  },
+  "mechanic_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanic_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f527"
+  },
+  "male-mechanic_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-mechanic_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f527"
+  },
+  "female-mechanic_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-mechanic_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f527"
+  },
+  "factory_worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":factory_worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f3ed"
+  },
+  "male-factory-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-factory-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f3ed"
+  },
+  "female-factory-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-factory-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f3ed"
+  },
+  "office_worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":office_worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f4bc"
+  },
+  "male-office-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-office-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f4bc"
+  },
+  "female-office-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-office-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f4bc"
+  },
+  "scientist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":scientist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f52c"
+  },
+  "male-scientist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-scientist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f52c"
+  },
+  "female-scientist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-scientist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f52c"
+  },
+  "technologist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":technologist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f4bb"
+  },
+  "male-technologist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-technologist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f4bb"
+  },
+  "female-technologist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-technologist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f4bb"
+  },
+  "singer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":singer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f3a4"
+  },
+  "male-singer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-singer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f3a4"
+  },
+  "female-singer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-singer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f3a4"
+  },
+  "artist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":artist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f3a8"
+  },
+  "male-artist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-artist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f3a8"
+  },
+  "female-artist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-artist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f3a8"
+  },
+  "pilot_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pilot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-2708-fe0f"
+  },
+  "male-pilot_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-pilot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-2708-fe0f"
+  },
+  "female-pilot_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-pilot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2708-fe0f"
+  },
+  "astronaut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":astronaut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f680"
+  },
+  "male-astronaut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-astronaut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f680"
+  },
+  "female-astronaut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-astronaut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f680"
+  },
+  "firefighter_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":firefighter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f692"
+  },
+  "male-firefighter_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-firefighter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f692"
+  },
+  "female-firefighter_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-firefighter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f692"
+  },
+  "cop_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":cop_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46e"
+  },
+  "male-police-officer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-police-officer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46e-200d-2642-fe0f"
+  },
+  "female-police-officer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-police-officer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46e-200d-2640-fe0f"
+  },
+  "sleuth_or_spy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":sleuth_or_spy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f575-fe0f"
+  },
+  "male-detective_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-detective_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f575-fe0f-200d-2642-fe0f"
+  },
+  "female-detective_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-detective_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f575-fe0f-200d-2640-fe0f"
+  },
+  "guardsman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":guardsman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f482"
+  },
+  "male-guard_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-guard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f482-200d-2642-fe0f"
+  },
+  "female-guard_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-guard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f482-200d-2640-fe0f"
+  },
+  "ninja_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":ninja_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f977"
+  },
+  "construction_worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":construction_worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f477"
+  },
+  "male-construction-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-construction-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f477-200d-2642-fe0f"
+  },
+  "female-construction-worker_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-construction-worker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f477-200d-2640-fe0f"
+  },
+  "person_with_crown_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_crown_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac5"
+  },
+  "prince_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":prince_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f934"
+  },
+  "princess_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":princess_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f478"
+  },
+  "man_with_turban_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_turban_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f473"
+  },
+  "man-wearing-turban_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wearing-turban_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f473-200d-2642-fe0f"
+  },
+  "woman-wearing-turban_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wearing-turban_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f473-200d-2640-fe0f"
+  },
+  "man_with_gua_pi_mao_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_gua_pi_mao_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f472"
+  },
+  "person_with_headscarf_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_headscarf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d5"
+  },
+  "person_in_tuxedo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_tuxedo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f935"
+  },
+  "man_in_tuxedo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_tuxedo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f935-200d-2642-fe0f"
+  },
+  "woman_in_tuxedo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_tuxedo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f935-200d-2640-fe0f"
+  },
+  "bride_with_veil_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bride_with_veil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f470"
+  },
+  "man_with_veil_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_veil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f470-200d-2642-fe0f"
+  },
+  "woman_with_veil_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_veil_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f470-200d-2640-fe0f"
+  },
+  "pregnant_woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f930"
+  },
+  "pregnant_man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac3"
+  },
+  "pregnant_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac4"
+  },
+  "breast-feeding_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":breast-feeding_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f931"
+  },
+  "woman_feeding_baby_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_feeding_baby_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f37c"
+  },
+  "man_feeding_baby_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_feeding_baby_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f37c"
+  },
+  "person_feeding_baby_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_feeding_baby_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f37c"
+  },
+  "angel_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":angel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f47c"
+  },
+  "santa_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":santa_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f385"
+  },
+  "mrs_claus_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mrs_claus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f936"
+  },
+  "mx_claus_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mx_claus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f384"
+  },
+  "superhero_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":superhero_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b8"
+  },
+  "male_superhero_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_superhero_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b8-200d-2642-fe0f"
+  },
+  "female_superhero_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_superhero_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b8-200d-2640-fe0f"
+  },
+  "supervillain_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":supervillain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b9"
+  },
+  "male_supervillain_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_supervillain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b9-200d-2642-fe0f"
+  },
+  "female_supervillain_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_supervillain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9b9-200d-2640-fe0f"
+  },
+  "mage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d9"
+  },
+  "male_mage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_mage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d9-200d-2642-fe0f"
+  },
+  "female_mage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_mage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d9-200d-2640-fe0f"
+  },
+  "fairy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":fairy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9da"
+  },
+  "male_fairy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_fairy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9da-200d-2642-fe0f"
+  },
+  "female_fairy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_fairy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9da-200d-2640-fe0f"
+  },
+  "vampire_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":vampire_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9db"
+  },
+  "male_vampire_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_vampire_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9db-200d-2642-fe0f"
+  },
+  "female_vampire_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_vampire_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9db-200d-2640-fe0f"
+  },
+  "merperson_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":merperson_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dc"
+  },
+  "merman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":merman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dc-200d-2642-fe0f"
+  },
+  "mermaid_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mermaid_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dc-200d-2640-fe0f"
+  },
+  "elf_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":elf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dd"
+  },
+  "male_elf_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_elf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dd-200d-2642-fe0f"
+  },
+  "female_elf_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_elf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9dd-200d-2640-fe0f"
+  },
+  "genie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":genie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9de"
+  },
+  "male_genie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_genie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9de-200d-2642-fe0f"
+  },
+  "female_genie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_genie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9de-200d-2640-fe0f"
+  },
+  "zombie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":zombie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9df"
+  },
+  "male_zombie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":male_zombie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9df-200d-2642-fe0f"
+  },
+  "female_zombie_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":female_zombie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9df-200d-2640-fe0f"
+  },
+  "troll_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":troll_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cc"
+  },
+  "massage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":massage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f486"
+  },
+  "man-getting-massage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-massage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f486-200d-2642-fe0f"
+  },
+  "woman-getting-massage_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-massage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f486-200d-2640-fe0f"
+  },
+  "haircut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":haircut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f487"
+  },
+  "man-getting-haircut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-haircut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f487-200d-2642-fe0f"
+  },
+  "woman-getting-haircut_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-haircut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f487-200d-2640-fe0f"
+  },
+  "walking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":walking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b6"
+  },
+  "man-walking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-walking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b6-200d-2642-fe0f"
+  },
+  "woman-walking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-walking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b6-200d-2640-fe0f"
+  },
+  "standing_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":standing_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cd"
+  },
+  "man_standing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_standing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cd-200d-2642-fe0f"
+  },
+  "woman_standing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_standing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9cd-200d-2640-fe0f"
+  },
+  "kneeling_person_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":kneeling_person_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ce"
+  },
+  "man_kneeling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ce-200d-2642-fe0f"
+  },
+  "woman_kneeling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ce-200d-2640-fe0f"
+  },
+  "person_with_probing_cane_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_probing_cane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9af"
+  },
+  "man_with_probing_cane_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_probing_cane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9af"
+  },
+  "woman_with_probing_cane_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_probing_cane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9af"
+  },
+  "person_in_motorized_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9bc"
+  },
+  "man_in_motorized_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9bc"
+  },
+  "woman_in_motorized_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9bc"
+  },
+  "person_in_manual_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f9bd"
+  },
+  "man_in_manual_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f9bd"
+  },
+  "woman_in_manual_wheelchair_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f9bd"
+  },
+  "runner_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":runner_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c3"
+  },
+  "man-running_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-running_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c3-200d-2642-fe0f"
+  },
+  "woman-running_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-running_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c3-200d-2640-fe0f"
+  },
+  "dancer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":dancer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f483"
+  },
+  "man_dancing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_dancing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f57a"
+  },
+  "man_in_business_suit_levitating_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_business_suit_levitating_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f574-fe0f"
+  },
+  "dancers_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":dancers_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46f"
+  },
+  "men-with-bunny-ears-partying_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":men-with-bunny-ears-partying_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46f-200d-2642-fe0f"
+  },
+  "women-with-bunny-ears-partying_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":women-with-bunny-ears-partying_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46f-200d-2640-fe0f"
+  },
+  "person_in_steamy_room_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_steamy_room_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d6"
+  },
+  "man_in_steamy_room_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_steamy_room_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d6-200d-2642-fe0f"
+  },
+  "woman_in_steamy_room_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_steamy_room_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d6-200d-2640-fe0f"
+  },
+  "person_climbing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_climbing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d7"
+  },
+  "man_climbing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_climbing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d7-200d-2642-fe0f"
+  },
+  "woman_climbing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_climbing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d7-200d-2640-fe0f"
+  },
+  "fencer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":fencer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93a"
+  },
+  "horse_racing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":horse_racing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c7"
+  },
+  "skier_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":skier_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f7-fe0f"
+  },
+  "snowboarder_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":snowboarder_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c2"
+  },
+  "golfer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":golfer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cc-fe0f"
+  },
+  "man-golfing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-golfing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cc-fe0f-200d-2642-fe0f"
+  },
+  "woman-golfing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-golfing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cc-fe0f-200d-2640-fe0f"
+  },
+  "surfer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":surfer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c4"
+  },
+  "man-surfing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-surfing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c4-200d-2642-fe0f"
+  },
+  "woman-surfing_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-surfing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3c4-200d-2640-fe0f"
+  },
+  "rowboat_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":rowboat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a3"
+  },
+  "man-rowing-boat_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-rowing-boat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a3-200d-2642-fe0f"
+  },
+  "woman-rowing-boat_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-rowing-boat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a3-200d-2640-fe0f"
+  },
+  "swimmer_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":swimmer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ca"
+  },
+  "man-swimming_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-swimming_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ca-200d-2642-fe0f"
+  },
+  "woman-swimming_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-swimming_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ca-200d-2640-fe0f"
+  },
+  "person_with_ball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_ball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f9-fe0f"
+  },
+  "man-bouncing-ball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bouncing-ball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f9-fe0f-200d-2642-fe0f"
+  },
+  "woman-bouncing-ball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bouncing-ball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f9-fe0f-200d-2640-fe0f"
+  },
+  "weight_lifter_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":weight_lifter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cb-fe0f"
+  },
+  "man-lifting-weights_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-lifting-weights_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cb-fe0f-200d-2642-fe0f"
+  },
+  "woman-lifting-weights_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-lifting-weights_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cb-fe0f-200d-2640-fe0f"
+  },
+  "bicyclist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bicyclist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b4"
+  },
+  "man-biking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-biking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b4-200d-2642-fe0f"
+  },
+  "woman-biking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-biking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b4-200d-2640-fe0f"
+  },
+  "mountain_bicyclist_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":mountain_bicyclist_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b5"
+  },
+  "man-mountain-biking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-mountain-biking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b5-200d-2642-fe0f"
+  },
+  "woman-mountain-biking_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-mountain-biking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b5-200d-2640-fe0f"
+  },
+  "person_doing_cartwheel_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_doing_cartwheel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f938"
+  },
+  "man-cartwheeling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-cartwheeling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f938-200d-2642-fe0f"
+  },
+  "woman-cartwheeling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-cartwheeling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f938-200d-2640-fe0f"
+  },
+  "wrestlers_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":wrestlers_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93c"
+  },
+  "man-wrestling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wrestling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93c-200d-2642-fe0f"
+  },
+  "woman-wrestling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wrestling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93c-200d-2640-fe0f"
+  },
+  "water_polo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":water_polo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93d"
+  },
+  "man-playing-water-polo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-water-polo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93d-200d-2642-fe0f"
+  },
+  "woman-playing-water-polo_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-water-polo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93d-200d-2640-fe0f"
+  },
+  "handball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":handball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93e"
+  },
+  "man-playing-handball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-handball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93e-200d-2642-fe0f"
+  },
+  "woman-playing-handball_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-handball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f93e-200d-2640-fe0f"
+  },
+  "juggling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":juggling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f939"
+  },
+  "man-juggling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-juggling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f939-200d-2642-fe0f"
+  },
+  "woman-juggling_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-juggling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f939-200d-2640-fe0f"
+  },
+  "person_in_lotus_position_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_lotus_position_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d8"
+  },
+  "man_in_lotus_position_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_lotus_position_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d8-200d-2642-fe0f"
+  },
+  "woman_in_lotus_position_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_lotus_position_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d8-200d-2640-fe0f"
+  },
+  "bath_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bath_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6c0"
+  },
+  "sleeping_accommodation_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":sleeping_accommodation_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6cc"
+  },
+  "people_holding_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":people_holding_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9d1-200d-1f91d-200d-1f9d1"
+  },
+  "two_women_holding_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":two_women_holding_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46d"
+  },
+  "man_and_woman_holding_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man_and_woman_holding_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46b"
+  },
+  "two_men_holding_hands_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":two_men_holding_hands_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46c"
+  },
+  "couplekiss_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":couplekiss_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48f"
+  },
+  "woman-kiss-man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "man-kiss-man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-kiss-man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "woman-kiss-woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f469"
+  },
+  "couple_with_heart_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":couple_with_heart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f491"
+  },
+  "woman-heart-man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2764-fe0f-200d-1f468"
+  },
+  "man-heart-man_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-heart-man_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-2764-fe0f-200d-1f468"
+  },
+  "woman-heart-woman_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-woman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-2764-fe0f-200d-1f469"
+  },
+  "man-woman-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f469-200d-1f466"
+  },
+  "man-woman-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f469-200d-1f467"
+  },
+  "man-woman-girl-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "man-woman-boy-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "man-woman-girl-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-man-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f468-200d-1f466"
+  },
+  "man-man-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f468-200d-1f467"
+  },
+  "man-man-girl-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f466"
+  },
+  "man-man-boy-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f468-200d-1f466-200d-1f466"
+  },
+  "man-man-girl-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f467"
+  },
+  "woman-woman-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f469-200d-1f466"
+  },
+  "woman-woman-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f469-200d-1f467"
+  },
+  "woman-woman-girl-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "woman-woman-boy-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "woman-woman-girl-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f466"
+  },
+  "man-boy-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f466-200d-1f466"
+  },
+  "man-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f467"
+  },
+  "man-girl-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f467-200d-1f466"
+  },
+  "man-girl-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f468-200d-1f467-200d-1f467"
+  },
+  "woman-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f466"
+  },
+  "woman-boy-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f466-200d-1f466"
+  },
+  "woman-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f467"
+  },
+  "woman-girl-boy_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-boy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f467-200d-1f466"
+  },
+  "woman-girl-girl_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-girl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f469-200d-1f467-200d-1f467"
+  },
+  "speaking_head_in_silhouette_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":speaking_head_in_silhouette_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5e3-fe0f"
+  },
+  "bust_in_silhouette_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":bust_in_silhouette_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f464"
+  },
+  "busts_in_silhouette_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":busts_in_silhouette_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f465"
+  },
+  "people_hugging_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":people_hugging_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fac2"
+  },
+  "family_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":family_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f46a"
+  },
+  "footprints_twitter": {
+    "group": "People & Body",
+    "keys": [
+      ":footprints_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f463"
+  }
+}

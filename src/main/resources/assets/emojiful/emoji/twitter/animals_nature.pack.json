@@ -1,0 +1,1218 @@
+{
+  "monkey_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f435"
+  },
+  "monkey_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f412"
+  },
+  "gorilla_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":gorilla_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98d"
+  },
+  "orangutan_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":orangutan_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a7"
+  },
+  "dog_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f436"
+  },
+  "dog2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f415"
+  },
+  "guide_dog_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":guide_dog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ae"
+  },
+  "service_dog_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":service_dog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f415-200d-1f9ba"
+  },
+  "poodle_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":poodle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f429"
+  },
+  "wolf_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wolf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43a"
+  },
+  "fox_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fox_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98a"
+  },
+  "raccoon_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":raccoon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f99d"
+  },
+  "cat_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f431"
+  },
+  "cat2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f408"
+  },
+  "black_cat_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":black_cat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f408-200d-2b1b"
+  },
+  "lion_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lion_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f981"
+  },
+  "tiger_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42f"
+  },
+  "tiger2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f405"
+  },
+  "leopard_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leopard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f406"
+  },
+  "horse_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":horse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f434"
+  },
+  "moose_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":moose_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1face"
+  },
+  "donkey_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":donkey_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1facf"
+  },
+  "racehorse_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":racehorse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40e"
+  },
+  "unicorn_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":unicorn_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f984"
+  },
+  "zebra_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":zebra_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f993"
+  },
+  "deer_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98c"
+  },
+  "bison_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bison_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ac"
+  },
+  "cow_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42e"
+  },
+  "ox_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ox_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f402"
+  },
+  "water_buffalo_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":water_buffalo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f403"
+  },
+  "cow2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f404"
+  },
+  "pig_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f437"
+  },
+  "pig2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f416"
+  },
+  "boar_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":boar_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f417"
+  },
+  "pig_nose_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig_nose_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43d"
+  },
+  "ram_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ram_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40f"
+  },
+  "sheep_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sheep_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f411"
+  },
+  "goat_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":goat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f410"
+  },
+  "dromedary_camel_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dromedary_camel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42a"
+  },
+  "camel_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":camel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42b"
+  },
+  "llama_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":llama_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f999"
+  },
+  "giraffe_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":giraffe_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f992"
+  },
+  "elephant_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":elephant_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f418"
+  },
+  "mammoth_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mammoth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a3"
+  },
+  "rhinoceros_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rhinoceros_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98f"
+  },
+  "hippopotamus_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hippopotamus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f99b"
+  },
+  "mouse_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42d"
+  },
+  "mouse2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f401"
+  },
+  "rat_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f400"
+  },
+  "hamster_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hamster_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f439"
+  },
+  "rabbit_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f430"
+  },
+  "rabbit2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f407"
+  },
+  "chipmunk_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":chipmunk_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43f-fe0f"
+  },
+  "beaver_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beaver_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ab"
+  },
+  "hedgehog_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hedgehog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f994"
+  },
+  "bat_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f987"
+  },
+  "bear_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bear_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43b"
+  },
+  "polar_bear_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":polar_bear_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43b-200d-2744-fe0f"
+  },
+  "koala_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":koala_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f428"
+  },
+  "panda_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":panda_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43c"
+  },
+  "sloth_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sloth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a5"
+  },
+  "otter_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":otter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a6"
+  },
+  "skunk_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":skunk_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a8"
+  },
+  "kangaroo_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":kangaroo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f998"
+  },
+  "badger_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":badger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a1"
+  },
+  "feet_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f43e"
+  },
+  "turkey_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turkey_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f983"
+  },
+  "chicken_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":chicken_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f414"
+  },
+  "rooster_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rooster_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f413"
+  },
+  "hatching_chick_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatching_chick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f423"
+  },
+  "baby_chick_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":baby_chick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f424"
+  },
+  "hatched_chick_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatched_chick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f425"
+  },
+  "bird_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bird_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f426"
+  },
+  "penguin_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":penguin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f427"
+  },
+  "dove_of_peace_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dove_of_peace_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f54a-fe0f"
+  },
+  "eagle_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":eagle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f985"
+  },
+  "duck_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":duck_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f986"
+  },
+  "swan_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":swan_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a2"
+  },
+  "owl_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":owl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f989"
+  },
+  "dodo_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dodo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a4"
+  },
+  "feather_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feather_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab6"
+  },
+  "flamingo_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":flamingo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a9"
+  },
+  "peacock_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":peacock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f99a"
+  },
+  "parrot_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":parrot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f99c"
+  },
+  "wing_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wing_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fabd"
+  },
+  "black_bird_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":black_bird_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f426-200d-2b1b"
+  },
+  "goose_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":goose_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fabf"
+  },
+  "frog_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":frog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f438"
+  },
+  "crocodile_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":crocodile_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40a"
+  },
+  "turtle_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turtle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f422"
+  },
+  "lizard_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lizard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98e"
+  },
+  "snake_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snake_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40d"
+  },
+  "dragon_face_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f432"
+  },
+  "dragon_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f409"
+  },
+  "sauropod_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sauropod_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f995"
+  },
+  "t-rex_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":t-rex_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f996"
+  },
+  "whale_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f433"
+  },
+  "whale2_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40b"
+  },
+  "dolphin_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dolphin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f42c"
+  },
+  "seal_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seal_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ad"
+  },
+  "fish_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fish_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41f"
+  },
+  "tropical_fish_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tropical_fish_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f420"
+  },
+  "blowfish_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blowfish_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f421"
+  },
+  "shark_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shark_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f988"
+  },
+  "octopus_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":octopus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f419"
+  },
+  "shell_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shell_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41a"
+  },
+  "coral_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":coral_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab8"
+  },
+  "jellyfish_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":jellyfish_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fabc"
+  },
+  "snail_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f40c"
+  },
+  "butterfly_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":butterfly_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f98b"
+  },
+  "bug_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bug_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41b"
+  },
+  "ant_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ant_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41c"
+  },
+  "bee_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bee_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41d"
+  },
+  "beetle_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beetle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab2"
+  },
+  "ladybug_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ladybug_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f41e"
+  },
+  "cricket_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cricket_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f997"
+  },
+  "cockroach_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cockroach_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab3"
+  },
+  "spider_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":spider_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f577-fe0f"
+  },
+  "spider_web_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":spider_web_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f578-fe0f"
+  },
+  "scorpion_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":scorpion_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f982"
+  },
+  "mosquito_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mosquito_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f99f"
+  },
+  "fly_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fly_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab0"
+  },
+  "worm_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":worm_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab1"
+  },
+  "microbe_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":microbe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9a0"
+  },
+  "bouquet_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bouquet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f490"
+  },
+  "cherry_blossom_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cherry_blossom_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f338"
+  },
+  "white_flower_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":white_flower_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ae"
+  },
+  "lotus_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lotus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab7"
+  },
+  "rosette_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rosette_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3f5-fe0f"
+  },
+  "rose_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rose_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f339"
+  },
+  "wilted_flower_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wilted_flower_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f940"
+  },
+  "hibiscus_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hibiscus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f33a"
+  },
+  "sunflower_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sunflower_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f33b"
+  },
+  "blossom_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blossom_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f33c"
+  },
+  "tulip_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tulip_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f337"
+  },
+  "hyacinth_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hyacinth_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fabb"
+  },
+  "seedling_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seedling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f331"
+  },
+  "potted_plant_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":potted_plant_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab4"
+  },
+  "evergreen_tree_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":evergreen_tree_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f332"
+  },
+  "deciduous_tree_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deciduous_tree_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f333"
+  },
+  "palm_tree_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":palm_tree_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f334"
+  },
+  "cactus_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cactus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f335"
+  },
+  "ear_of_rice_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ear_of_rice_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f33e"
+  },
+  "herb_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":herb_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f33f"
+  },
+  "shamrock_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shamrock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2618-fe0f"
+  },
+  "four_leaf_clover_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":four_leaf_clover_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f340"
+  },
+  "maple_leaf_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":maple_leaf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f341"
+  },
+  "fallen_leaf_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fallen_leaf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f342"
+  },
+  "leaves_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leaves_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f343"
+  },
+  "empty_nest_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":empty_nest_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab9"
+  },
+  "nest_with_eggs_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":nest_with_eggs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faba"
+  },
+  "mushroom_twitter": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mushroom_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f344"
+  }
+}

@@ -1,0 +1,1778 @@
+{
+  "eyeglasses_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":eyeglasses_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F453"
+  },
+  "goggles_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":goggles_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F97D"
+  },
+  "lab_coat_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":lab_coat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F97C"
+  },
+  "safety_vest_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":safety_vest_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BA"
+  },
+  "necktie_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":necktie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F454"
+  },
+  "shirt_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":shirt_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F455"
+  },
+  "jeans_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":jeans_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F456"
+  },
+  "scarf_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":scarf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E3"
+  },
+  "gloves_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":gloves_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E4"
+  },
+  "coat_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":coat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E5"
+  },
+  "socks_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":socks_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E6"
+  },
+  "dress_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":dress_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F457"
+  },
+  "kimono_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":kimono_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F458"
+  },
+  "sari_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":sari_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F97B"
+  },
+  "one-piece_swimsuit_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":one-piece_swimsuit_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA71"
+  },
+  "briefs_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":briefs_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA72"
+  },
+  "shorts_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":shorts_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA73"
+  },
+  "bikini_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bikini_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F459"
+  },
+  "womans_clothes_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":womans_clothes_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45A"
+  },
+  "folding_hand_fan_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":folding_hand_fan_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAAD"
+  },
+  "purse_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":purse_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45B"
+  },
+  "handbag_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":handbag_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45C"
+  },
+  "pouch_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":pouch_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45D"
+  },
+  "school_satchel_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":school_satchel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F392"
+  },
+  "thong_sandal_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":thong_sandal_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA74"
+  },
+  "mans_shoe_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mans_shoe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45E"
+  },
+  "athletic_shoe_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":athletic_shoe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F45F"
+  },
+  "hiking_boot_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hiking_boot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F97E"
+  },
+  "womans_flat_shoe_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":womans_flat_shoe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F97F"
+  },
+  "high_heel_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":high_heel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F460"
+  },
+  "sandal_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":sandal_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F461"
+  },
+  "ballet_shoes_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":ballet_shoes_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA70"
+  },
+  "boot_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":boot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F462"
+  },
+  "hair_pick_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hair_pick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAAE"
+  },
+  "crown_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":crown_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F451"
+  },
+  "womans_hat_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":womans_hat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F452"
+  },
+  "tophat_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":tophat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A9"
+  },
+  "mortar_board_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mortar_board_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F393"
+  },
+  "billed_cap_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":billed_cap_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E2"
+  },
+  "military_helmet_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":military_helmet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA96"
+  },
+  "prayer_beads_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":prayer_beads_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4FF"
+  },
+  "lipstick_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":lipstick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F484"
+  },
+  "ring_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":ring_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F48D"
+  },
+  "gem_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":gem_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F48E"
+  },
+  "mute_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mute_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F507"
+  },
+  "speaker_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":speaker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F508"
+  },
+  "sound_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":sound_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F509"
+  },
+  "loud_sound_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":loud_sound_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50A"
+  },
+  "loudspeaker_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":loudspeaker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E2"
+  },
+  "mega_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mega_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E3"
+  },
+  "postal_horn_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":postal_horn_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4EF"
+  },
+  "bell_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bell_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F514"
+  },
+  "no_bell_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":no_bell_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F515"
+  },
+  "musical_score_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":musical_score_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3BC"
+  },
+  "musical_note_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":musical_note_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3B5"
+  },
+  "notes_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":notes_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3B6"
+  },
+  "microphone_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":microphone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A4"
+  },
+  "headphones_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":headphones_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A7"
+  },
+  "radio_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":radio_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4FB"
+  },
+  "saxophone_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":saxophone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3B7"
+  },
+  "accordion_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":accordion_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA97"
+  },
+  "guitar_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":guitar_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3B8"
+  },
+  "musical_keyboard_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":musical_keyboard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3B9"
+  },
+  "trumpet_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":trumpet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3BA"
+  },
+  "violin_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":violin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3BB"
+  },
+  "banjo_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":banjo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA95"
+  },
+  "drum_with_drumsticks_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":drum_with_drumsticks_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F941"
+  },
+  "long_drum_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":long_drum_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA98"
+  },
+  "maracas_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":maracas_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA87"
+  },
+  "flute_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":flute_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA88"
+  },
+  "iphone_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":iphone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F1"
+  },
+  "calling_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":calling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F2"
+  },
+  "telephone_receiver_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":telephone_receiver_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4DE"
+  },
+  "pager_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":pager_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4DF"
+  },
+  "fax_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":fax_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E0"
+  },
+  "battery_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":battery_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50B"
+  },
+  "low_battery_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":low_battery_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAAB"
+  },
+  "electric_plug_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":electric_plug_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50C"
+  },
+  "computer_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":computer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BB"
+  },
+  "keyboard_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":keyboard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2328"
+  },
+  "minidisc_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":minidisc_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BD"
+  },
+  "floppy_disk_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":floppy_disk_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BE"
+  },
+  "cd_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":cd_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BF"
+  },
+  "dvd_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":dvd_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C0"
+  },
+  "abacus_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":abacus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9EE"
+  },
+  "movie_camera_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":movie_camera_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3A5"
+  },
+  "clapper_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":clapper_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3AC"
+  },
+  "tv_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":tv_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4FA"
+  },
+  "camera_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":camera_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F7"
+  },
+  "camera_with_flash_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":camera_with_flash_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F8"
+  },
+  "video_camera_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":video_camera_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F9"
+  },
+  "vhs_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":vhs_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4FC"
+  },
+  "mag_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mag_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50D"
+  },
+  "mag_right_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mag_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50E"
+  },
+  "bulb_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bulb_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4A1"
+  },
+  "flashlight_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":flashlight_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F526"
+  },
+  "izakaya_lantern_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":izakaya_lantern_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3EE"
+  },
+  "diya_lamp_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":diya_lamp_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA94"
+  },
+  "notebook_with_decorative_cover_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_with_decorative_cover_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D4"
+  },
+  "closed_book_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":closed_book_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D5"
+  },
+  "book_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":book_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D6"
+  },
+  "green_book_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":green_book_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D7"
+  },
+  "blue_book_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":blue_book_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D8"
+  },
+  "orange_book_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":orange_book_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D9"
+  },
+  "books_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":books_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4DA"
+  },
+  "notebook_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D3"
+  },
+  "ledger_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":ledger_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D2"
+  },
+  "page_with_curl_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":page_with_curl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C3"
+  },
+  "scroll_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":scroll_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4DC"
+  },
+  "page_facing_up_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":page_facing_up_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C4"
+  },
+  "newspaper_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":newspaper_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4F0"
+  },
+  "bookmark_tabs_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_tabs_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D1"
+  },
+  "bookmark_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F516"
+  },
+  "moneybag_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":moneybag_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B0"
+  },
+  "coin_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":coin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA99"
+  },
+  "yen_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":yen_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B4"
+  },
+  "dollar_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":dollar_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B5"
+  },
+  "euro_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":euro_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B6"
+  },
+  "pound_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":pound_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B7"
+  },
+  "money_with_wings_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":money_with_wings_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B8"
+  },
+  "credit_card_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":credit_card_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B3"
+  },
+  "receipt_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":receipt_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FE"
+  },
+  "chart_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":chart_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4B9"
+  },
+  "email_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":email_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2709"
+  },
+  "e-mail_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":e-mail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E7"
+  },
+  "incoming_envelope_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":incoming_envelope_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E8"
+  },
+  "envelope_with_arrow_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":envelope_with_arrow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E9"
+  },
+  "outbox_tray_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":outbox_tray_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E4"
+  },
+  "inbox_tray_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":inbox_tray_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E5"
+  },
+  "package_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":package_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E6"
+  },
+  "mailbox_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4EB"
+  },
+  "mailbox_closed_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_closed_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4EA"
+  },
+  "mailbox_with_mail_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_mail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4EC"
+  },
+  "mailbox_with_no_mail_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_no_mail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4ED"
+  },
+  "postbox_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":postbox_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4EE"
+  },
+  "black_nib_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":black_nib_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2712"
+  },
+  "memo_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":memo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4DD"
+  },
+  "briefcase_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":briefcase_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4BC"
+  },
+  "file_folder_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":file_folder_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C1"
+  },
+  "open_file_folder_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":open_file_folder_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C2"
+  },
+  "date_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":date_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C5"
+  },
+  "calendar_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":calendar_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C6"
+  },
+  "card_index_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":card_index_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C7"
+  },
+  "chart_with_upwards_trend_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_upwards_trend_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C8"
+  },
+  "chart_with_downwards_trend_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_downwards_trend_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4C9"
+  },
+  "bar_chart_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bar_chart_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CA"
+  },
+  "clipboard_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":clipboard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CB"
+  },
+  "pushpin_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":pushpin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CC"
+  },
+  "round_pushpin_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":round_pushpin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CD"
+  },
+  "paperclip_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":paperclip_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CE"
+  },
+  "straight_ruler_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":straight_ruler_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4CF"
+  },
+  "triangular_ruler_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":triangular_ruler_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4D0"
+  },
+  "scissors_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":scissors_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2702"
+  },
+  "lock_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":lock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F512"
+  },
+  "unlock_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":unlock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F513"
+  },
+  "lock_with_ink_pen_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":lock_with_ink_pen_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F50F"
+  },
+  "closed_lock_with_key_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":closed_lock_with_key_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F510"
+  },
+  "key_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":key_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F511"
+  },
+  "hammer_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F528"
+  },
+  "axe_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":axe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA93"
+  },
+  "hammer_and_pick_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_and_pick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2692"
+  },
+  "crossed_swords_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":crossed_swords_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2694"
+  },
+  "bomb_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bomb_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4A3"
+  },
+  "boomerang_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":boomerang_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA83"
+  },
+  "bow_and_arrow_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bow_and_arrow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3F9"
+  },
+  "carpentry_saw_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":carpentry_saw_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9A"
+  },
+  "wrench_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":wrench_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F527"
+  },
+  "screwdriver_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":screwdriver_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9B"
+  },
+  "nut_and_bolt_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":nut_and_bolt_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F529"
+  },
+  "gear_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":gear_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2699"
+  },
+  "scales_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":scales_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2696"
+  },
+  "probing_cane_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":probing_cane_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9AF"
+  },
+  "link_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":link_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F517"
+  },
+  "broken_chain_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":broken_chain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26D3-FE0F-200D-1F4A5"
+  },
+  "hook_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hook_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9D"
+  },
+  "toolbox_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":toolbox_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F0"
+  },
+  "magnet_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":magnet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F2"
+  },
+  "ladder_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":ladder_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9C"
+  },
+  "alembic_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":alembic_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2697"
+  },
+  "test_tube_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":test_tube_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9EA"
+  },
+  "petri_dish_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":petri_dish_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9EB"
+  },
+  "dna_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":dna_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9EC"
+  },
+  "microscope_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":microscope_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F52C"
+  },
+  "telescope_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":telescope_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F52D"
+  },
+  "satellite_antenna_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":satellite_antenna_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4E1"
+  },
+  "syringe_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":syringe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F489"
+  },
+  "drop_of_blood_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":drop_of_blood_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA78"
+  },
+  "pill_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":pill_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F48A"
+  },
+  "adhesive_bandage_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":adhesive_bandage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA79"
+  },
+  "crutch_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":crutch_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA7C"
+  },
+  "stethoscope_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":stethoscope_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA7A"
+  },
+  "x-ray_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":x-ray_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA7B"
+  },
+  "door_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":door_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6AA"
+  },
+  "elevator_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":elevator_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6D7"
+  },
+  "mirror_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mirror_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9E"
+  },
+  "window_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":window_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA9F"
+  },
+  "chair_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":chair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA91"
+  },
+  "toilet_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":toilet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6BD"
+  },
+  "plunger_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":plunger_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA0"
+  },
+  "shower_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":shower_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6BF"
+  },
+  "bathtub_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bathtub_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6C1"
+  },
+  "mouse_trap_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":mouse_trap_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA4"
+  },
+  "razor_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":razor_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FA92"
+  },
+  "lotion_bottle_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":lotion_bottle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F4"
+  },
+  "safety_pin_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":safety_pin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F7"
+  },
+  "broom_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":broom_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9F9"
+  },
+  "basket_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":basket_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FA"
+  },
+  "roll_of_paper_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":roll_of_paper_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FB"
+  },
+  "bucket_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bucket_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA3"
+  },
+  "soap_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":soap_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FC"
+  },
+  "bubbles_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":bubbles_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAE7"
+  },
+  "toothbrush_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":toothbrush_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA5"
+  },
+  "sponge_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":sponge_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FD"
+  },
+  "fire_extinguisher_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":fire_extinguisher_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9EF"
+  },
+  "shopping_trolley_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":shopping_trolley_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6D2"
+  },
+  "smoking_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":smoking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6AC"
+  },
+  "headstone_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":headstone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA6"
+  },
+  "nazar_amulet_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":nazar_amulet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9FF"
+  },
+  "hamsa_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":hamsa_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAAC"
+  },
+  "moyai_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":moyai_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F5FF"
+  },
+  "placard_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":placard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAA7"
+  },
+  "identification_card_openmoji": {
+    "group": "Objects",
+    "keys": [
+      ":identification_card_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAAA"
+  }
+}

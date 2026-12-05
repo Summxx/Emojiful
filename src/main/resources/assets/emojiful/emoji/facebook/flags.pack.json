@@ -1,0 +1,2146 @@
+{
+  "checkered_flag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":checkered_flag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3c1"
+  },
+  "triangular_flag_on_post_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":triangular_flag_on_post_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a9"
+  },
+  "crossed_flags_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":crossed_flags_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f38c"
+  },
+  "waving_black_flag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":waving_black_flag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f4"
+  },
+  "waving_white_flag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":waving_white_flag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f3-fe0f"
+  },
+  "rainbow-flag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":rainbow-flag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f3-fe0f-200d-1f308"
+  },
+  "pirate_flag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":pirate_flag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f4-200d-2620-fe0f"
+  },
+  "flag-ac_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ac_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1e8"
+  },
+  "flag-ad_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ad_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1e9"
+  },
+  "flag-ae_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ae_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1ea"
+  },
+  "flag-af_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-af_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1eb"
+  },
+  "flag-ag_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ag_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1ec"
+  },
+  "flag-ai_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ai_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1ee"
+  },
+  "flag-al_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-al_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f1"
+  },
+  "flag-am_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-am_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f2"
+  },
+  "flag-ao_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ao_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f4"
+  },
+  "flag-aq_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aq_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f6"
+  },
+  "flag-ar_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ar_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f7"
+  },
+  "flag-as_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-as_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f8"
+  },
+  "flag-at_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-at_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1f9"
+  },
+  "flag-au_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-au_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1fa"
+  },
+  "flag-aw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-aw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1fc"
+  },
+  "flag-ax_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ax_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1fd"
+  },
+  "flag-az_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-az_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e6-1f1ff"
+  },
+  "flag-ba_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ba_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1e6"
+  },
+  "flag-bb_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bb_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1e7"
+  },
+  "flag-bd_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bd_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1e9"
+  },
+  "flag-be_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-be_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ea"
+  },
+  "flag-bf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1eb"
+  },
+  "flag-bg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ec"
+  },
+  "flag-bh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ed"
+  },
+  "flag-bi_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ee"
+  },
+  "flag-bj_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bj_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ef"
+  },
+  "flag-bl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f1"
+  },
+  "flag-bm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f2"
+  },
+  "flag-bn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f3"
+  },
+  "flag-bo_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bo_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f4"
+  },
+  "flag-bq_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bq_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f6"
+  },
+  "flag-br_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-br_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f7"
+  },
+  "flag-bs_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bs_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f8"
+  },
+  "flag-bt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1f9"
+  },
+  "flag-bv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1fb"
+  },
+  "flag-bw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1fc"
+  },
+  "flag-by_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-by_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1fe"
+  },
+  "flag-bz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-bz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e7-1f1ff"
+  },
+  "flag-ca_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ca_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1e6"
+  },
+  "flag-cc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1e8"
+  },
+  "flag-cd_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cd_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1e9"
+  },
+  "flag-cf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1eb"
+  },
+  "flag-cg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1ec"
+  },
+  "flag-ch_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ch_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1ed"
+  },
+  "flag-ci_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ci_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1ee"
+  },
+  "flag-ck_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ck_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f0"
+  },
+  "flag-cl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f1"
+  },
+  "flag-cm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f2"
+  },
+  "cn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":cn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f3"
+  },
+  "flag-co_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-co_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f4"
+  },
+  "flag-cp_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cp_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f5"
+  },
+  "flag-cr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1f7"
+  },
+  "flag-cu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1fa"
+  },
+  "flag-cv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1fb"
+  },
+  "flag-cw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1fc"
+  },
+  "flag-cx_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cx_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1fd"
+  },
+  "flag-cy_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1fe"
+  },
+  "flag-cz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-cz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e8-1f1ff"
+  },
+  "de_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":de_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1ea"
+  },
+  "flag-dg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1ec"
+  },
+  "flag-dj_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dj_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1ef"
+  },
+  "flag-dk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1f0"
+  },
+  "flag-dm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1f2"
+  },
+  "flag-do_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-do_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1f4"
+  },
+  "flag-dz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-dz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1e9-1f1ff"
+  },
+  "flag-ea_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ea_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1e6"
+  },
+  "flag-ec_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ec_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1e8"
+  },
+  "flag-ee_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ee_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1ea"
+  },
+  "flag-eg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1ec"
+  },
+  "flag-eh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1ed"
+  },
+  "flag-er_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-er_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1f7"
+  },
+  "es_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":es_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1f8"
+  },
+  "flag-et_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-et_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1f9"
+  },
+  "flag-eu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-eu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ea-1f1fa"
+  },
+  "flag-fi_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1ee"
+  },
+  "flag-fj_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fj_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1ef"
+  },
+  "flag-fk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1f0"
+  },
+  "flag-fm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1f2"
+  },
+  "flag-fo_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-fo_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1f4"
+  },
+  "fr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":fr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1eb-1f1f7"
+  },
+  "flag-ga_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ga_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1e6"
+  },
+  "gb_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":gb_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1e7"
+  },
+  "flag-gd_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gd_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1e9"
+  },
+  "flag-ge_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ge_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1ea"
+  },
+  "flag-gf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1eb"
+  },
+  "flag-gg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1ec"
+  },
+  "flag-gh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1ed"
+  },
+  "flag-gi_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1ee"
+  },
+  "flag-gl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f1"
+  },
+  "flag-gm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f2"
+  },
+  "flag-gn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f3"
+  },
+  "flag-gp_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gp_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f5"
+  },
+  "flag-gq_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gq_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f6"
+  },
+  "flag-gr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f7"
+  },
+  "flag-gs_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gs_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f8"
+  },
+  "flag-gt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1f9"
+  },
+  "flag-gu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1fa"
+  },
+  "flag-gw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1fc"
+  },
+  "flag-gy_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-gy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ec-1f1fe"
+  },
+  "flag-hk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1f0"
+  },
+  "flag-hm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1f2"
+  },
+  "flag-hn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1f3"
+  },
+  "flag-hr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1f7"
+  },
+  "flag-ht_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ht_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1f9"
+  },
+  "flag-hu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-hu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ed-1f1fa"
+  },
+  "flag-ic_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ic_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1e8"
+  },
+  "flag-id_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-id_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1e9"
+  },
+  "flag-ie_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ie_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1ea"
+  },
+  "flag-il_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-il_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f1"
+  },
+  "flag-im_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-im_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f2"
+  },
+  "flag-in_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-in_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f3"
+  },
+  "flag-io_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-io_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f4"
+  },
+  "flag-iq_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-iq_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f6"
+  },
+  "flag-ir_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ir_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f7"
+  },
+  "flag-is_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-is_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f8"
+  },
+  "it_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":it_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ee-1f1f9"
+  },
+  "flag-je_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-je_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ef-1f1ea"
+  },
+  "flag-jm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ef-1f1f2"
+  },
+  "flag-jo_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-jo_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ef-1f1f4"
+  },
+  "jp_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":jp_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ef-1f1f5"
+  },
+  "flag-ke_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ke_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1ea"
+  },
+  "flag-kg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1ec"
+  },
+  "flag-kh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1ed"
+  },
+  "flag-ki_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ki_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1ee"
+  },
+  "flag-km_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-km_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1f2"
+  },
+  "flag-kn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1f3"
+  },
+  "flag-kp_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kp_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1f5"
+  },
+  "kr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":kr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1f7"
+  },
+  "flag-kw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1fc"
+  },
+  "flag-ky_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ky_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1fe"
+  },
+  "flag-kz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-kz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f0-1f1ff"
+  },
+  "flag-la_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-la_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1e6"
+  },
+  "flag-lb_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lb_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1e7"
+  },
+  "flag-lc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1e8"
+  },
+  "flag-li_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-li_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1ee"
+  },
+  "flag-lk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1f0"
+  },
+  "flag-lr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1f7"
+  },
+  "flag-ls_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ls_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1f8"
+  },
+  "flag-lt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1f9"
+  },
+  "flag-lu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1fa"
+  },
+  "flag-lv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-lv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1fb"
+  },
+  "flag-ly_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ly_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f1-1f1fe"
+  },
+  "flag-ma_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ma_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1e6"
+  },
+  "flag-mc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1e8"
+  },
+  "flag-md_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-md_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1e9"
+  },
+  "flag-me_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-me_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1ea"
+  },
+  "flag-mf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1eb"
+  },
+  "flag-mg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1ec"
+  },
+  "flag-mh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1ed"
+  },
+  "flag-mk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f0"
+  },
+  "flag-ml_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ml_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f1"
+  },
+  "flag-mm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f2"
+  },
+  "flag-mn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f3"
+  },
+  "flag-mo_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mo_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f4"
+  },
+  "flag-mp_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mp_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f5"
+  },
+  "flag-mq_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mq_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f6"
+  },
+  "flag-mr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f7"
+  },
+  "flag-ms_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ms_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f8"
+  },
+  "flag-mt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1f9"
+  },
+  "flag-mu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1fa"
+  },
+  "flag-mv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1fb"
+  },
+  "flag-mw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1fc"
+  },
+  "flag-mx_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mx_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1fd"
+  },
+  "flag-my_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-my_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1fe"
+  },
+  "flag-mz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-mz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f2-1f1ff"
+  },
+  "flag-na_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-na_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1e6"
+  },
+  "flag-nc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1e8"
+  },
+  "flag-ne_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ne_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1ea"
+  },
+  "flag-nf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1eb"
+  },
+  "flag-ng_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ng_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1ec"
+  },
+  "flag-ni_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ni_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1ee"
+  },
+  "flag-nl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1f1"
+  },
+  "flag-no_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-no_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1f4"
+  },
+  "flag-np_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-np_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1f5"
+  },
+  "flag-nr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1f7"
+  },
+  "flag-nu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1fa"
+  },
+  "flag-nz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-nz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f3-1f1ff"
+  },
+  "flag-om_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-om_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f4-1f1f2"
+  },
+  "flag-pa_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pa_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1e6"
+  },
+  "flag-pe_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pe_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1ea"
+  },
+  "flag-pf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1eb"
+  },
+  "flag-pg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1ec"
+  },
+  "flag-ph_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ph_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1ed"
+  },
+  "flag-pk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f0"
+  },
+  "flag-pl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f1"
+  },
+  "flag-pm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f2"
+  },
+  "flag-pn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f3"
+  },
+  "flag-pr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f7"
+  },
+  "flag-ps_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ps_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f8"
+  },
+  "flag-pt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1f9"
+  },
+  "flag-pw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-pw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1fc"
+  },
+  "flag-py_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-py_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f5-1f1fe"
+  },
+  "flag-qa_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-qa_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f6-1f1e6"
+  },
+  "flag-re_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-re_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f7-1f1ea"
+  },
+  "flag-ro_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ro_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f7-1f1f4"
+  },
+  "flag-rs_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rs_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f7-1f1f8"
+  },
+  "ru_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":ru_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f7-1f1fa"
+  },
+  "flag-rw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-rw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f7-1f1fc"
+  },
+  "flag-sa_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sa_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1e6"
+  },
+  "flag-sb_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sb_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1e7"
+  },
+  "flag-sc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1e8"
+  },
+  "flag-sd_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sd_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1e9"
+  },
+  "flag-se_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-se_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ea"
+  },
+  "flag-sg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ec"
+  },
+  "flag-sh_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sh_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ed"
+  },
+  "flag-si_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-si_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ee"
+  },
+  "flag-sj_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sj_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ef"
+  },
+  "flag-sk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f0"
+  },
+  "flag-sl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f1"
+  },
+  "flag-sm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f2"
+  },
+  "flag-sn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f3"
+  },
+  "flag-so_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-so_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f4"
+  },
+  "flag-sr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f7"
+  },
+  "flag-ss_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ss_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f8"
+  },
+  "flag-st_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-st_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1f9"
+  },
+  "flag-sv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1fb"
+  },
+  "flag-sx_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sx_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1fd"
+  },
+  "flag-sy_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1fe"
+  },
+  "flag-sz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-sz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f8-1f1ff"
+  },
+  "flag-ta_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ta_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1e6"
+  },
+  "flag-tc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1e8"
+  },
+  "flag-td_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-td_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1e9"
+  },
+  "flag-tf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1eb"
+  },
+  "flag-tg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1ec"
+  },
+  "flag-th_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-th_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1ed"
+  },
+  "flag-tj_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tj_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1ef"
+  },
+  "flag-tk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f0"
+  },
+  "flag-tl_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tl_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f1"
+  },
+  "flag-tm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f2"
+  },
+  "flag-tn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f3"
+  },
+  "flag-to_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-to_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f4"
+  },
+  "flag-tr_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tr_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f7"
+  },
+  "flag-tt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1f9"
+  },
+  "flag-tv_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tv_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1fb"
+  },
+  "flag-tw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1fc"
+  },
+  "flag-tz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-tz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1f9-1f1ff"
+  },
+  "flag-ua_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ua_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1e6"
+  },
+  "flag-ug_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ug_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1ec"
+  },
+  "flag-um_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-um_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1f2"
+  },
+  "flag-un_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-un_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1f3"
+  },
+  "us_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":us_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1f8"
+  },
+  "flag-uy_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1fe"
+  },
+  "flag-uz_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-uz_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fa-1f1ff"
+  },
+  "flag-va_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-va_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1e6"
+  },
+  "flag-vc_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vc_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1e8"
+  },
+  "flag-ve_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ve_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1ea"
+  },
+  "flag-vg_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vg_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1ec"
+  },
+  "flag-vi_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1ee"
+  },
+  "flag-vn_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vn_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1f3"
+  },
+  "flag-vu_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-vu_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fb-1f1fa"
+  },
+  "flag-wf_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wf_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fc-1f1eb"
+  },
+  "flag-ws_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ws_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fc-1f1f8"
+  },
+  "flag-xk_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-xk_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fd-1f1f0"
+  },
+  "flag-ye_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-ye_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fe-1f1ea"
+  },
+  "flag-yt_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-yt_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1fe-1f1f9"
+  },
+  "flag-za_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-za_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ff-1f1e6"
+  },
+  "flag-zm_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zm_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ff-1f1f2"
+  },
+  "flag-zw_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-zw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f1ff-1f1fc"
+  },
+  "flag-england_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-england_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f4-e0067-e0062-e0065-e006e-e0067-e007f"
+  },
+  "flag-scotland_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-scotland_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f4-e0067-e0062-e0073-e0063-e0074-e007f"
+  },
+  "flag-wales_facebook": {
+    "group": "Flags",
+    "keys": [
+      ":flag-wales_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f4-e0067-e0062-e0077-e006c-e0073-e007f"
+  }
+}

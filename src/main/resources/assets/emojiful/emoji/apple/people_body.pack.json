@@ -1,0 +1,3082 @@
+{
+  "wave_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":wave_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44b"
+  },
+  "raised_back_of_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_back_of_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91a"
+  },
+  "raised_hand_with_fingers_splayed_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hand_with_fingers_splayed_apple:"
+    ],
+    "api": "apple",
+    "location": "1f590-fe0f"
+  },
+  "hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_apple:"
+    ],
+    "api": "apple",
+    "location": "270b"
+  },
+  "spock-hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":spock-hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f596"
+  },
+  "rightwards_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf1"
+  },
+  "leftwards_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf2"
+  },
+  "palm_down_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_down_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf3"
+  },
+  "palm_up_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_up_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf4"
+  },
+  "leftwards_pushing_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_pushing_hand:"
+    ],
+    "api": "apple",
+    "location": "1faf7"
+  },
+  "rightwards_pushing_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_pushing_hand:"
+    ],
+    "api": "apple",
+    "location": "1faf8"
+  },
+  "ok_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44c"
+  },
+  "pinched_fingers_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pinched_fingers_apple:"
+    ],
+    "api": "apple",
+    "location": "1f90c"
+  },
+  "pinching_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pinching_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f90f"
+  },
+  "v_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":v_apple:"
+    ],
+    "api": "apple",
+    "location": "270c-fe0f"
+  },
+  "crossed_fingers_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":crossed_fingers_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91e"
+  },
+  "hand_with_index_finger_and_thumb_crossed_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_with_index_finger_and_thumb_crossed_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf0"
+  },
+  "i_love_you_hand_sign_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":i_love_you_hand_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91f"
+  },
+  "the_horns_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":the_horns_apple:"
+    ],
+    "api": "apple",
+    "location": "1f918"
+  },
+  "call_me_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":call_me_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f919"
+  },
+  "point_left_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":point_left_apple:"
+    ],
+    "api": "apple",
+    "location": "1f448"
+  },
+  "point_right_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":point_right_apple:"
+    ],
+    "api": "apple",
+    "location": "1f449"
+  },
+  "point_up_2_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_2_apple:"
+    ],
+    "api": "apple",
+    "location": "1f446"
+  },
+  "middle_finger_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":middle_finger_apple:"
+    ],
+    "api": "apple",
+    "location": "1f595"
+  },
+  "point_down_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":point_down_apple:"
+    ],
+    "api": "apple",
+    "location": "1f447"
+  },
+  "point_up_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_apple:"
+    ],
+    "api": "apple",
+    "location": "261d-fe0f"
+  },
+  "index_pointing_at_the_viewer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":index_pointing_at_the_viewer_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf5"
+  },
+  "+1_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":+1_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44d"
+  },
+  "-1_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":-1_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44e"
+  },
+  "fist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":fist_apple:"
+    ],
+    "api": "apple",
+    "location": "270a"
+  },
+  "facepunch_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":facepunch_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44a"
+  },
+  "left-facing_fist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":left-facing_fist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91b"
+  },
+  "right-facing_fist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":right-facing_fist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91c"
+  },
+  "clap_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":clap_apple:"
+    ],
+    "api": "apple",
+    "location": "1f44f"
+  },
+  "raised_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64c"
+  },
+  "heart_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":heart_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1faf6"
+  },
+  "open_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":open_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f450"
+  },
+  "palms_up_together_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":palms_up_together_apple:"
+    ],
+    "api": "apple",
+    "location": "1f932"
+  },
+  "handshake_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":handshake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f91d"
+  },
+  "pray_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pray_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64f"
+  },
+  "writing_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":writing_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "270d-fe0f"
+  },
+  "nail_care_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":nail_care_apple:"
+    ],
+    "api": "apple",
+    "location": "1f485"
+  },
+  "selfie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":selfie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f933"
+  },
+  "muscle_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":muscle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4aa"
+  },
+  "mechanical_arm_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_arm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9be"
+  },
+  "mechanical_leg_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_leg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9bf"
+  },
+  "leg_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":leg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b5"
+  },
+  "foot_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":foot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b6"
+  },
+  "ear_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_apple:"
+    ],
+    "api": "apple",
+    "location": "1f442"
+  },
+  "ear_with_hearing_aid_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_with_hearing_aid_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9bb"
+  },
+  "nose_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":nose_apple:"
+    ],
+    "api": "apple",
+    "location": "1f443"
+  },
+  "brain_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":brain_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9e0"
+  },
+  "anatomical_heart_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":anatomical_heart_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac0"
+  },
+  "lungs_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":lungs_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac1"
+  },
+  "tooth_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":tooth_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b7"
+  },
+  "bone_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bone_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b4"
+  },
+  "eyes_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":eyes_apple:"
+    ],
+    "api": "apple",
+    "location": "1f440"
+  },
+  "eye_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":eye_apple:"
+    ],
+    "api": "apple",
+    "location": "1f441-fe0f"
+  },
+  "tongue_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":tongue_apple:"
+    ],
+    "api": "apple",
+    "location": "1f445"
+  },
+  "lips_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":lips_apple:"
+    ],
+    "api": "apple",
+    "location": "1f444"
+  },
+  "biting_lip_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":biting_lip_apple:"
+    ],
+    "api": "apple",
+    "location": "1fae6"
+  },
+  "baby_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":baby_apple:"
+    ],
+    "api": "apple",
+    "location": "1f476"
+  },
+  "child_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":child_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d2"
+  },
+  "boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f466"
+  },
+  "girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f467"
+  },
+  "adult_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":adult_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1"
+  },
+  "person_with_blond_hair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_blond_hair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f471"
+  },
+  "man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468"
+  },
+  "bearded_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bearded_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d4"
+  },
+  "man_with_beard_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_beard_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d4-200d-2642-fe0f"
+  },
+  "woman_with_beard_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_beard_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d4-200d-2640-fe0f"
+  },
+  "red_haired_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9b0"
+  },
+  "curly_haired_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9b1"
+  },
+  "white_haired_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9b3"
+  },
+  "bald_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9b2"
+  },
+  "woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469"
+  },
+  "red_haired_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9b0"
+  },
+  "red_haired_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9b0"
+  },
+  "curly_haired_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9b1"
+  },
+  "curly_haired_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9b1"
+  },
+  "white_haired_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9b3"
+  },
+  "white_haired_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9b3"
+  },
+  "bald_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9b2"
+  },
+  "bald_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9b2"
+  },
+  "blond-haired-woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f471-200d-2640-fe0f"
+  },
+  "blond-haired-man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f471-200d-2642-fe0f"
+  },
+  "older_adult_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":older_adult_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d3"
+  },
+  "older_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":older_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f474"
+  },
+  "older_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":older_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f475"
+  },
+  "person_frowning_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_frowning_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64d"
+  },
+  "man-frowning_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-frowning_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64d-200d-2642-fe0f"
+  },
+  "woman-frowning_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-frowning_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64d-200d-2640-fe0f"
+  },
+  "person_with_pouting_face_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_pouting_face_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64e"
+  },
+  "man-pouting_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-pouting_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64e-200d-2642-fe0f"
+  },
+  "woman-pouting_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-pouting_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64e-200d-2640-fe0f"
+  },
+  "no_good_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":no_good_apple:"
+    ],
+    "api": "apple",
+    "location": "1f645"
+  },
+  "man-gesturing-no_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-no_apple:"
+    ],
+    "api": "apple",
+    "location": "1f645-200d-2642-fe0f"
+  },
+  "woman-gesturing-no_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-no_apple:"
+    ],
+    "api": "apple",
+    "location": "1f645-200d-2640-fe0f"
+  },
+  "ok_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f646"
+  },
+  "man-gesturing-ok_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-ok_apple:"
+    ],
+    "api": "apple",
+    "location": "1f646-200d-2642-fe0f"
+  },
+  "woman-gesturing-ok_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-ok_apple:"
+    ],
+    "api": "apple",
+    "location": "1f646-200d-2640-fe0f"
+  },
+  "information_desk_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":information_desk_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f481"
+  },
+  "man-tipping-hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-tipping-hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f481-200d-2642-fe0f"
+  },
+  "woman-tipping-hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-tipping-hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f481-200d-2640-fe0f"
+  },
+  "raising_hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":raising_hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64b"
+  },
+  "man-raising-hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-raising-hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64b-200d-2642-fe0f"
+  },
+  "woman-raising-hand_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-raising-hand_apple:"
+    ],
+    "api": "apple",
+    "location": "1f64b-200d-2640-fe0f"
+  },
+  "deaf_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cf"
+  },
+  "deaf_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cf-200d-2642-fe0f"
+  },
+  "deaf_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cf-200d-2640-fe0f"
+  },
+  "bow_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bow_apple:"
+    ],
+    "api": "apple",
+    "location": "1f647"
+  },
+  "man-bowing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bowing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f647-200d-2642-fe0f"
+  },
+  "woman-bowing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bowing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f647-200d-2640-fe0f"
+  },
+  "face_palm_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":face_palm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f926"
+  },
+  "man-facepalming_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-facepalming_apple:"
+    ],
+    "api": "apple",
+    "location": "1f926-200d-2642-fe0f"
+  },
+  "woman-facepalming_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-facepalming_apple:"
+    ],
+    "api": "apple",
+    "location": "1f926-200d-2640-fe0f"
+  },
+  "shrug_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":shrug_apple:"
+    ],
+    "api": "apple",
+    "location": "1f937"
+  },
+  "man-shrugging_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-shrugging_apple:"
+    ],
+    "api": "apple",
+    "location": "1f937-200d-2642-fe0f"
+  },
+  "woman-shrugging_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-shrugging_apple:"
+    ],
+    "api": "apple",
+    "location": "1f937-200d-2640-fe0f"
+  },
+  "health_worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":health_worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-2695-fe0f"
+  },
+  "male-doctor_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-doctor_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-2695-fe0f"
+  },
+  "female-doctor_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-doctor_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2695-fe0f"
+  },
+  "student_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":student_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f393"
+  },
+  "male-student_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-student_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f393"
+  },
+  "female-student_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-student_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f393"
+  },
+  "teacher_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":teacher_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f3eb"
+  },
+  "male-teacher_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-teacher_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f3eb"
+  },
+  "female-teacher_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-teacher_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f3eb"
+  },
+  "judge_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":judge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-2696-fe0f"
+  },
+  "male-judge_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-judge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-2696-fe0f"
+  },
+  "female-judge_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-judge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2696-fe0f"
+  },
+  "farmer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":farmer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f33e"
+  },
+  "male-farmer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-farmer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f33e"
+  },
+  "female-farmer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-farmer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f33e"
+  },
+  "cook_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":cook_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f373"
+  },
+  "male-cook_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-cook_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f373"
+  },
+  "female-cook_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-cook_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f373"
+  },
+  "mechanic_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanic_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f527"
+  },
+  "male-mechanic_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-mechanic_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f527"
+  },
+  "female-mechanic_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-mechanic_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f527"
+  },
+  "factory_worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":factory_worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f3ed"
+  },
+  "male-factory-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-factory-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f3ed"
+  },
+  "female-factory-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-factory-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f3ed"
+  },
+  "office_worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":office_worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f4bc"
+  },
+  "male-office-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-office-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f4bc"
+  },
+  "female-office-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-office-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f4bc"
+  },
+  "scientist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":scientist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f52c"
+  },
+  "male-scientist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-scientist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f52c"
+  },
+  "female-scientist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-scientist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f52c"
+  },
+  "technologist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":technologist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f4bb"
+  },
+  "male-technologist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-technologist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f4bb"
+  },
+  "female-technologist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-technologist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f4bb"
+  },
+  "singer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":singer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f3a4"
+  },
+  "male-singer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-singer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f3a4"
+  },
+  "female-singer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-singer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f3a4"
+  },
+  "artist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":artist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f3a8"
+  },
+  "male-artist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-artist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f3a8"
+  },
+  "female-artist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-artist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f3a8"
+  },
+  "pilot_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pilot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-2708-fe0f"
+  },
+  "male-pilot_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-pilot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-2708-fe0f"
+  },
+  "female-pilot_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-pilot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2708-fe0f"
+  },
+  "astronaut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":astronaut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f680"
+  },
+  "male-astronaut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-astronaut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f680"
+  },
+  "female-astronaut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-astronaut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f680"
+  },
+  "firefighter_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":firefighter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f692"
+  },
+  "male-firefighter_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-firefighter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f692"
+  },
+  "female-firefighter_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-firefighter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f692"
+  },
+  "cop_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":cop_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46e"
+  },
+  "male-police-officer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-police-officer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46e-200d-2642-fe0f"
+  },
+  "female-police-officer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-police-officer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46e-200d-2640-fe0f"
+  },
+  "sleuth_or_spy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":sleuth_or_spy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f575-fe0f"
+  },
+  "male-detective_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-detective_apple:"
+    ],
+    "api": "apple",
+    "location": "1f575-fe0f-200d-2642-fe0f"
+  },
+  "female-detective_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-detective_apple:"
+    ],
+    "api": "apple",
+    "location": "1f575-fe0f-200d-2640-fe0f"
+  },
+  "guardsman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":guardsman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f482"
+  },
+  "male-guard_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-guard_apple:"
+    ],
+    "api": "apple",
+    "location": "1f482-200d-2642-fe0f"
+  },
+  "female-guard_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-guard_apple:"
+    ],
+    "api": "apple",
+    "location": "1f482-200d-2640-fe0f"
+  },
+  "ninja_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":ninja_apple:"
+    ],
+    "api": "apple",
+    "location": "1f977"
+  },
+  "construction_worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":construction_worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f477"
+  },
+  "male-construction-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male-construction-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f477-200d-2642-fe0f"
+  },
+  "female-construction-worker_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female-construction-worker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f477-200d-2640-fe0f"
+  },
+  "person_with_crown_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_crown_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac5"
+  },
+  "prince_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":prince_apple:"
+    ],
+    "api": "apple",
+    "location": "1f934"
+  },
+  "princess_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":princess_apple:"
+    ],
+    "api": "apple",
+    "location": "1f478"
+  },
+  "man_with_turban_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_turban_apple:"
+    ],
+    "api": "apple",
+    "location": "1f473"
+  },
+  "man-wearing-turban_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wearing-turban_apple:"
+    ],
+    "api": "apple",
+    "location": "1f473-200d-2642-fe0f"
+  },
+  "woman-wearing-turban_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wearing-turban_apple:"
+    ],
+    "api": "apple",
+    "location": "1f473-200d-2640-fe0f"
+  },
+  "man_with_gua_pi_mao_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_gua_pi_mao_apple:"
+    ],
+    "api": "apple",
+    "location": "1f472"
+  },
+  "person_with_headscarf_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_headscarf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d5"
+  },
+  "person_in_tuxedo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_tuxedo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f935"
+  },
+  "man_in_tuxedo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_tuxedo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f935-200d-2642-fe0f"
+  },
+  "woman_in_tuxedo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_tuxedo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f935-200d-2640-fe0f"
+  },
+  "bride_with_veil_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bride_with_veil_apple:"
+    ],
+    "api": "apple",
+    "location": "1f470"
+  },
+  "man_with_veil_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_veil_apple:"
+    ],
+    "api": "apple",
+    "location": "1f470-200d-2642-fe0f"
+  },
+  "woman_with_veil_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_veil_apple:"
+    ],
+    "api": "apple",
+    "location": "1f470-200d-2640-fe0f"
+  },
+  "pregnant_woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f930"
+  },
+  "pregnant_man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_man_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac3"
+  },
+  "pregnant_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac4"
+  },
+  "breast-feeding_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":breast-feeding_apple:"
+    ],
+    "api": "apple",
+    "location": "1f931"
+  },
+  "woman_feeding_baby_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_feeding_baby_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f37c"
+  },
+  "man_feeding_baby_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_feeding_baby_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f37c"
+  },
+  "person_feeding_baby_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_feeding_baby_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f37c"
+  },
+  "angel_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":angel_apple:"
+    ],
+    "api": "apple",
+    "location": "1f47c"
+  },
+  "santa_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":santa_apple:"
+    ],
+    "api": "apple",
+    "location": "1f385"
+  },
+  "mrs_claus_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mrs_claus_apple:"
+    ],
+    "api": "apple",
+    "location": "1f936"
+  },
+  "mx_claus_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mx_claus_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f384"
+  },
+  "superhero_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":superhero_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b8"
+  },
+  "male_superhero_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_superhero_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b8-200d-2642-fe0f"
+  },
+  "female_superhero_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_superhero_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b8-200d-2640-fe0f"
+  },
+  "supervillain_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":supervillain_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b9"
+  },
+  "male_supervillain_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_supervillain_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b9-200d-2642-fe0f"
+  },
+  "female_supervillain_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_supervillain_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9b9-200d-2640-fe0f"
+  },
+  "mage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d9"
+  },
+  "male_mage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_mage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d9-200d-2642-fe0f"
+  },
+  "female_mage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_mage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d9-200d-2640-fe0f"
+  },
+  "fairy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":fairy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9da"
+  },
+  "male_fairy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_fairy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9da-200d-2642-fe0f"
+  },
+  "female_fairy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_fairy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9da-200d-2640-fe0f"
+  },
+  "vampire_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":vampire_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9db"
+  },
+  "male_vampire_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_vampire_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9db-200d-2642-fe0f"
+  },
+  "female_vampire_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_vampire_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9db-200d-2640-fe0f"
+  },
+  "merperson_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":merperson_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dc"
+  },
+  "merman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":merman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dc-200d-2642-fe0f"
+  },
+  "mermaid_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mermaid_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dc-200d-2640-fe0f"
+  },
+  "elf_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":elf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dd"
+  },
+  "male_elf_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_elf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dd-200d-2642-fe0f"
+  },
+  "female_elf_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_elf_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9dd-200d-2640-fe0f"
+  },
+  "genie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":genie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9de"
+  },
+  "male_genie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_genie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9de-200d-2642-fe0f"
+  },
+  "female_genie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_genie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9de-200d-2640-fe0f"
+  },
+  "zombie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":zombie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9df"
+  },
+  "male_zombie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":male_zombie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9df-200d-2642-fe0f"
+  },
+  "female_zombie_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":female_zombie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9df-200d-2640-fe0f"
+  },
+  "troll_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":troll_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cc"
+  },
+  "massage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":massage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f486"
+  },
+  "man-getting-massage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-massage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f486-200d-2642-fe0f"
+  },
+  "woman-getting-massage_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-massage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f486-200d-2640-fe0f"
+  },
+  "haircut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":haircut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f487"
+  },
+  "man-getting-haircut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-haircut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f487-200d-2642-fe0f"
+  },
+  "woman-getting-haircut_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-haircut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f487-200d-2640-fe0f"
+  },
+  "walking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":walking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b6"
+  },
+  "man-walking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-walking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b6-200d-2642-fe0f"
+  },
+  "woman-walking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-walking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b6-200d-2640-fe0f"
+  },
+  "person_walking_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_walking_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f6b6-200d-27a1-fe0f"
+  },
+  "woman_walking_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_walking_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f6b6-200d-2640-fe0f-200d-27a1-fe0f"
+  },
+  "man_walking_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_walking_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f6b6-200d-2642-fe0f-200d-27a1-fe0f"
+  },
+  "standing_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":standing_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cd"
+  },
+  "man_standing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_standing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cd-200d-2642-fe0f"
+  },
+  "woman_standing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_standing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cd-200d-2640-fe0f"
+  },
+  "kneeling_person_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":kneeling_person_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9ce"
+  },
+  "man_kneeling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9ce-200d-2642-fe0f"
+  },
+  "woman_kneeling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9ce-200d-2640-fe0f"
+  },
+  "person_kneeling_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_kneeling_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9ce-200d-27a1-fe0f"
+  },
+  "woman_kneeling_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9ce-200d-2640-fe0f-200d-27a1-fe0f"
+  },
+  "man_kneeling_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9ce-200d-2642-fe0f-200d-27a1-fe0f"
+  },
+  "person_with_probing_cane_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_probing_cane_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9af"
+  },
+  "person_with_white_cane_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_white_cane_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9af-200d-27a1-fe0f"
+  },
+  "man_with_probing_cane_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_probing_cane_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9af"
+  },
+  "man_with_white_cane_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_white_cane_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9af-200d-27a1-fe0f"
+  },
+  "woman_with_probing_cane_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_probing_cane_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9af"
+  },
+  "woman_with_white_cane_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_white_cane_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9af-200d-27a1-fe0f"
+  },
+  "person_in_motorized_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9bc"
+  },
+  "person_in_motorized_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9bc-200d-27a1-fe0f"
+  },
+  "man_in_motorized_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9bc"
+  },
+  "man_in_motorized_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9bc-200d-27a1-fe0f"
+  },
+  "woman_in_motorized_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9bc"
+  },
+  "woman_in_motorized_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9bc-200d-27a1-fe0f"
+  },
+  "person_in_manual_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9bd"
+  },
+  "person_in_manual_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9bd-200d-27a1-fe0f"
+  },
+  "man_in_manual_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9bd"
+  },
+  "man_in_manual_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f9bd-200d-27a1-fe0f"
+  },
+  "woman_in_manual_wheelchair_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9bd"
+  },
+  "woman_in_manual_wheelchair_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f9bd-200d-27a1-fe0f"
+  },
+  "runner_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":runner_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c3"
+  },
+  "man-running_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-running_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c3-200d-2642-fe0f"
+  },
+  "woman-running_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-running_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c3-200d-2640-fe0f"
+  },
+  "person_running_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":person_running_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f3c3-200d-27a1-fe0f"
+  },
+  "woman_running_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_running_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f3c3-200d-2640-fe0f-200d-27a1-fe0f"
+  },
+  "man_running_facing_right": {
+    "group": "People & Body",
+    "keys": [
+      ":man_running_facing_right:"
+    ],
+    "api": "apple",
+    "location": "1f3c3-200d-2642-fe0f-200d-27a1-fe0f"
+  },
+  "dancer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":dancer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f483"
+  },
+  "man_dancing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_dancing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f57a"
+  },
+  "man_in_business_suit_levitating_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_business_suit_levitating_apple:"
+    ],
+    "api": "apple",
+    "location": "1f574-fe0f"
+  },
+  "dancers_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":dancers_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46f"
+  },
+  "men-with-bunny-ears-partying_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":men-with-bunny-ears-partying_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46f-200d-2642-fe0f"
+  },
+  "women-with-bunny-ears-partying_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":women-with-bunny-ears-partying_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46f-200d-2640-fe0f"
+  },
+  "person_in_steamy_room_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_steamy_room_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d6"
+  },
+  "man_in_steamy_room_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_steamy_room_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d6-200d-2642-fe0f"
+  },
+  "woman_in_steamy_room_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_steamy_room_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d6-200d-2640-fe0f"
+  },
+  "person_climbing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_climbing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d7"
+  },
+  "man_climbing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_climbing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d7-200d-2642-fe0f"
+  },
+  "woman_climbing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_climbing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d7-200d-2640-fe0f"
+  },
+  "fencer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":fencer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93a"
+  },
+  "horse_racing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":horse_racing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c7"
+  },
+  "skier_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":skier_apple:"
+    ],
+    "api": "apple",
+    "location": "26f7-fe0f"
+  },
+  "snowboarder_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":snowboarder_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c2"
+  },
+  "golfer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":golfer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cc-fe0f"
+  },
+  "man-golfing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-golfing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cc-fe0f-200d-2642-fe0f"
+  },
+  "woman-golfing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-golfing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cc-fe0f-200d-2640-fe0f"
+  },
+  "surfer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":surfer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c4"
+  },
+  "man-surfing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-surfing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c4-200d-2642-fe0f"
+  },
+  "woman-surfing_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-surfing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c4-200d-2640-fe0f"
+  },
+  "rowboat_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":rowboat_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6a3"
+  },
+  "man-rowing-boat_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-rowing-boat_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6a3-200d-2642-fe0f"
+  },
+  "woman-rowing-boat_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-rowing-boat_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6a3-200d-2640-fe0f"
+  },
+  "swimmer_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":swimmer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ca"
+  },
+  "man-swimming_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-swimming_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ca-200d-2642-fe0f"
+  },
+  "woman-swimming_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-swimming_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ca-200d-2640-fe0f"
+  },
+  "person_with_ball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "26f9-fe0f"
+  },
+  "man-bouncing-ball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bouncing-ball_apple:"
+    ],
+    "api": "apple",
+    "location": "26f9-fe0f-200d-2642-fe0f"
+  },
+  "woman-bouncing-ball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bouncing-ball_apple:"
+    ],
+    "api": "apple",
+    "location": "26f9-fe0f-200d-2640-fe0f"
+  },
+  "weight_lifter_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":weight_lifter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cb-fe0f"
+  },
+  "man-lifting-weights_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-lifting-weights_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cb-fe0f-200d-2642-fe0f"
+  },
+  "woman-lifting-weights_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-lifting-weights_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cb-fe0f-200d-2640-fe0f"
+  },
+  "bicyclist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bicyclist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b4"
+  },
+  "man-biking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-biking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b4-200d-2642-fe0f"
+  },
+  "woman-biking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-biking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b4-200d-2640-fe0f"
+  },
+  "mountain_bicyclist_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":mountain_bicyclist_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b5"
+  },
+  "man-mountain-biking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-mountain-biking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b5-200d-2642-fe0f"
+  },
+  "woman-mountain-biking_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-mountain-biking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b5-200d-2640-fe0f"
+  },
+  "person_doing_cartwheel_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_doing_cartwheel_apple:"
+    ],
+    "api": "apple",
+    "location": "1f938"
+  },
+  "man-cartwheeling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-cartwheeling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f938-200d-2642-fe0f"
+  },
+  "woman-cartwheeling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-cartwheeling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f938-200d-2640-fe0f"
+  },
+  "wrestlers_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":wrestlers_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93c"
+  },
+  "man-wrestling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wrestling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93c-200d-2642-fe0f"
+  },
+  "woman-wrestling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wrestling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93c-200d-2640-fe0f"
+  },
+  "water_polo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":water_polo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93d"
+  },
+  "man-playing-water-polo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-water-polo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93d-200d-2642-fe0f"
+  },
+  "woman-playing-water-polo_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-water-polo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93d-200d-2640-fe0f"
+  },
+  "handball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":handball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93e"
+  },
+  "man-playing-handball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-handball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93e-200d-2642-fe0f"
+  },
+  "woman-playing-handball_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-handball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93e-200d-2640-fe0f"
+  },
+  "juggling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":juggling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f939"
+  },
+  "man-juggling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-juggling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f939-200d-2642-fe0f"
+  },
+  "woman-juggling_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-juggling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f939-200d-2640-fe0f"
+  },
+  "person_in_lotus_position_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_lotus_position_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d8"
+  },
+  "man_in_lotus_position_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_lotus_position_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d8-200d-2642-fe0f"
+  },
+  "woman_in_lotus_position_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_lotus_position_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d8-200d-2640-fe0f"
+  },
+  "bath_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bath_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6c0"
+  },
+  "sleeping_accommodation_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":sleeping_accommodation_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6cc"
+  },
+  "people_holding_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":people_holding_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f91d-200d-1f9d1"
+  },
+  "two_women_holding_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":two_women_holding_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46d"
+  },
+  "man_and_woman_holding_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man_and_woman_holding_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46b"
+  },
+  "two_men_holding_hands_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":two_men_holding_hands_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46c"
+  },
+  "couplekiss_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":couplekiss_apple:"
+    ],
+    "api": "apple",
+    "location": "1f48f"
+  },
+  "woman-kiss-man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "man-kiss-man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-kiss-man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "woman-kiss-woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f469"
+  },
+  "couple_with_heart_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":couple_with_heart_apple:"
+    ],
+    "api": "apple",
+    "location": "1f491"
+  },
+  "woman-heart-man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2764-fe0f-200d-1f468"
+  },
+  "man-heart-man_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-heart-man_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-2764-fe0f-200d-1f468"
+  },
+  "woman-heart-woman_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-woman_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-2764-fe0f-200d-1f469"
+  },
+  "man-woman-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f469-200d-1f466"
+  },
+  "man-woman-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f469-200d-1f467"
+  },
+  "man-woman-girl-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "man-woman-boy-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "man-woman-girl-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-man-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f468-200d-1f466"
+  },
+  "man-man-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f468-200d-1f467"
+  },
+  "man-man-girl-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f466"
+  },
+  "man-man-boy-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f468-200d-1f466-200d-1f466"
+  },
+  "man-man-girl-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f467"
+  },
+  "woman-woman-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f469-200d-1f466"
+  },
+  "woman-woman-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f469-200d-1f467"
+  },
+  "woman-woman-girl-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "woman-woman-boy-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "woman-woman-girl-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f466"
+  },
+  "man-boy-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f466-200d-1f466"
+  },
+  "man-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f467"
+  },
+  "man-girl-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f467-200d-1f466"
+  },
+  "man-girl-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f468-200d-1f467-200d-1f467"
+  },
+  "woman-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f466"
+  },
+  "woman-boy-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f466-200d-1f466"
+  },
+  "woman-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f467"
+  },
+  "woman-girl-boy_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-boy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f467-200d-1f466"
+  },
+  "woman-girl-girl_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-girl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f469-200d-1f467-200d-1f467"
+  },
+  "speaking_head_in_silhouette_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":speaking_head_in_silhouette_apple:"
+    ],
+    "api": "apple",
+    "location": "1f5e3-fe0f"
+  },
+  "bust_in_silhouette_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":bust_in_silhouette_apple:"
+    ],
+    "api": "apple",
+    "location": "1f464"
+  },
+  "busts_in_silhouette_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":busts_in_silhouette_apple:"
+    ],
+    "api": "apple",
+    "location": "1f465"
+  },
+  "people_hugging_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":people_hugging_apple:"
+    ],
+    "api": "apple",
+    "location": "1fac2"
+  },
+  "family_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":family_apple:"
+    ],
+    "api": "apple",
+    "location": "1f46a"
+  },
+  "family_adult_adult_child": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_adult_child:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9d1-200d-1f9d2"
+  },
+  "family_adult_adult_child_child": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_adult_child_child:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9d1-200d-1f9d2-200d-1f9d2"
+  },
+  "family_adult_child": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_child:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9d2"
+  },
+  "family_adult_child_child": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_child_child:"
+    ],
+    "api": "apple",
+    "location": "1f9d1-200d-1f9d2-200d-1f9d2"
+  },
+  "footprints_apple": {
+    "group": "People & Body",
+    "keys": [
+      ":footprints_apple:"
+    ],
+    "api": "apple",
+    "location": "1f463"
+  }
+}

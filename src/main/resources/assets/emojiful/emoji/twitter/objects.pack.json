@@ -1,0 +1,2090 @@
+{
+  "eyeglasses_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":eyeglasses_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f453"
+  },
+  "dark_sunglasses_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dark_sunglasses_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f576-fe0f"
+  },
+  "goggles_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":goggles_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97d"
+  },
+  "lab_coat_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lab_coat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97c"
+  },
+  "safety_vest_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":safety_vest_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ba"
+  },
+  "necktie_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":necktie_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f454"
+  },
+  "shirt_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shirt_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f455"
+  },
+  "jeans_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":jeans_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f456"
+  },
+  "scarf_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":scarf_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e3"
+  },
+  "gloves_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":gloves_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e4"
+  },
+  "coat_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":coat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e5"
+  },
+  "socks_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":socks_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e6"
+  },
+  "dress_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dress_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f457"
+  },
+  "kimono_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":kimono_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f458"
+  },
+  "sari_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":sari_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97b"
+  },
+  "one-piece_swimsuit_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":one-piece_swimsuit_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa71"
+  },
+  "briefs_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":briefs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa72"
+  },
+  "shorts_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shorts_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa73"
+  },
+  "bikini_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bikini_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f459"
+  },
+  "womans_clothes_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":womans_clothes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45a"
+  },
+  "folding_hand_fan_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":folding_hand_fan_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faad"
+  },
+  "purse_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":purse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45b"
+  },
+  "handbag_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":handbag_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45c"
+  },
+  "pouch_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pouch_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45d"
+  },
+  "shopping_bags_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shopping_bags_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6cd-fe0f"
+  },
+  "school_satchel_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":school_satchel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f392"
+  },
+  "thong_sandal_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":thong_sandal_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa74"
+  },
+  "mans_shoe_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mans_shoe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45e"
+  },
+  "athletic_shoe_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":athletic_shoe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f45f"
+  },
+  "hiking_boot_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hiking_boot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97e"
+  },
+  "womans_flat_shoe_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":womans_flat_shoe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f97f"
+  },
+  "high_heel_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":high_heel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f460"
+  },
+  "sandal_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":sandal_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f461"
+  },
+  "ballet_shoes_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":ballet_shoes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa70"
+  },
+  "boot_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":boot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f462"
+  },
+  "hair_pick_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hair_pick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faae"
+  },
+  "crown_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":crown_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f451"
+  },
+  "womans_hat_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":womans_hat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f452"
+  },
+  "tophat_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":tophat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a9"
+  },
+  "mortar_board_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mortar_board_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f393"
+  },
+  "billed_cap_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":billed_cap_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9e2"
+  },
+  "military_helmet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":military_helmet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa96"
+  },
+  "helmet_with_white_cross_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":helmet_with_white_cross_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26d1-fe0f"
+  },
+  "prayer_beads_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":prayer_beads_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ff"
+  },
+  "lipstick_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lipstick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f484"
+  },
+  "ring_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":ring_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48d"
+  },
+  "gem_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":gem_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48e"
+  },
+  "mute_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mute_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f507"
+  },
+  "speaker_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":speaker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f508"
+  },
+  "sound_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":sound_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f509"
+  },
+  "loud_sound_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":loud_sound_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50a"
+  },
+  "loudspeaker_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":loudspeaker_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e2"
+  },
+  "mega_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mega_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e3"
+  },
+  "postal_horn_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":postal_horn_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ef"
+  },
+  "bell_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bell_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f514"
+  },
+  "no_bell_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":no_bell_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f515"
+  },
+  "musical_score_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":musical_score_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3bc"
+  },
+  "musical_note_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":musical_note_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3b5"
+  },
+  "notes_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":notes_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3b6"
+  },
+  "studio_microphone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":studio_microphone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f399-fe0f"
+  },
+  "level_slider_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":level_slider_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f39a-fe0f"
+  },
+  "control_knobs_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":control_knobs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f39b-fe0f"
+  },
+  "microphone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":microphone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a4"
+  },
+  "headphones_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":headphones_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a7"
+  },
+  "radio_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":radio_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4fb"
+  },
+  "saxophone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":saxophone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3b7"
+  },
+  "accordion_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":accordion_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa97"
+  },
+  "guitar_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":guitar_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3b8"
+  },
+  "musical_keyboard_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":musical_keyboard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3b9"
+  },
+  "trumpet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":trumpet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ba"
+  },
+  "violin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":violin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3bb"
+  },
+  "banjo_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":banjo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa95"
+  },
+  "drum_with_drumsticks_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":drum_with_drumsticks_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f941"
+  },
+  "long_drum_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":long_drum_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa98"
+  },
+  "maracas_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":maracas_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa87"
+  },
+  "flute_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":flute_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa88"
+  },
+  "iphone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":iphone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f1"
+  },
+  "calling_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":calling_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f2"
+  },
+  "phone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":phone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "260e-fe0f"
+  },
+  "telephone_receiver_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":telephone_receiver_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4de"
+  },
+  "pager_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pager_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4df"
+  },
+  "fax_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":fax_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e0"
+  },
+  "battery_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":battery_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50b"
+  },
+  "low_battery_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":low_battery_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faab"
+  },
+  "electric_plug_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":electric_plug_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50c"
+  },
+  "computer_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":computer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4bb"
+  },
+  "desktop_computer_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":desktop_computer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5a5-fe0f"
+  },
+  "printer_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":printer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5a8-fe0f"
+  },
+  "keyboard_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":keyboard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2328-fe0f"
+  },
+  "three_button_mouse_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":three_button_mouse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5b1-fe0f"
+  },
+  "trackball_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":trackball_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5b2-fe0f"
+  },
+  "minidisc_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":minidisc_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4bd"
+  },
+  "floppy_disk_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":floppy_disk_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4be"
+  },
+  "cd_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":cd_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4bf"
+  },
+  "dvd_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dvd_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c0"
+  },
+  "abacus_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":abacus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ee"
+  },
+  "movie_camera_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":movie_camera_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a5"
+  },
+  "film_frames_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":film_frames_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f39e-fe0f"
+  },
+  "film_projector_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":film_projector_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4fd-fe0f"
+  },
+  "clapper_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":clapper_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ac"
+  },
+  "tv_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":tv_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4fa"
+  },
+  "camera_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":camera_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f7"
+  },
+  "camera_with_flash_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":camera_with_flash_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f8"
+  },
+  "video_camera_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":video_camera_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f9"
+  },
+  "vhs_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":vhs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4fc"
+  },
+  "mag_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mag_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50d"
+  },
+  "mag_right_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mag_right_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50e"
+  },
+  "candle_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":candle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f56f-fe0f"
+  },
+  "bulb_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bulb_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a1"
+  },
+  "flashlight_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":flashlight_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f526"
+  },
+  "izakaya_lantern_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":izakaya_lantern_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ee"
+  },
+  "diya_lamp_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":diya_lamp_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa94"
+  },
+  "notebook_with_decorative_cover_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_with_decorative_cover_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d4"
+  },
+  "closed_book_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":closed_book_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d5"
+  },
+  "book_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":book_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d6"
+  },
+  "green_book_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":green_book_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d7"
+  },
+  "blue_book_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":blue_book_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d8"
+  },
+  "orange_book_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":orange_book_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d9"
+  },
+  "books_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":books_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4da"
+  },
+  "notebook_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":notebook_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d3"
+  },
+  "ledger_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":ledger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d2"
+  },
+  "page_with_curl_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":page_with_curl_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c3"
+  },
+  "scroll_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":scroll_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4dc"
+  },
+  "page_facing_up_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":page_facing_up_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c4"
+  },
+  "newspaper_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":newspaper_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4f0"
+  },
+  "rolled_up_newspaper_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":rolled_up_newspaper_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5de-fe0f"
+  },
+  "bookmark_tabs_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_tabs_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d1"
+  },
+  "bookmark_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bookmark_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f516"
+  },
+  "label_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":label_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3f7-fe0f"
+  },
+  "moneybag_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":moneybag_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b0"
+  },
+  "coin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":coin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa99"
+  },
+  "yen_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":yen_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b4"
+  },
+  "dollar_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dollar_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b5"
+  },
+  "euro_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":euro_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b6"
+  },
+  "pound_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pound_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b7"
+  },
+  "money_with_wings_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":money_with_wings_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b8"
+  },
+  "credit_card_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":credit_card_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b3"
+  },
+  "receipt_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":receipt_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9fe"
+  },
+  "chart_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":chart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4b9"
+  },
+  "email_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":email_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2709-fe0f"
+  },
+  "e-mail_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":e-mail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e7"
+  },
+  "incoming_envelope_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":incoming_envelope_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e8"
+  },
+  "envelope_with_arrow_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":envelope_with_arrow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e9"
+  },
+  "outbox_tray_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":outbox_tray_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e4"
+  },
+  "inbox_tray_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":inbox_tray_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e5"
+  },
+  "package_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":package_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e6"
+  },
+  "mailbox_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4eb"
+  },
+  "mailbox_closed_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_closed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ea"
+  },
+  "mailbox_with_mail_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_mail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ec"
+  },
+  "mailbox_with_no_mail_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mailbox_with_no_mail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ed"
+  },
+  "postbox_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":postbox_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ee"
+  },
+  "ballot_box_with_ballot_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":ballot_box_with_ballot_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5f3-fe0f"
+  },
+  "pencil2_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pencil2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "270f-fe0f"
+  },
+  "black_nib_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":black_nib_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2712-fe0f"
+  },
+  "lower_left_fountain_pen_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_fountain_pen_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f58b-fe0f"
+  },
+  "lower_left_ballpoint_pen_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_ballpoint_pen_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f58a-fe0f"
+  },
+  "lower_left_paintbrush_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_paintbrush_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f58c-fe0f"
+  },
+  "lower_left_crayon_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lower_left_crayon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f58d-fe0f"
+  },
+  "memo_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":memo_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4dd"
+  },
+  "briefcase_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":briefcase_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4bc"
+  },
+  "file_folder_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":file_folder_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c1"
+  },
+  "open_file_folder_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":open_file_folder_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c2"
+  },
+  "card_index_dividers_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":card_index_dividers_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5c2-fe0f"
+  },
+  "date_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":date_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c5"
+  },
+  "calendar_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":calendar_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c6"
+  },
+  "spiral_note_pad_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":spiral_note_pad_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5d2-fe0f"
+  },
+  "spiral_calendar_pad_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":spiral_calendar_pad_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5d3-fe0f"
+  },
+  "card_index_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":card_index_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c7"
+  },
+  "chart_with_upwards_trend_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_upwards_trend_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c8"
+  },
+  "chart_with_downwards_trend_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":chart_with_downwards_trend_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4c9"
+  },
+  "bar_chart_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bar_chart_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ca"
+  },
+  "clipboard_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":clipboard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4cb"
+  },
+  "pushpin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pushpin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4cc"
+  },
+  "round_pushpin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":round_pushpin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4cd"
+  },
+  "paperclip_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":paperclip_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ce"
+  },
+  "linked_paperclips_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":linked_paperclips_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f587-fe0f"
+  },
+  "straight_ruler_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":straight_ruler_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4cf"
+  },
+  "triangular_ruler_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":triangular_ruler_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4d0"
+  },
+  "scissors_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":scissors_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2702-fe0f"
+  },
+  "card_file_box_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":card_file_box_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5c3-fe0f"
+  },
+  "file_cabinet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":file_cabinet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5c4-fe0f"
+  },
+  "wastebasket_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":wastebasket_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5d1-fe0f"
+  },
+  "lock_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f512"
+  },
+  "unlock_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":unlock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f513"
+  },
+  "lock_with_ink_pen_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lock_with_ink_pen_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f50f"
+  },
+  "closed_lock_with_key_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":closed_lock_with_key_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f510"
+  },
+  "key_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":key_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f511"
+  },
+  "old_key_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":old_key_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5dd-fe0f"
+  },
+  "hammer_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f528"
+  },
+  "axe_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":axe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa93"
+  },
+  "pick_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26cf-fe0f"
+  },
+  "hammer_and_pick_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_and_pick_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2692-fe0f"
+  },
+  "hammer_and_wrench_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hammer_and_wrench_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e0-fe0f"
+  },
+  "dagger_knife_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dagger_knife_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5e1-fe0f"
+  },
+  "crossed_swords_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":crossed_swords_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2694-fe0f"
+  },
+  "bomb_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bomb_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a3"
+  },
+  "boomerang_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":boomerang_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa83"
+  },
+  "bow_and_arrow_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bow_and_arrow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3f9"
+  },
+  "shield_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shield_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e1-fe0f"
+  },
+  "carpentry_saw_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":carpentry_saw_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9a"
+  },
+  "wrench_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":wrench_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f527"
+  },
+  "screwdriver_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":screwdriver_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9b"
+  },
+  "nut_and_bolt_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":nut_and_bolt_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f529"
+  },
+  "gear_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":gear_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2699-fe0f"
+  },
+  "compression_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":compression_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5dc-fe0f"
+  },
+  "scales_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":scales_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2696-fe0f"
+  },
+  "probing_cane_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":probing_cane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9af"
+  },
+  "link_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":link_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f517"
+  },
+  "chains_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":chains_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26d3-fe0f"
+  },
+  "hook_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hook_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9d"
+  },
+  "toolbox_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":toolbox_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f0"
+  },
+  "magnet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":magnet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f2"
+  },
+  "ladder_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":ladder_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9c"
+  },
+  "alembic_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":alembic_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2697-fe0f"
+  },
+  "test_tube_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":test_tube_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ea"
+  },
+  "petri_dish_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":petri_dish_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9eb"
+  },
+  "dna_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":dna_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ec"
+  },
+  "microscope_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":microscope_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f52c"
+  },
+  "telescope_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":telescope_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f52d"
+  },
+  "satellite_antenna_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":satellite_antenna_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4e1"
+  },
+  "syringe_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":syringe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f489"
+  },
+  "drop_of_blood_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":drop_of_blood_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa78"
+  },
+  "pill_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":pill_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f48a"
+  },
+  "adhesive_bandage_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":adhesive_bandage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa79"
+  },
+  "crutch_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":crutch_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa7c"
+  },
+  "stethoscope_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":stethoscope_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa7a"
+  },
+  "x-ray_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":x-ray_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa7b"
+  },
+  "door_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":door_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6aa"
+  },
+  "elevator_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":elevator_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6d7"
+  },
+  "mirror_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mirror_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9e"
+  },
+  "window_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":window_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa9f"
+  },
+  "bed_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bed_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6cf-fe0f"
+  },
+  "couch_and_lamp_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":couch_and_lamp_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6cb-fe0f"
+  },
+  "chair_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":chair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa91"
+  },
+  "toilet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":toilet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6bd"
+  },
+  "plunger_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":plunger_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa0"
+  },
+  "shower_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shower_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6bf"
+  },
+  "bathtub_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bathtub_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6c1"
+  },
+  "mouse_trap_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":mouse_trap_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa4"
+  },
+  "razor_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":razor_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa92"
+  },
+  "lotion_bottle_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":lotion_bottle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f4"
+  },
+  "safety_pin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":safety_pin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f7"
+  },
+  "broom_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":broom_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f9"
+  },
+  "basket_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":basket_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9fa"
+  },
+  "roll_of_paper_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":roll_of_paper_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9fb"
+  },
+  "bucket_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bucket_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa3"
+  },
+  "soap_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":soap_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9fc"
+  },
+  "bubbles_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":bubbles_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fae7"
+  },
+  "toothbrush_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":toothbrush_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa5"
+  },
+  "sponge_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":sponge_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9fd"
+  },
+  "fire_extinguisher_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":fire_extinguisher_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ef"
+  },
+  "shopping_trolley_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":shopping_trolley_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6d2"
+  },
+  "smoking_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":smoking_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6ac"
+  },
+  "coffin_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":coffin_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26b0-fe0f"
+  },
+  "headstone_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":headstone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa6"
+  },
+  "funeral_urn_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":funeral_urn_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26b1-fe0f"
+  },
+  "nazar_amulet_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":nazar_amulet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ff"
+  },
+  "hamsa_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":hamsa_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faac"
+  },
+  "moyai_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":moyai_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5ff"
+  },
+  "placard_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":placard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa7"
+  },
+  "identification_card_twitter": {
+    "group": "Objects",
+    "keys": [
+      ":identification_card_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faaa"
+  }
+}

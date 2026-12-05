@@ -1,0 +1,1746 @@
+{
+  "earth_africa_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_africa_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30d"
+  },
+  "earth_americas_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_americas_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30e"
+  },
+  "earth_asia_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_asia_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30f"
+  },
+  "globe_with_meridians_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":globe_with_meridians_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f310"
+  },
+  "world_map_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":world_map_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f5fa-fe0f"
+  },
+  "japan_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japan_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f5fe"
+  },
+  "compass_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":compass_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f9ed"
+  },
+  "snow_capped_mountain_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snow_capped_mountain_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d4-fe0f"
+  },
+  "mountain_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26f0-fe0f"
+  },
+  "volcano_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":volcano_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30b"
+  },
+  "mount_fuji_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mount_fuji_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f5fb"
+  },
+  "camping_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":camping_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d5-fe0f"
+  },
+  "beach_with_umbrella_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":beach_with_umbrella_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d6-fe0f"
+  },
+  "desert_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":desert_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3dc-fe0f"
+  },
+  "desert_island_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":desert_island_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3dd-fe0f"
+  },
+  "national_park_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":national_park_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3de-fe0f"
+  },
+  "stadium_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stadium_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3df-fe0f"
+  },
+  "classical_building_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":classical_building_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3db-fe0f"
+  },
+  "building_construction_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":building_construction_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d7-fe0f"
+  },
+  "bricks_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bricks_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f9f1"
+  },
+  "rock_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rock_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1faa8"
+  },
+  "wood_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wood_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1fab5"
+  },
+  "hut_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hut_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6d6"
+  },
+  "house_buildings_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_buildings_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d8-fe0f"
+  },
+  "derelict_house_building_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":derelict_house_building_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3da-fe0f"
+  },
+  "house_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e0"
+  },
+  "house_with_garden_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_with_garden_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e1"
+  },
+  "office_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":office_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e2"
+  },
+  "post_office_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":post_office_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e3"
+  },
+  "european_post_office_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_post_office_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e4"
+  },
+  "hospital_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hospital_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e5"
+  },
+  "bank_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bank_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e6"
+  },
+  "hotel_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotel_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e8"
+  },
+  "love_hotel_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":love_hotel_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3e9"
+  },
+  "convenience_store_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":convenience_store_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3ea"
+  },
+  "school_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":school_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3eb"
+  },
+  "department_store_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":department_store_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3ec"
+  },
+  "factory_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":factory_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3ed"
+  },
+  "japanese_castle_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japanese_castle_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3ef"
+  },
+  "european_castle_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_castle_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3f0"
+  },
+  "wedding_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wedding_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f492"
+  },
+  "tokyo_tower_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tokyo_tower_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f5fc"
+  },
+  "statue_of_liberty_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":statue_of_liberty_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f5fd"
+  },
+  "church_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":church_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26ea"
+  },
+  "mosque_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mosque_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f54c"
+  },
+  "hindu_temple_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hindu_temple_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6d5"
+  },
+  "synagogue_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":synagogue_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f54d"
+  },
+  "shinto_shrine_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":shinto_shrine_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26e9-fe0f"
+  },
+  "kaaba_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":kaaba_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f54b"
+  },
+  "fountain_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fountain_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26f2"
+  },
+  "tent_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tent_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26fa"
+  },
+  "foggy_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":foggy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f301"
+  },
+  "night_with_stars_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":night_with_stars_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f303"
+  },
+  "cityscape_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cityscape_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3d9-fe0f"
+  },
+  "sunrise_over_mountains_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_over_mountains_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f304"
+  },
+  "sunrise_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f305"
+  },
+  "city_sunset_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunset_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f306"
+  },
+  "city_sunrise_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunrise_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f307"
+  },
+  "bridge_at_night_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bridge_at_night_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f309"
+  },
+  "hotsprings_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotsprings_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2668-fe0f"
+  },
+  "carousel_horse_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":carousel_horse_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3a0"
+  },
+  "playground_slide_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":playground_slide_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6dd"
+  },
+  "ferris_wheel_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ferris_wheel_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3a1"
+  },
+  "roller_coaster_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_coaster_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3a2"
+  },
+  "barber_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":barber_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f488"
+  },
+  "circus_tent_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":circus_tent_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3aa"
+  },
+  "steam_locomotive_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":steam_locomotive_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f682"
+  },
+  "railway_car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":railway_car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f683"
+  },
+  "bullettrain_side_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_side_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f684"
+  },
+  "bullettrain_front_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_front_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f685"
+  },
+  "train2_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train2_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f686"
+  },
+  "metro_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":metro_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f687"
+  },
+  "light_rail_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":light_rail_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f688"
+  },
+  "station_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":station_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f689"
+  },
+  "tram_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tram_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68a"
+  },
+  "monorail_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":monorail_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69d"
+  },
+  "mountain_railway_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_railway_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69e"
+  },
+  "train_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68b"
+  },
+  "bus_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bus_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68c"
+  },
+  "oncoming_bus_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_bus_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68d"
+  },
+  "trolleybus_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":trolleybus_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68e"
+  },
+  "minibus_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":minibus_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f690"
+  },
+  "ambulance_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ambulance_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f691"
+  },
+  "fire_engine_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_engine_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f692"
+  },
+  "police_car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":police_car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f693"
+  },
+  "oncoming_police_car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_police_car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f694"
+  },
+  "taxi_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":taxi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f695"
+  },
+  "oncoming_taxi_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_taxi_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f696"
+  },
+  "car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f697"
+  },
+  "oncoming_automobile_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_automobile_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f698"
+  },
+  "blue_car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":blue_car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f699"
+  },
+  "pickup_truck_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":pickup_truck_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6fb"
+  },
+  "truck_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":truck_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69a"
+  },
+  "articulated_lorry_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":articulated_lorry_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69b"
+  },
+  "tractor_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tractor_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69c"
+  },
+  "racing_car_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":racing_car_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3ce-fe0f"
+  },
+  "racing_motorcycle_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":racing_motorcycle_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f3cd-fe0f"
+  },
+  "motor_scooter_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motor_scooter_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f5"
+  },
+  "manual_wheelchair_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":manual_wheelchair_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f9bd"
+  },
+  "motorized_wheelchair_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motorized_wheelchair_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f9bc"
+  },
+  "auto_rickshaw_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":auto_rickshaw_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6fa"
+  },
+  "bike_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bike_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6b2"
+  },
+  "scooter_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":scooter_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f4"
+  },
+  "skateboard_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":skateboard_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f9"
+  },
+  "roller_skate_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_skate_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6fc"
+  },
+  "busstop_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":busstop_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f68f"
+  },
+  "motorway_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motorway_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6e3-fe0f"
+  },
+  "railway_track_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":railway_track_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6e4-fe0f"
+  },
+  "oil_drum_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oil_drum_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6e2-fe0f"
+  },
+  "fuelpump_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fuelpump_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26fd"
+  },
+  "wheel_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wheel_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6de"
+  },
+  "rotating_light_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rotating_light_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a8"
+  },
+  "traffic_light_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":traffic_light_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a5"
+  },
+  "vertical_traffic_light_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":vertical_traffic_light_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a6"
+  },
+  "octagonal_sign_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":octagonal_sign_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6d1"
+  },
+  "construction_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":construction_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a7"
+  },
+  "anchor_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":anchor_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2693"
+  },
+  "ring_buoy_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ring_buoy_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6df"
+  },
+  "boat_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":boat_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26f5"
+  },
+  "canoe_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":canoe_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f6"
+  },
+  "speedboat_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":speedboat_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a4"
+  },
+  "passenger_ship_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":passenger_ship_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f3-fe0f"
+  },
+  "ferry_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ferry_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26f4-fe0f"
+  },
+  "motor_boat_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motor_boat_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6e5-fe0f"
+  },
+  "ship_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ship_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a2"
+  },
+  "airplane_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2708-fe0f"
+  },
+  "small_airplane_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":small_airplane_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6e9-fe0f"
+  },
+  "airplane_departure_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_departure_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6eb"
+  },
+  "airplane_arriving_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_arriving_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6ec"
+  },
+  "parachute_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":parachute_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1fa82"
+  },
+  "seat_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":seat_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f4ba"
+  },
+  "helicopter_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":helicopter_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f681"
+  },
+  "suspension_railway_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":suspension_railway_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f69f"
+  },
+  "mountain_cableway_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_cableway_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a0"
+  },
+  "aerial_tramway_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":aerial_tramway_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6a1"
+  },
+  "satellite_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":satellite_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f0-fe0f"
+  },
+  "rocket_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rocket_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f680"
+  },
+  "flying_saucer_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":flying_saucer_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6f8"
+  },
+  "bellhop_bell_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bellhop_bell_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f6ce-fe0f"
+  },
+  "luggage_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":luggage_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f9f3"
+  },
+  "hourglass_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_facebook:"
+    ],
+    "api": "facebook",
+    "location": "231b"
+  },
+  "hourglass_flowing_sand_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_flowing_sand_facebook:"
+    ],
+    "api": "facebook",
+    "location": "23f3"
+  },
+  "watch_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":watch_facebook:"
+    ],
+    "api": "facebook",
+    "location": "231a"
+  },
+  "alarm_clock_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":alarm_clock_facebook:"
+    ],
+    "api": "facebook",
+    "location": "23f0"
+  },
+  "stopwatch_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stopwatch_facebook:"
+    ],
+    "api": "facebook",
+    "location": "23f1-fe0f"
+  },
+  "timer_clock_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":timer_clock_facebook:"
+    ],
+    "api": "facebook",
+    "location": "23f2-fe0f"
+  },
+  "mantelpiece_clock_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mantelpiece_clock_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f570-fe0f"
+  },
+  "clock12_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock12_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55b"
+  },
+  "clock1230_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1230_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f567"
+  },
+  "clock1_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f550"
+  },
+  "clock130_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock130_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55c"
+  },
+  "clock2_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock2_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f551"
+  },
+  "clock230_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock230_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55d"
+  },
+  "clock3_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock3_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f552"
+  },
+  "clock330_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock330_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55e"
+  },
+  "clock4_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock4_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f553"
+  },
+  "clock430_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock430_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55f"
+  },
+  "clock5_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock5_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f554"
+  },
+  "clock530_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock530_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f560"
+  },
+  "clock6_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock6_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f555"
+  },
+  "clock630_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock630_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f561"
+  },
+  "clock7_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock7_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f556"
+  },
+  "clock730_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock730_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f562"
+  },
+  "clock8_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock8_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f557"
+  },
+  "clock830_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock830_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f563"
+  },
+  "clock9_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock9_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f558"
+  },
+  "clock930_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock930_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f564"
+  },
+  "clock10_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock10_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f559"
+  },
+  "clock1030_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1030_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f565"
+  },
+  "clock11_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock11_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f55a"
+  },
+  "clock1130_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1130_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f566"
+  },
+  "new_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f311"
+  },
+  "waxing_crescent_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waxing_crescent_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f312"
+  },
+  "first_quarter_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f313"
+  },
+  "moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f314"
+  },
+  "full_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f315"
+  },
+  "waning_gibbous_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_gibbous_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f316"
+  },
+  "last_quarter_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f317"
+  },
+  "waning_crescent_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_crescent_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f318"
+  },
+  "crescent_moon_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":crescent_moon_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f319"
+  },
+  "new_moon_with_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_with_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31a"
+  },
+  "first_quarter_moon_with_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_with_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31b"
+  },
+  "last_quarter_moon_with_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_with_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31c"
+  },
+  "thermometer_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":thermometer_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f321-fe0f"
+  },
+  "sunny_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunny_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2600-fe0f"
+  },
+  "full_moon_with_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_with_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31d"
+  },
+  "sun_with_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sun_with_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31e"
+  },
+  "ringed_planet_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ringed_planet_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1fa90"
+  },
+  "star_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2b50"
+  },
+  "star2_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star2_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f31f"
+  },
+  "stars_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stars_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f320"
+  },
+  "milky_way_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":milky_way_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30c"
+  },
+  "cloud_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cloud_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2601-fe0f"
+  },
+  "partly_sunny_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":partly_sunny_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26c5"
+  },
+  "thunder_cloud_and_rain_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":thunder_cloud_and_rain_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26c8-fe0f"
+  },
+  "mostly_sunny_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mostly_sunny_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f324-fe0f"
+  },
+  "barely_sunny_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":barely_sunny_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f325-fe0f"
+  },
+  "partly_sunny_rain_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":partly_sunny_rain_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f326-fe0f"
+  },
+  "rain_cloud_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rain_cloud_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f327-fe0f"
+  },
+  "snow_cloud_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snow_cloud_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f328-fe0f"
+  },
+  "lightning_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":lightning_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f329-fe0f"
+  },
+  "tornado_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tornado_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f32a-fe0f"
+  },
+  "fog_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fog_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f32b-fe0f"
+  },
+  "wind_blowing_face_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wind_blowing_face_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f32c-fe0f"
+  },
+  "cyclone_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cyclone_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f300"
+  },
+  "rainbow_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rainbow_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f308"
+  },
+  "closed_umbrella_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":closed_umbrella_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f302"
+  },
+  "umbrella_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2602-fe0f"
+  },
+  "umbrella_with_rain_drops_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_with_rain_drops_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2614"
+  },
+  "umbrella_on_ground_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_on_ground_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26f1-fe0f"
+  },
+  "zap_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":zap_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26a1"
+  },
+  "snowflake_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowflake_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2744-fe0f"
+  },
+  "snowman_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2603-fe0f"
+  },
+  "snowman_without_snow_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_without_snow_facebook:"
+    ],
+    "api": "facebook",
+    "location": "26c4"
+  },
+  "comet_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":comet_facebook:"
+    ],
+    "api": "facebook",
+    "location": "2604-fe0f"
+  },
+  "fire_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f525"
+  },
+  "droplet_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":droplet_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f4a7"
+  },
+  "ocean_facebook": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ocean_facebook:"
+    ],
+    "api": "facebook",
+    "location": "1f30a"
+  }
+}

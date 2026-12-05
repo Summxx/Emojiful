@@ -28,6 +28,7 @@ import com.cleanroommc.modularui.widgets.layout.Flow;
 import com.cleanroommc.modularui.widgets.layout.Grid;
 import com.cleanroommc.modularui.widgets.textfield.TextFieldWidget;
 import com.gtnewhorizons.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.ClientHandler;
 import com.gtnewhorizons.emojiful.Constants;
 import com.gtnewhorizons.emojiful.api.Emoji;
 
@@ -44,13 +45,21 @@ public class EmojiMenuScreen extends CustomModularScreen {
     private static final int CELL = 18;
     private static final int CELL_GAP = 2;
 
+    private static final int ROW_ALL = 0;
+    private static final int ROW_FAVORITES = 1;
+    /**
+     * Only this many cells are shown at once, so a search over the whole list stays smooth. Every emoji is still
+     * reachable by typing or by picking its category.
+     */
+    private static final int MAX_CELLS = 1200;
+
     private static final int PANEL_FILL = 0xE0101010;
     private static final int PANEL_BORDER = 0xFF5A5A5A;
-    private static final int SEPARATOR = 0xFF2A2A2A;
     private static final int NAV_TITLE_FILL = 0xD0202020;
     private static final int NAV_ROW_SELECTED = 0x20FFFFFF;
     private static final int NAV_ROW_HOVER = 0x40FFFFFF;
     private static final int CELL_FILL = 0x20FFFFFF;
+    private static final int CELL_FAVORITE = 0x305EA8FF;
     private static final int CELL_HOVER = 0x40FFFFFF;
     private static final int TEXT = 0xFFE8E8E8;
     private static final int TEXT_MUTED = 0xFFAAAAAA;
@@ -65,6 +74,8 @@ public class EmojiMenuScreen extends CustomModularScreen {
     private String query;
     private String lastText;
     private int selectedCategory;
+    private volatile int shownCount;
+    private volatile int matchedCount;
 
     public EmojiMenuScreen() {
         super(Constants.MOD_ID);
@@ -106,8 +117,9 @@ public class EmojiMenuScreen extends CustomModularScreen {
 
         panel.child(IKey.lang("emojiful.menu.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
         panel.child(
-                IKey.str(I18n.format("emojiful.menu.count", Constants.EMOJI_LIST.size())).asWidget().right(19)
-                        .top((TOOLBAR_H - 8) / 2).color(TEXT_MUTED));
+                new ToolbarButton(I18n.format("emojiful.menu.online"), () -> ClientHandler.openPackBrowser()).left(58)
+                        .top(2).size(46, 12));
+        panel.child(Flow.row().size(130, 10).right(19).top((TOOLBAR_H - 10) / 2).overlay(new CountLabel()));
         panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
 
         Flow navTitle = Flow.row().size(SIDEBAR_W, TOOLBAR_H).left(1).top(TOOLBAR_H + 1)
@@ -166,15 +178,16 @@ public class EmojiMenuScreen extends CustomModularScreen {
             if (emoji.keys.isEmpty()) {
                 continue;
             }
-            this.buttons.add(new EmojiButton(emoji));
+            this.buttons.add(new EmojiButton(this, emoji));
         }
         return this.buttons;
     }
 
     private List<CategoryRow> buildRows() {
-        this.rows.add(new CategoryRow(this, 0, I18n.format("emojiful.menu.all")));
+        this.rows.add(new CategoryRow(this, ROW_ALL, I18n.format("emojiful.menu.all")));
+        this.rows.add(new CategoryRow(this, ROW_FAVORITES, I18n.format("emojiful.menu.favorites")));
         for (int i = 0; i < ClientEmojiHandler.CATEGORIES.size(); ++i) {
-            this.rows.add(new CategoryRow(this, i + 1, ClientEmojiHandler.CATEGORIES.get(i).name()));
+            this.rows.add(new CategoryRow(this, i + 2, ClientEmojiHandler.CATEGORIES.get(i).name()));
         }
         return this.rows;
     }
@@ -186,6 +199,14 @@ public class EmojiMenuScreen extends CustomModularScreen {
         this.selectedCategory = index;
         this.updateRows();
         this.applyFilter();
+    }
+
+    private void toggleFavorite(EmojiButton button) {
+        EmojiFavorites.toggle(button.emoji);
+        button.refreshFavorite();
+        if (this.selectedCategory == ROW_FAVORITES) {
+            this.applyFilter();
+        }
     }
 
     private void updateRows() {
@@ -202,12 +223,22 @@ public class EmojiMenuScreen extends CustomModularScreen {
             return;
         }
         String search = this.query == null ? "" : this.query.toLowerCase(Locale.ROOT).trim();
-        String category = this.selectedCategory == 0 ? null
-                : ClientEmojiHandler.CATEGORIES.get(this.selectedCategory - 1).name();
+        String category = this.selectedCategory > ROW_FAVORITES
+                ? ClientEmojiHandler.CATEGORIES.get(this.selectedCategory - 2).name()
+                : null;
+        boolean favoritesOnly = this.selectedCategory == ROW_FAVORITES;
+        int matched = 0;
         for (EmojiButton button : this.buttons) {
-            boolean visible = (category == null || category.equals(button.emoji.group)) && button.matches(search);
-            button.setEnabled(visible);
+            boolean inSection = favoritesOnly ? EmojiFavorites.contains(button.emoji)
+                    : category == null || category.equals(button.emoji.group);
+            boolean matches = inSection && button.matches(search);
+            if (matches) {
+                ++matched;
+            }
+            button.setEnabled(matches && matched <= MAX_CELLS);
         }
+        this.matchedCount = matched;
+        this.shownCount = Math.min(matched, MAX_CELLS);
         this.grid.scheduleResize();
     }
 
@@ -224,6 +255,36 @@ public class EmojiMenuScreen extends CustomModularScreen {
         String trimmed = minecraft.fontRenderer.trimStringToWidth(text, width);
         return trimmed.length() == text.length() ? trimmed
                 : minecraft.fontRenderer.trimStringToWidth(text, width - 6) + "..";
+    }
+
+    private final class CountLabel implements IDrawable {
+
+        @Override
+        public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
+            int shown = EmojiMenuScreen.this.shownCount;
+            int matched = EmojiMenuScreen.this.matchedCount;
+            String text = shown < matched ? I18n.format("emojiful.menu.count_limited", shown, matched)
+                    : I18n.format("emojiful.menu.count", matched);
+            Minecraft minecraft = Minecraft.getMinecraft();
+            minecraft.fontRenderer.drawStringWithShadow(
+                    text,
+                    x + width - minecraft.fontRenderer.getStringWidth(text),
+                    y + 1,
+                    TEXT_MUTED);
+        }
+    }
+
+    private static final class ToolbarButton extends ButtonWidget<ToolbarButton> {
+
+        private ToolbarButton(String label, Runnable action) {
+            background(new Rectangle().color(CELL_FILL));
+            hoverBackground(new Rectangle().color(CELL_HOVER));
+            child(IKey.str(label).asWidget().left(4).top(3).color(TEXT));
+            onMouseTapped(mouseButton -> {
+                action.run();
+                return true;
+            });
+        }
     }
 
     private static final class CategoryRow extends ButtonWidget<CategoryRow> {
@@ -251,27 +312,43 @@ public class EmojiMenuScreen extends CustomModularScreen {
         private final Emoji emoji;
         private final String searchText;
 
-        private EmojiButton(Emoji emoji) {
+        private EmojiButton(EmojiMenuScreen screen, Emoji emoji) {
             this.emoji = emoji;
-            String key = emoji.getShorterString();
-            StringBuilder text = new StringBuilder(emoji.name == null ? "" : emoji.name.toLowerCase(Locale.ROOT));
-            for (String candidate : emoji.keys) {
-                text.append(' ').append(candidate.toLowerCase(Locale.ROOT));
-            }
-            this.searchText = text.toString();
+            this.searchText = searchText(emoji);
             size(CELL);
             background(new Rectangle().color(CELL_FILL));
             hoverBackground(new Rectangle().color(CELL_HOVER));
             overlay(new EmojiIcon(emoji));
-            addTooltipLine(key);
+            addTooltipLine(emoji.name);
+            for (String key : emoji.keys) {
+                addTooltipLine(key);
+            }
+            addTooltipLine(I18n.format("emojiful.menu.favorite"));
+            this.refreshFavorite();
             onMouseTapped(mouseButton -> {
-                sendEmoji(key);
+                if (mouseButton == 1) {
+                    screen.toggleFavorite(this);
+                } else {
+                    sendEmoji(emoji.getShorterString());
+                }
                 return true;
             });
         }
 
+        private void refreshFavorite() {
+            background(new Rectangle().color(EmojiFavorites.contains(this.emoji) ? CELL_FAVORITE : CELL_FILL));
+        }
+
         private boolean matches(String query) {
             return query.isEmpty() || this.searchText.contains(query);
+        }
+
+        private static String searchText(Emoji emoji) {
+            StringBuilder text = new StringBuilder(emoji.name == null ? "" : emoji.name.toLowerCase(Locale.ROOT));
+            for (String candidate : emoji.keys) {
+                text.append(' ').append(candidate.toLowerCase(Locale.ROOT));
+            }
+            return text.toString();
         }
     }
 

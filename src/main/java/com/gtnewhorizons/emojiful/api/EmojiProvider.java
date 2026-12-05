@@ -13,8 +13,30 @@ public final class EmojiProvider {
     public static final String TWEMOJI = "twemoji";
     public static final String EMOJIPEDIA = "emojipedia";
     public static final String EMOJIDB = "emojidb";
+    public static final String JSDELIVR = "jsdelivr";
+    public static final String OPENMOJI = "openmoji";
+    public static final String JOYPIXELS = "joypixels";
+    public static final String APPLE = "apple";
+    public static final String GOOGLE = "google";
+    public static final String TWITTER = "twitter";
+    public static final String FACEBOOK = "facebook";
+    public static final String EMOJICDN = "emojicdn";
 
-    private static final List<String> NAMES = Arrays.asList(GITHUB, DISCORD, GTNH, TWEMOJI, EMOJIPEDIA, EMOJIDB);
+    private static final List<String> NAMES = Arrays.asList(
+            GITHUB,
+            DISCORD,
+            GTNH,
+            TWEMOJI,
+            EMOJIPEDIA,
+            EMOJIDB,
+            JSDELIVR,
+            OPENMOJI,
+            JOYPIXELS,
+            APPLE,
+            GOOGLE,
+            TWITTER,
+            FACEBOOK,
+            EMOJICDN);
 
     private EmojiProvider() {}
 
@@ -42,6 +64,30 @@ public final class EmojiProvider {
                 case EMOJIDB:
                     emoji = new EmojiFromEmojidb();
                     break;
+                case JSDELIVR:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.JSDELIVR, false, false);
+                    break;
+                case OPENMOJI:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.OPENMOJI, true, false);
+                    break;
+                case JOYPIXELS:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.JOYPIXELS, false, false);
+                    break;
+                case APPLE:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.APPLE, false, false);
+                    break;
+                case GOOGLE:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.GOOGLE, false, false);
+                    break;
+                case TWITTER:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.TWITTER, false, false);
+                    break;
+                case FACEBOOK:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.FACEBOOK, false, false);
+                    break;
+                case EMOJICDN:
+                    emoji = new EmojiFromCdn(EmojiFromCdn.EMOJICDN, false, true);
+                    break;
                 default:
                     return null;
             }
@@ -50,6 +96,8 @@ public final class EmojiProvider {
             ((EmojiFromGithub) emoji).location = definition.location;
         } else if (emoji instanceof EmojiFromDiscord) {
             ((EmojiFromDiscord) emoji).animated = definition.animated;
+        } else if (emoji instanceof EmojiFromCdn) {
+            ((EmojiFromCdn) emoji).location = definition.location;
         }
         return emoji;
     }

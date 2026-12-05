@@ -1,0 +1,682 @@
+{
+  "jack_o_lantern_apple": {
+    "group": "Activities",
+    "keys": [
+      ":jack_o_lantern_apple:"
+    ],
+    "api": "apple",
+    "location": "1f383"
+  },
+  "christmas_tree_apple": {
+    "group": "Activities",
+    "keys": [
+      ":christmas_tree_apple:"
+    ],
+    "api": "apple",
+    "location": "1f384"
+  },
+  "fireworks_apple": {
+    "group": "Activities",
+    "keys": [
+      ":fireworks_apple:"
+    ],
+    "api": "apple",
+    "location": "1f386"
+  },
+  "sparkler_apple": {
+    "group": "Activities",
+    "keys": [
+      ":sparkler_apple:"
+    ],
+    "api": "apple",
+    "location": "1f387"
+  },
+  "firecracker_apple": {
+    "group": "Activities",
+    "keys": [
+      ":firecracker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9e8"
+  },
+  "sparkles_apple": {
+    "group": "Activities",
+    "keys": [
+      ":sparkles_apple:"
+    ],
+    "api": "apple",
+    "location": "2728"
+  },
+  "balloon_apple": {
+    "group": "Activities",
+    "keys": [
+      ":balloon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f388"
+  },
+  "tada_apple": {
+    "group": "Activities",
+    "keys": [
+      ":tada_apple:"
+    ],
+    "api": "apple",
+    "location": "1f389"
+  },
+  "confetti_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":confetti_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38a"
+  },
+  "tanabata_tree_apple": {
+    "group": "Activities",
+    "keys": [
+      ":tanabata_tree_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38b"
+  },
+  "bamboo_apple": {
+    "group": "Activities",
+    "keys": [
+      ":bamboo_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38d"
+  },
+  "dolls_apple": {
+    "group": "Activities",
+    "keys": [
+      ":dolls_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38e"
+  },
+  "flags_apple": {
+    "group": "Activities",
+    "keys": [
+      ":flags_apple:"
+    ],
+    "api": "apple",
+    "location": "1f38f"
+  },
+  "wind_chime_apple": {
+    "group": "Activities",
+    "keys": [
+      ":wind_chime_apple:"
+    ],
+    "api": "apple",
+    "location": "1f390"
+  },
+  "rice_scene_apple": {
+    "group": "Activities",
+    "keys": [
+      ":rice_scene_apple:"
+    ],
+    "api": "apple",
+    "location": "1f391"
+  },
+  "red_envelope_apple": {
+    "group": "Activities",
+    "keys": [
+      ":red_envelope_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9e7"
+  },
+  "ribbon_apple": {
+    "group": "Activities",
+    "keys": [
+      ":ribbon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f380"
+  },
+  "gift_apple": {
+    "group": "Activities",
+    "keys": [
+      ":gift_apple:"
+    ],
+    "api": "apple",
+    "location": "1f381"
+  },
+  "reminder_ribbon_apple": {
+    "group": "Activities",
+    "keys": [
+      ":reminder_ribbon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f397-fe0f"
+  },
+  "admission_tickets_apple": {
+    "group": "Activities",
+    "keys": [
+      ":admission_tickets_apple:"
+    ],
+    "api": "apple",
+    "location": "1f39f-fe0f"
+  },
+  "ticket_apple": {
+    "group": "Activities",
+    "keys": [
+      ":ticket_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ab"
+  },
+  "medal_apple": {
+    "group": "Activities",
+    "keys": [
+      ":medal_apple:"
+    ],
+    "api": "apple",
+    "location": "1f396-fe0f"
+  },
+  "trophy_apple": {
+    "group": "Activities",
+    "keys": [
+      ":trophy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c6"
+  },
+  "sports_medal_apple": {
+    "group": "Activities",
+    "keys": [
+      ":sports_medal_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c5"
+  },
+  "first_place_medal_apple": {
+    "group": "Activities",
+    "keys": [
+      ":first_place_medal_apple:"
+    ],
+    "api": "apple",
+    "location": "1f947"
+  },
+  "second_place_medal_apple": {
+    "group": "Activities",
+    "keys": [
+      ":second_place_medal_apple:"
+    ],
+    "api": "apple",
+    "location": "1f948"
+  },
+  "third_place_medal_apple": {
+    "group": "Activities",
+    "keys": [
+      ":third_place_medal_apple:"
+    ],
+    "api": "apple",
+    "location": "1f949"
+  },
+  "soccer_apple": {
+    "group": "Activities",
+    "keys": [
+      ":soccer_apple:"
+    ],
+    "api": "apple",
+    "location": "26bd"
+  },
+  "baseball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":baseball_apple:"
+    ],
+    "api": "apple",
+    "location": "26be"
+  },
+  "softball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":softball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94e"
+  },
+  "basketball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":basketball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c0"
+  },
+  "volleyball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":volleyball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3d0"
+  },
+  "football_apple": {
+    "group": "Activities",
+    "keys": [
+      ":football_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c8"
+  },
+  "rugby_football_apple": {
+    "group": "Activities",
+    "keys": [
+      ":rugby_football_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3c9"
+  },
+  "tennis_apple": {
+    "group": "Activities",
+    "keys": [
+      ":tennis_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3be"
+  },
+  "flying_disc_apple": {
+    "group": "Activities",
+    "keys": [
+      ":flying_disc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94f"
+  },
+  "bowling_apple": {
+    "group": "Activities",
+    "keys": [
+      ":bowling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3b3"
+  },
+  "cricket_bat_and_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":cricket_bat_and_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3cf"
+  },
+  "field_hockey_stick_and_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":field_hockey_stick_and_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3d1"
+  },
+  "ice_hockey_stick_and_puck_apple": {
+    "group": "Activities",
+    "keys": [
+      ":ice_hockey_stick_and_puck_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3d2"
+  },
+  "lacrosse_apple": {
+    "group": "Activities",
+    "keys": [
+      ":lacrosse_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94d"
+  },
+  "table_tennis_paddle_and_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":table_tennis_paddle_and_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3d3"
+  },
+  "badminton_racquet_and_shuttlecock_apple": {
+    "group": "Activities",
+    "keys": [
+      ":badminton_racquet_and_shuttlecock_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3f8"
+  },
+  "boxing_glove_apple": {
+    "group": "Activities",
+    "keys": [
+      ":boxing_glove_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94a"
+  },
+  "martial_arts_uniform_apple": {
+    "group": "Activities",
+    "keys": [
+      ":martial_arts_uniform_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94b"
+  },
+  "goal_net_apple": {
+    "group": "Activities",
+    "keys": [
+      ":goal_net_apple:"
+    ],
+    "api": "apple",
+    "location": "1f945"
+  },
+  "golf_apple": {
+    "group": "Activities",
+    "keys": [
+      ":golf_apple:"
+    ],
+    "api": "apple",
+    "location": "26f3"
+  },
+  "ice_skate_apple": {
+    "group": "Activities",
+    "keys": [
+      ":ice_skate_apple:"
+    ],
+    "api": "apple",
+    "location": "26f8-fe0f"
+  },
+  "fishing_pole_and_fish_apple": {
+    "group": "Activities",
+    "keys": [
+      ":fishing_pole_and_fish_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3a3"
+  },
+  "diving_mask_apple": {
+    "group": "Activities",
+    "keys": [
+      ":diving_mask_apple:"
+    ],
+    "api": "apple",
+    "location": "1f93f"
+  },
+  "running_shirt_with_sash_apple": {
+    "group": "Activities",
+    "keys": [
+      ":running_shirt_with_sash_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3bd"
+  },
+  "ski_apple": {
+    "group": "Activities",
+    "keys": [
+      ":ski_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3bf"
+  },
+  "sled_apple": {
+    "group": "Activities",
+    "keys": [
+      ":sled_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6f7"
+  },
+  "curling_stone_apple": {
+    "group": "Activities",
+    "keys": [
+      ":curling_stone_apple:"
+    ],
+    "api": "apple",
+    "location": "1f94c"
+  },
+  "dart_apple": {
+    "group": "Activities",
+    "keys": [
+      ":dart_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3af"
+  },
+  "yo-yo_apple": {
+    "group": "Activities",
+    "keys": [
+      ":yo-yo_apple:"
+    ],
+    "api": "apple",
+    "location": "1fa80"
+  },
+  "kite_apple": {
+    "group": "Activities",
+    "keys": [
+      ":kite_apple:"
+    ],
+    "api": "apple",
+    "location": "1fa81"
+  },
+  "gun_apple": {
+    "group": "Activities",
+    "keys": [
+      ":gun_apple:"
+    ],
+    "api": "apple",
+    "location": "1f52b"
+  },
+  "8ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":8ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3b1"
+  },
+  "crystal_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":crystal_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f52e"
+  },
+  "magic_wand_apple": {
+    "group": "Activities",
+    "keys": [
+      ":magic_wand_apple:"
+    ],
+    "api": "apple",
+    "location": "1fa84"
+  },
+  "video_game_apple": {
+    "group": "Activities",
+    "keys": [
+      ":video_game_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ae"
+  },
+  "joystick_apple": {
+    "group": "Activities",
+    "keys": [
+      ":joystick_apple:"
+    ],
+    "api": "apple",
+    "location": "1f579-fe0f"
+  },
+  "slot_machine_apple": {
+    "group": "Activities",
+    "keys": [
+      ":slot_machine_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3b0"
+  },
+  "game_die_apple": {
+    "group": "Activities",
+    "keys": [
+      ":game_die_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3b2"
+  },
+  "jigsaw_apple": {
+    "group": "Activities",
+    "keys": [
+      ":jigsaw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9e9"
+  },
+  "teddy_bear_apple": {
+    "group": "Activities",
+    "keys": [
+      ":teddy_bear_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9f8"
+  },
+  "pinata_apple": {
+    "group": "Activities",
+    "keys": [
+      ":pinata_apple:"
+    ],
+    "api": "apple",
+    "location": "1fa85"
+  },
+  "mirror_ball_apple": {
+    "group": "Activities",
+    "keys": [
+      ":mirror_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1faa9"
+  },
+  "nesting_dolls_apple": {
+    "group": "Activities",
+    "keys": [
+      ":nesting_dolls_apple:"
+    ],
+    "api": "apple",
+    "location": "1fa86"
+  },
+  "spades_apple": {
+    "group": "Activities",
+    "keys": [
+      ":spades_apple:"
+    ],
+    "api": "apple",
+    "location": "2660-fe0f"
+  },
+  "hearts_apple": {
+    "group": "Activities",
+    "keys": [
+      ":hearts_apple:"
+    ],
+    "api": "apple",
+    "location": "2665-fe0f"
+  },
+  "diamonds_apple": {
+    "group": "Activities",
+    "keys": [
+      ":diamonds_apple:"
+    ],
+    "api": "apple",
+    "location": "2666-fe0f"
+  },
+  "clubs_apple": {
+    "group": "Activities",
+    "keys": [
+      ":clubs_apple:"
+    ],
+    "api": "apple",
+    "location": "2663-fe0f"
+  },
+  "chess_pawn_apple": {
+    "group": "Activities",
+    "keys": [
+      ":chess_pawn_apple:"
+    ],
+    "api": "apple",
+    "location": "265f-fe0f"
+  },
+  "black_joker_apple": {
+    "group": "Activities",
+    "keys": [
+      ":black_joker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f0cf"
+  },
+  "mahjong_apple": {
+    "group": "Activities",
+    "keys": [
+      ":mahjong_apple:"
+    ],
+    "api": "apple",
+    "location": "1f004"
+  },
+  "flower_playing_cards_apple": {
+    "group": "Activities",
+    "keys": [
+      ":flower_playing_cards_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3b4"
+  },
+  "performing_arts_apple": {
+    "group": "Activities",
+    "keys": [
+      ":performing_arts_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3ad"
+  },
+  "frame_with_picture_apple": {
+    "group": "Activities",
+    "keys": [
+      ":frame_with_picture_apple:"
+    ],
+    "api": "apple",
+    "location": "1f5bc-fe0f"
+  },
+  "art_apple": {
+    "group": "Activities",
+    "keys": [
+      ":art_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3a8"
+  },
+  "thread_apple": {
+    "group": "Activities",
+    "keys": [
+      ":thread_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9f5"
+  },
+  "sewing_needle_apple": {
+    "group": "Activities",
+    "keys": [
+      ":sewing_needle_apple:"
+    ],
+    "api": "apple",
+    "location": "1faa1"
+  },
+  "yarn_apple": {
+    "group": "Activities",
+    "keys": [
+      ":yarn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9f6"
+  },
+  "knot_apple": {
+    "group": "Activities",
+    "keys": [
+      ":knot_apple:"
+    ],
+    "api": "apple",
+    "location": "1faa2"
+  }
+}

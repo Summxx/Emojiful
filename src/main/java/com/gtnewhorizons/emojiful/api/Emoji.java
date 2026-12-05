@@ -11,6 +11,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
+import java.util.Queue;
+import java.util.concurrent.ConcurrentLinkedQueue;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.regex.Pattern;
 
@@ -36,35 +40,68 @@ public class Emoji {
             "textures/gui/26d4.png");
 
     private static final AtomicInteger UID = new AtomicInteger(0);
+    private static final int MAX_CONCURRENT_LOADS = 6;
+    private static final Queue<Emoji> WAITING = new ConcurrentLinkedQueue<>();
+    private static final AtomicInteger RUNNING = new AtomicInteger(0);
     private static final Pattern RESOURCE_PATH = Pattern.compile("[a-z0-9_.-]+:[a-z0-9/._-]+");
+    private static final ExecutorService LOADERS = Executors.newFixedThreadPool(4, task -> {
+        Thread thread = new Thread(task, "Emojiful Emoji Loader");
+        thread.setDaemon(true);
+        return thread;
+    });
 
     public String name;
     public String group;
     public List<String> keys = new ArrayList<>();
     public String url;
     public String path;
+    public File cacheDirectory;
     public boolean deleteOldTexture;
     public List<EmojiTexture> img = new ArrayList<>();
     public List<ResourceLocation> frames = new ArrayList<>();
     public boolean finishedLoading;
 
     private boolean loading;
+    private boolean queued;
 
+    /**
+     * Starts loading the texture, but only a handful of emojis at a time so a menu with thousands of emojis streams its
+     * textures in instead of downloading all of them at once.
+     */
     public void checkLoad() {
         if (loading || finishedLoading) {
             return;
         }
-        loading = true;
-        Thread thread = new Thread("Emojiful Emoji Loader #" + UID.incrementAndGet()) {
-
-            @Override
-            public void run() {
-                List<Pair<BufferedImage, Integer>> loaded = readFrames();
-                Minecraft.getMinecraft().func_152344_a(() -> Emoji.this.register(loaded));
+        if (RUNNING.get() >= MAX_CONCURRENT_LOADS) {
+            if (!queued) {
+                queued = true;
+                WAITING.add(this);
             }
-        };
-        thread.setDaemon(true);
-        thread.start();
+            return;
+        }
+        startLoad();
+    }
+
+    private void startLoad() {
+        loading = true;
+        queued = false;
+        RUNNING.incrementAndGet();
+        LOADERS.execute(() -> {
+            List<Pair<BufferedImage, Integer>> loaded = readFrames();
+            Minecraft.getMinecraft().func_152344_a(() -> Emoji.this.register(loaded));
+        });
+    }
+
+    private static void drain() {
+        while (RUNNING.get() < MAX_CONCURRENT_LOADS) {
+            Emoji next = WAITING.poll();
+            if (next == null) {
+                return;
+            }
+            if (!next.loading && !next.finishedLoading) {
+                next.startLoad();
+            }
+        }
     }
 
     public ResourceLocation getResourceLocationForBinding() {
@@ -109,7 +146,7 @@ public class Emoji {
     private List<Pair<BufferedImage, Integer>> readFrames() {
         try {
             if (isRemote()) {
-                File cache = EmojiCache.resolve(name);
+                File cache = EmojiCache.resolve(cacheDirectory, name);
                 if (!cache.isFile()) {
                     download(cache);
                 }
@@ -165,6 +202,15 @@ public class Emoji {
     }
 
     private void register(List<Pair<BufferedImage, Integer>> loaded) {
+        try {
+            registerFrames(loaded);
+        } finally {
+            RUNNING.decrementAndGet();
+            drain();
+        }
+    }
+
+    private void registerFrames(List<Pair<BufferedImage, Integer>> loaded) {
         finishedLoading = true;
         if (loaded == null || loaded.isEmpty()) {
             frames = new ArrayList<>(Collections.singletonList(error_texture));
@@ -176,7 +222,7 @@ public class Emoji {
             EmojiTexture texture = new EmojiTexture(entry.getKey());
             ResourceLocation location = new ResourceLocation(
                     Constants.MOD_ID,
-                    "textures/emoji/" + safeName() + "_" + UID.incrementAndGet() + "_" + frame);
+                    "textures/emoji/" + safeName() + "_" + UID.incrementAndGet() + "_" + frame + ".png");
             Minecraft.getMinecraft().getTextureManager().loadTexture(location, texture);
             img.add(texture);
             for (int i = 0; i < Math.max(1, entry.getValue()); ++i) {

@@ -1,0 +1,1310 @@
+{
+  "grinning": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grinning:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f600"
+  },
+  "smiley": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiley:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f603"
+  },
+  "smile": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smile:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f604"
+  },
+  "grin": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grin:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f601"
+  },
+  "laughing": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":laughing:",
+      ":satisfied:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f606"
+  },
+  "sweat_smile": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat_smile:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f605"
+  },
+  "rolling_on_the_floor_laughing": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":rolling_on_the_floor_laughing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f923"
+  },
+  "joy": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":joy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f602"
+  },
+  "slightly_smiling_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":slightly_smiling_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f642"
+  },
+  "upside_down_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":upside_down_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f643"
+  },
+  "melting_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":melting_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae0"
+  },
+  "wink": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":wink:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f609"
+  },
+  "blush": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":blush:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60a"
+  },
+  "innocent": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":innocent:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f607"
+  },
+  "smiling_face_with_3_hearts": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_face_with_3_hearts:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f970"
+  },
+  "heart_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60d"
+  },
+  "star-struck": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":star-struck:",
+      ":grinning_face_with_star_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f929"
+  },
+  "kissing_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f618"
+  },
+  "kissing": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f617"
+  },
+  "relaxed": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":relaxed:"
+    ],
+    "api": "jsdelivr",
+    "location": "263a"
+  },
+  "kissing_closed_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_closed_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61a"
+  },
+  "kissing_smiling_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_smiling_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f619"
+  },
+  "smiling_face_with_tear": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_face_with_tear:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f972"
+  },
+  "yum": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yum:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60b"
+  },
+  "stuck_out_tongue": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61b"
+  },
+  "stuck_out_tongue_winking_eye": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue_winking_eye:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61c"
+  },
+  "zany_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zany_face:",
+      ":grinning_face_with_one_large_and_one_small_eye:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92a"
+  },
+  "stuck_out_tongue_closed_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":stuck_out_tongue_closed_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61d"
+  },
+  "money_mouth_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":money_mouth_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f911"
+  },
+  "hugging_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hugging_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f917"
+  },
+  "face_with_hand_over_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_hand_over_mouth:",
+      ":smiling_face_with_smiling_eyes_and_hand_covering_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92d"
+  },
+  "face_with_open_eyes_and_hand_over_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_open_eyes_and_hand_over_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae2"
+  },
+  "face_with_peeking_eye": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_peeking_eye:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae3"
+  },
+  "shushing_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":shushing_face:",
+      ":face_with_finger_covering_closed_lips:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92b"
+  },
+  "thinking_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":thinking_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f914"
+  },
+  "saluting_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":saluting_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae1"
+  },
+  "zipper_mouth_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zipper_mouth_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f910"
+  },
+  "face_with_raised_eyebrow": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_raised_eyebrow:",
+      ":face_with_one_eyebrow_raised:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f928"
+  },
+  "neutral_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":neutral_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f610"
+  },
+  "expressionless": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":expressionless:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f611"
+  },
+  "no_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":no_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f636"
+  },
+  "dotted_line_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dotted_line_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae5"
+  },
+  "face_in_clouds": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_in_clouds:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f636-200d-1f32b-fe0f"
+  },
+  "smirk": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smirk:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60f"
+  },
+  "unamused": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":unamused:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f612"
+  },
+  "face_with_rolling_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_rolling_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f644"
+  },
+  "grimacing": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":grimacing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62c"
+  },
+  "face_exhaling": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_exhaling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62e-200d-1f4a8"
+  },
+  "lying_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":lying_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f925"
+  },
+  "relieved": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":relieved:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60c"
+  },
+  "pensive": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pensive:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f614"
+  },
+  "sleepy": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sleepy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62a"
+  },
+  "drooling_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":drooling_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f924"
+  },
+  "sleeping": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sleeping:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f634"
+  },
+  "mask": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":mask:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f637"
+  },
+  "face_with_thermometer": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_thermometer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f912"
+  },
+  "face_with_head_bandage": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_head_bandage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f915"
+  },
+  "nauseated_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":nauseated_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f922"
+  },
+  "face_vomiting": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_vomiting:",
+      ":face_with_open_mouth_vomiting:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92e"
+  },
+  "sneezing_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sneezing_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f927"
+  },
+  "hot_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hot_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f975"
+  },
+  "cold_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cold_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f976"
+  },
+  "woozy_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":woozy_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f974"
+  },
+  "dizzy_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dizzy_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f635"
+  },
+  "face_with_spiral_eyes": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_spiral_eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f635-200d-1f4ab"
+  },
+  "exploding_head": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":exploding_head:",
+      ":shocked_face_with_exploding_head:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92f"
+  },
+  "face_with_cowboy_hat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_cowboy_hat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f920"
+  },
+  "partying_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":partying_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f973"
+  },
+  "disguised_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disguised_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f978"
+  },
+  "sunglasses": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sunglasses:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f60e"
+  },
+  "nerd_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":nerd_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f913"
+  },
+  "face_with_monocle": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_monocle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d0"
+  },
+  "confused": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":confused:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f615"
+  },
+  "face_with_diagonal_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_diagonal_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae4"
+  },
+  "worried": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":worried:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61f"
+  },
+  "slightly_frowning_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":slightly_frowning_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f641"
+  },
+  "white_frowning_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":white_frowning_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "2639"
+  },
+  "open_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":open_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62e"
+  },
+  "hushed": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hushed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62f"
+  },
+  "astonished": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":astonished:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f632"
+  },
+  "flushed": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":flushed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f633"
+  },
+  "pleading_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pleading_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f97a"
+  },
+  "face_holding_back_tears": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_holding_back_tears:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f979"
+  },
+  "frowning": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":frowning:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f626"
+  },
+  "anguished": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":anguished:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f627"
+  },
+  "fearful": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":fearful:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f628"
+  },
+  "cold_sweat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cold_sweat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f630"
+  },
+  "disappointed_relieved": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disappointed_relieved:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f625"
+  },
+  "cry": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cry:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f622"
+  },
+  "sob": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sob:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62d"
+  },
+  "scream": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":scream:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f631"
+  },
+  "confounded": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":confounded:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f616"
+  },
+  "persevere": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":persevere:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f623"
+  },
+  "disappointed": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":disappointed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f61e"
+  },
+  "sweat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f613"
+  },
+  "weary": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":weary:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f629"
+  },
+  "tired_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":tired_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f62b"
+  },
+  "yawning_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yawning_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f971"
+  },
+  "triumph": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":triumph:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f624"
+  },
+  "rage": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":rage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f621"
+  },
+  "angry": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":angry:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f620"
+  },
+  "face_with_symbols_on_mouth": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":face_with_symbols_on_mouth:",
+      ":serious_face_with_symbols_covering_mouth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f92c"
+  },
+  "smiling_imp": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiling_imp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f608"
+  },
+  "imp": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":imp:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47f"
+  },
+  "skull": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":skull:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f480"
+  },
+  "skull_and_crossbones": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":skull_and_crossbones:"
+    ],
+    "api": "jsdelivr",
+    "location": "2620"
+  },
+  "hankey": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hankey:",
+      ":poop:",
+      ":shit:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a9"
+  },
+  "clown_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":clown_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f921"
+  },
+  "japanese_ogre": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":japanese_ogre:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f479"
+  },
+  "japanese_goblin": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":japanese_goblin:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47a"
+  },
+  "ghost": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":ghost:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47b"
+  },
+  "alien": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":alien:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47d"
+  },
+  "space_invader": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":space_invader:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47e"
+  },
+  "robot_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":robot_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f916"
+  },
+  "smiley_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smiley_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63a"
+  },
+  "smile_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smile_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f638"
+  },
+  "joy_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":joy_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f639"
+  },
+  "heart_eyes_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_eyes_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63b"
+  },
+  "smirk_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":smirk_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63c"
+  },
+  "kissing_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kissing_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63d"
+  },
+  "scream_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":scream_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f640"
+  },
+  "crying_cat_face": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":crying_cat_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63f"
+  },
+  "pouting_cat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":pouting_cat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f63e"
+  },
+  "see_no_evil": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":see_no_evil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f648"
+  },
+  "hear_no_evil": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hear_no_evil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f649"
+  },
+  "speak_no_evil": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":speak_no_evil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64a"
+  },
+  "love_letter": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":love_letter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f48c"
+  },
+  "cupid": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":cupid:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f498"
+  },
+  "gift_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":gift_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49d"
+  },
+  "sparkling_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sparkling_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f496"
+  },
+  "heartpulse": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heartpulse:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f497"
+  },
+  "heartbeat": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heartbeat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f493"
+  },
+  "revolving_hearts": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":revolving_hearts:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49e"
+  },
+  "two_hearts": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":two_hearts:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f495"
+  },
+  "heart_decoration": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_decoration:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49f"
+  },
+  "heavy_heart_exclamation_mark_ornament": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heavy_heart_exclamation_mark_ornament:"
+    ],
+    "api": "jsdelivr",
+    "location": "2763"
+  },
+  "broken_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":broken_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f494"
+  },
+  "heart_on_fire": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart_on_fire:"
+    ],
+    "api": "jsdelivr",
+    "location": "2764-fe0f-200d-1f525"
+  },
+  "mending_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":mending_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "2764-fe0f-200d-1fa79"
+  },
+  "heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "2764"
+  },
+  "orange_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":orange_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9e1"
+  },
+  "yellow_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":yellow_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49b"
+  },
+  "green_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":green_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49a"
+  },
+  "blue_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":blue_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f499"
+  },
+  "purple_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":purple_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f49c"
+  },
+  "brown_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":brown_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f90e"
+  },
+  "black_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":black_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f5a4"
+  },
+  "white_heart": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":white_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f90d"
+  },
+  "kiss": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":kiss:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f48b"
+  },
+  "100": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":100:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4af"
+  },
+  "anger": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":anger:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a2"
+  },
+  "boom": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":boom:",
+      ":collision:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a5"
+  },
+  "dizzy": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dizzy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4ab"
+  },
+  "sweat_drops": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":sweat_drops:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a6"
+  },
+  "dash": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":dash:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a8"
+  },
+  "hole": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":hole:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f573"
+  },
+  "speech_balloon": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":speech_balloon:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4ac"
+  },
+  "eye-in-speech-bubble": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":eye-in-speech-bubble:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f441-200d-1f5e8"
+  },
+  "left_speech_bubble": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":left_speech_bubble:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f5e8"
+  },
+  "right_anger_bubble": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":right_anger_bubble:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f5ef"
+  },
+  "thought_balloon": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":thought_balloon:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4ad"
+  },
+  "zzz": {
+    "group": "Smileys & Emotion",
+    "keys": [
+      ":zzz:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a4"
+  }
+}

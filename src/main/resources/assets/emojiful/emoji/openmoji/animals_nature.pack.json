@@ -1,0 +1,1186 @@
+{
+  "monkey_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F435"
+  },
+  "monkey_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":monkey_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F412"
+  },
+  "gorilla_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":gorilla_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98D"
+  },
+  "orangutan_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":orangutan_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A7"
+  },
+  "dog_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F436"
+  },
+  "dog2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dog2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F415"
+  },
+  "guide_dog_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":guide_dog_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9AE"
+  },
+  "service_dog_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":service_dog_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F415-200D-1F9BA"
+  },
+  "poodle_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":poodle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F429"
+  },
+  "wolf_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wolf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43A"
+  },
+  "fox_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fox_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98A"
+  },
+  "raccoon_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":raccoon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F99D"
+  },
+  "cat_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F431"
+  },
+  "cat2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cat2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F408"
+  },
+  "black_cat_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":black_cat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F408-200D-2B1B"
+  },
+  "lion_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lion_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F981"
+  },
+  "tiger_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42F"
+  },
+  "tiger2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tiger2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F405"
+  },
+  "leopard_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leopard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F406"
+  },
+  "horse_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":horse_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F434"
+  },
+  "moose_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":moose_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FACE"
+  },
+  "donkey_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":donkey_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FACF"
+  },
+  "racehorse_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":racehorse_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40E"
+  },
+  "unicorn_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":unicorn_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F984"
+  },
+  "zebra_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":zebra_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F993"
+  },
+  "deer_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98C"
+  },
+  "bison_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bison_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9AC"
+  },
+  "cow_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42E"
+  },
+  "ox_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ox_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F402"
+  },
+  "water_buffalo_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":water_buffalo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F403"
+  },
+  "cow2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cow2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F404"
+  },
+  "pig_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F437"
+  },
+  "pig2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F416"
+  },
+  "boar_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":boar_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F417"
+  },
+  "pig_nose_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":pig_nose_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43D"
+  },
+  "ram_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ram_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40F"
+  },
+  "sheep_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sheep_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F411"
+  },
+  "goat_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":goat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F410"
+  },
+  "dromedary_camel_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dromedary_camel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42A"
+  },
+  "camel_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":camel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42B"
+  },
+  "llama_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":llama_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F999"
+  },
+  "giraffe_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":giraffe_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F992"
+  },
+  "elephant_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":elephant_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F418"
+  },
+  "mammoth_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mammoth_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A3"
+  },
+  "rhinoceros_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rhinoceros_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98F"
+  },
+  "hippopotamus_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hippopotamus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F99B"
+  },
+  "mouse_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42D"
+  },
+  "mouse2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mouse2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F401"
+  },
+  "rat_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F400"
+  },
+  "hamster_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hamster_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F439"
+  },
+  "rabbit_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F430"
+  },
+  "rabbit2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rabbit2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F407"
+  },
+  "beaver_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beaver_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9AB"
+  },
+  "hedgehog_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hedgehog_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F994"
+  },
+  "bat_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F987"
+  },
+  "bear_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bear_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43B"
+  },
+  "polar_bear_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":polar_bear_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43B-200D-2744-FE0F"
+  },
+  "koala_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":koala_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F428"
+  },
+  "panda_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":panda_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43C"
+  },
+  "sloth_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sloth_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A5"
+  },
+  "otter_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":otter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A6"
+  },
+  "skunk_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":skunk_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A8"
+  },
+  "kangaroo_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":kangaroo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F998"
+  },
+  "badger_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":badger_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A1"
+  },
+  "feet_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F43E"
+  },
+  "turkey_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turkey_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F983"
+  },
+  "chicken_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":chicken_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F414"
+  },
+  "rooster_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rooster_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F413"
+  },
+  "hatching_chick_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatching_chick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F423"
+  },
+  "baby_chick_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":baby_chick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F424"
+  },
+  "hatched_chick_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hatched_chick_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F425"
+  },
+  "bird_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bird_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F426"
+  },
+  "penguin_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":penguin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F427"
+  },
+  "eagle_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":eagle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F985"
+  },
+  "duck_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":duck_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F986"
+  },
+  "swan_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":swan_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A2"
+  },
+  "owl_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":owl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F989"
+  },
+  "dodo_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dodo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A4"
+  },
+  "feather_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":feather_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB6"
+  },
+  "flamingo_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":flamingo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A9"
+  },
+  "peacock_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":peacock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F99A"
+  },
+  "parrot_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":parrot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F99C"
+  },
+  "wing_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FABD"
+  },
+  "black_bird_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":black_bird_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F426-200D-2B1B"
+  },
+  "goose_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":goose_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FABF"
+  },
+  "phoenix_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":phoenix_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F426-200D-1F525"
+  },
+  "frog_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":frog_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F438"
+  },
+  "crocodile_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":crocodile_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40A"
+  },
+  "turtle_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":turtle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F422"
+  },
+  "lizard_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lizard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98E"
+  },
+  "snake_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snake_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40D"
+  },
+  "dragon_face_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F432"
+  },
+  "dragon_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dragon_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F409"
+  },
+  "sauropod_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sauropod_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F995"
+  },
+  "t-rex_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":t-rex_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F996"
+  },
+  "whale_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F433"
+  },
+  "whale2_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":whale2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40B"
+  },
+  "dolphin_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":dolphin_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F42C"
+  },
+  "seal_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seal_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9AD"
+  },
+  "fish_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fish_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41F"
+  },
+  "tropical_fish_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tropical_fish_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F420"
+  },
+  "blowfish_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blowfish_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F421"
+  },
+  "shark_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shark_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F988"
+  },
+  "octopus_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":octopus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F419"
+  },
+  "shell_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shell_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41A"
+  },
+  "coral_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":coral_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB8"
+  },
+  "jellyfish_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":jellyfish_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FABC"
+  },
+  "snail_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":snail_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F40C"
+  },
+  "butterfly_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":butterfly_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F98B"
+  },
+  "bug_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bug_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41B"
+  },
+  "ant_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ant_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41C"
+  },
+  "bee_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bee_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41D"
+  },
+  "beetle_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":beetle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB2"
+  },
+  "ladybug_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ladybug_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F41E"
+  },
+  "cricket_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cricket_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F997"
+  },
+  "cockroach_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cockroach_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB3"
+  },
+  "scorpion_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":scorpion_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F982"
+  },
+  "mosquito_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mosquito_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F99F"
+  },
+  "fly_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fly_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB0"
+  },
+  "worm_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":worm_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB1"
+  },
+  "microbe_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":microbe_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9A0"
+  },
+  "bouquet_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":bouquet_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F490"
+  },
+  "cherry_blossom_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cherry_blossom_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F338"
+  },
+  "white_flower_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":white_flower_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4AE"
+  },
+  "lotus_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":lotus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB7"
+  },
+  "rose_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":rose_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F339"
+  },
+  "wilted_flower_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":wilted_flower_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F940"
+  },
+  "hibiscus_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hibiscus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F33A"
+  },
+  "sunflower_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":sunflower_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F33B"
+  },
+  "blossom_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":blossom_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F33C"
+  },
+  "tulip_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":tulip_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F337"
+  },
+  "hyacinth_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":hyacinth_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FABB"
+  },
+  "seedling_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":seedling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F331"
+  },
+  "potted_plant_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":potted_plant_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB4"
+  },
+  "evergreen_tree_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":evergreen_tree_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F332"
+  },
+  "deciduous_tree_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":deciduous_tree_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F333"
+  },
+  "palm_tree_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":palm_tree_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F334"
+  },
+  "cactus_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":cactus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F335"
+  },
+  "ear_of_rice_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":ear_of_rice_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F33E"
+  },
+  "herb_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":herb_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F33F"
+  },
+  "shamrock_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":shamrock_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "2618"
+  },
+  "four_leaf_clover_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":four_leaf_clover_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F340"
+  },
+  "maple_leaf_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":maple_leaf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F341"
+  },
+  "fallen_leaf_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":fallen_leaf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F342"
+  },
+  "leaves_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":leaves_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F343"
+  },
+  "empty_nest_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":empty_nest_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAB9"
+  },
+  "nest_with_eggs_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":nest_with_eggs_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FABA"
+  },
+  "mushroom_openmoji": {
+    "group": "Animals & Nature",
+    "keys": [
+      ":mushroom_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F344"
+  }
+}

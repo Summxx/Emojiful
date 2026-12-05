@@ -1,0 +1,2986 @@
+{
+  "wave_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":wave_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44B"
+  },
+  "raised_back_of_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_back_of_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91A"
+  },
+  "hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "270B"
+  },
+  "spock-hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":spock-hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F596"
+  },
+  "rightwards_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF1"
+  },
+  "leftwards_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF2"
+  },
+  "palm_down_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_down_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF3"
+  },
+  "palm_up_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_up_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF4"
+  },
+  "leftwards_pushing_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_pushing_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF7"
+  },
+  "rightwards_pushing_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_pushing_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF8"
+  },
+  "ok_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44C"
+  },
+  "pinched_fingers_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pinched_fingers_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F90C"
+  },
+  "pinching_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pinching_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F90F"
+  },
+  "crossed_fingers_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":crossed_fingers_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91E"
+  },
+  "hand_with_index_finger_and_thumb_crossed_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_with_index_finger_and_thumb_crossed_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF0"
+  },
+  "i_love_you_hand_sign_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":i_love_you_hand_sign_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91F"
+  },
+  "the_horns_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":the_horns_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F918"
+  },
+  "call_me_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":call_me_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F919"
+  },
+  "point_left_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":point_left_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F448"
+  },
+  "point_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":point_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F449"
+  },
+  "point_up_2_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_2_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F446"
+  },
+  "middle_finger_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":middle_finger_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F595"
+  },
+  "point_down_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":point_down_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F447"
+  },
+  "index_pointing_at_the_viewer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":index_pointing_at_the_viewer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF5"
+  },
+  "+1_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":+1_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44D"
+  },
+  "-1_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":-1_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44E"
+  },
+  "fist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":fist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "270A"
+  },
+  "facepunch_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":facepunch_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44A"
+  },
+  "left-facing_fist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":left-facing_fist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91B"
+  },
+  "right-facing_fist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":right-facing_fist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91C"
+  },
+  "clap_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":clap_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F44F"
+  },
+  "raised_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64C"
+  },
+  "heart_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":heart_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAF6"
+  },
+  "open_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":open_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F450"
+  },
+  "palms_up_together_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":palms_up_together_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F932"
+  },
+  "handshake_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":handshake_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F91D"
+  },
+  "pray_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pray_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64F"
+  },
+  "nail_care_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":nail_care_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F485"
+  },
+  "selfie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":selfie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F933"
+  },
+  "muscle_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":muscle_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F4AA"
+  },
+  "mechanical_arm_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_arm_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BE"
+  },
+  "mechanical_leg_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_leg_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BF"
+  },
+  "leg_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":leg_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B5"
+  },
+  "foot_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":foot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B6"
+  },
+  "ear_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F442"
+  },
+  "ear_with_hearing_aid_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_with_hearing_aid_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9BB"
+  },
+  "nose_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":nose_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F443"
+  },
+  "brain_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":brain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9E0"
+  },
+  "anatomical_heart_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":anatomical_heart_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC0"
+  },
+  "lungs_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":lungs_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC1"
+  },
+  "tooth_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":tooth_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B7"
+  },
+  "bone_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bone_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B4"
+  },
+  "eyes_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":eyes_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F440"
+  },
+  "tongue_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":tongue_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F445"
+  },
+  "lips_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":lips_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F444"
+  },
+  "biting_lip_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":biting_lip_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAE6"
+  },
+  "baby_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":baby_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F476"
+  },
+  "child_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":child_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D2"
+  },
+  "boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F466"
+  },
+  "girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F467"
+  },
+  "adult_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":adult_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1"
+  },
+  "person_with_blond_hair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_blond_hair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F471"
+  },
+  "man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468"
+  },
+  "bearded_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bearded_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D4"
+  },
+  "man_with_beard_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_beard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D4-200D-2642-FE0F"
+  },
+  "woman_with_beard_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_beard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D4-200D-2640-FE0F"
+  },
+  "red_haired_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9B0"
+  },
+  "curly_haired_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9B1"
+  },
+  "white_haired_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9B3"
+  },
+  "bald_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9B2"
+  },
+  "woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469"
+  },
+  "red_haired_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9B0"
+  },
+  "red_haired_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9B0"
+  },
+  "curly_haired_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9B1"
+  },
+  "curly_haired_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9B1"
+  },
+  "white_haired_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9B3"
+  },
+  "white_haired_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9B3"
+  },
+  "bald_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9B2"
+  },
+  "bald_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9B2"
+  },
+  "blond-haired-woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F471-200D-2640-FE0F"
+  },
+  "blond-haired-man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F471-200D-2642-FE0F"
+  },
+  "older_adult_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":older_adult_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D3"
+  },
+  "older_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":older_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F474"
+  },
+  "older_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":older_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F475"
+  },
+  "person_frowning_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_frowning_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64D"
+  },
+  "man-frowning_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-frowning_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64D-200D-2642-FE0F"
+  },
+  "woman-frowning_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-frowning_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64D-200D-2640-FE0F"
+  },
+  "person_with_pouting_face_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_pouting_face_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64E"
+  },
+  "man-pouting_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-pouting_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64E-200D-2642-FE0F"
+  },
+  "woman-pouting_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-pouting_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64E-200D-2640-FE0F"
+  },
+  "no_good_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":no_good_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F645"
+  },
+  "man-gesturing-no_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-no_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F645-200D-2642-FE0F"
+  },
+  "woman-gesturing-no_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-no_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F645-200D-2640-FE0F"
+  },
+  "ok_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F646"
+  },
+  "man-gesturing-ok_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-ok_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F646-200D-2642-FE0F"
+  },
+  "woman-gesturing-ok_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-ok_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F646-200D-2640-FE0F"
+  },
+  "information_desk_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":information_desk_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F481"
+  },
+  "man-tipping-hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-tipping-hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F481-200D-2642-FE0F"
+  },
+  "woman-tipping-hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-tipping-hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F481-200D-2640-FE0F"
+  },
+  "raising_hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":raising_hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64B"
+  },
+  "man-raising-hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-raising-hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64B-200D-2642-FE0F"
+  },
+  "woman-raising-hand_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-raising-hand_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F64B-200D-2640-FE0F"
+  },
+  "deaf_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CF"
+  },
+  "deaf_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CF-200D-2642-FE0F"
+  },
+  "deaf_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CF-200D-2640-FE0F"
+  },
+  "bow_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bow_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F647"
+  },
+  "man-bowing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bowing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F647-200D-2642-FE0F"
+  },
+  "woman-bowing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bowing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F647-200D-2640-FE0F"
+  },
+  "face_palm_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":face_palm_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F926"
+  },
+  "man-facepalming_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-facepalming_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F926-200D-2642-FE0F"
+  },
+  "woman-facepalming_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-facepalming_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F926-200D-2640-FE0F"
+  },
+  "shrug_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":shrug_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F937"
+  },
+  "man-shrugging_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-shrugging_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F937-200D-2642-FE0F"
+  },
+  "woman-shrugging_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-shrugging_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F937-200D-2640-FE0F"
+  },
+  "health_worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":health_worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-2695-FE0F"
+  },
+  "male-doctor_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-doctor_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-2695-FE0F"
+  },
+  "female-doctor_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-doctor_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2695-FE0F"
+  },
+  "student_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":student_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F393"
+  },
+  "male-student_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-student_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F393"
+  },
+  "female-student_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-student_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F393"
+  },
+  "teacher_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":teacher_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F3EB"
+  },
+  "male-teacher_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-teacher_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F3EB"
+  },
+  "female-teacher_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-teacher_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F3EB"
+  },
+  "judge_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":judge_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-2696-FE0F"
+  },
+  "male-judge_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-judge_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-2696-FE0F"
+  },
+  "female-judge_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-judge_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2696-FE0F"
+  },
+  "farmer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":farmer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F33E"
+  },
+  "male-farmer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-farmer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F33E"
+  },
+  "female-farmer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-farmer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F33E"
+  },
+  "cook_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":cook_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F373"
+  },
+  "male-cook_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-cook_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F373"
+  },
+  "female-cook_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-cook_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F373"
+  },
+  "mechanic_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanic_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F527"
+  },
+  "male-mechanic_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-mechanic_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F527"
+  },
+  "female-mechanic_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-mechanic_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F527"
+  },
+  "factory_worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":factory_worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F3ED"
+  },
+  "male-factory-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-factory-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F3ED"
+  },
+  "female-factory-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-factory-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F3ED"
+  },
+  "office_worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":office_worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F4BC"
+  },
+  "male-office-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-office-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F4BC"
+  },
+  "female-office-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-office-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F4BC"
+  },
+  "scientist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":scientist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F52C"
+  },
+  "male-scientist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-scientist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F52C"
+  },
+  "female-scientist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-scientist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F52C"
+  },
+  "technologist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":technologist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F4BB"
+  },
+  "male-technologist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-technologist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F4BB"
+  },
+  "female-technologist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-technologist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F4BB"
+  },
+  "singer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":singer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F3A4"
+  },
+  "male-singer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-singer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F3A4"
+  },
+  "female-singer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-singer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F3A4"
+  },
+  "artist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":artist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F3A8"
+  },
+  "male-artist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-artist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F3A8"
+  },
+  "female-artist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-artist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F3A8"
+  },
+  "pilot_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pilot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-2708-FE0F"
+  },
+  "male-pilot_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-pilot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-2708-FE0F"
+  },
+  "female-pilot_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-pilot_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2708-FE0F"
+  },
+  "astronaut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":astronaut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F680"
+  },
+  "male-astronaut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-astronaut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F680"
+  },
+  "female-astronaut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-astronaut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F680"
+  },
+  "firefighter_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":firefighter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F692"
+  },
+  "male-firefighter_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-firefighter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F692"
+  },
+  "female-firefighter_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-firefighter_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F692"
+  },
+  "cop_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":cop_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46E"
+  },
+  "male-police-officer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-police-officer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46E-200D-2642-FE0F"
+  },
+  "female-police-officer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-police-officer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46E-200D-2640-FE0F"
+  },
+  "male-detective_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-detective_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F575-FE0F-200D-2642-FE0F"
+  },
+  "female-detective_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-detective_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F575-FE0F-200D-2640-FE0F"
+  },
+  "guardsman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":guardsman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F482"
+  },
+  "male-guard_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-guard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F482-200D-2642-FE0F"
+  },
+  "female-guard_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-guard_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F482-200D-2640-FE0F"
+  },
+  "ninja_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":ninja_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F977"
+  },
+  "construction_worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":construction_worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F477"
+  },
+  "male-construction-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male-construction-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F477-200D-2642-FE0F"
+  },
+  "female-construction-worker_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female-construction-worker_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F477-200D-2640-FE0F"
+  },
+  "person_with_crown_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_crown_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC5"
+  },
+  "prince_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":prince_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F934"
+  },
+  "princess_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":princess_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F478"
+  },
+  "man_with_turban_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_turban_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F473"
+  },
+  "man-wearing-turban_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wearing-turban_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F473-200D-2642-FE0F"
+  },
+  "woman-wearing-turban_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wearing-turban_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F473-200D-2640-FE0F"
+  },
+  "man_with_gua_pi_mao_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_gua_pi_mao_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F472"
+  },
+  "person_with_headscarf_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_headscarf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D5"
+  },
+  "person_in_tuxedo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_tuxedo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F935"
+  },
+  "man_in_tuxedo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_tuxedo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F935-200D-2642-FE0F"
+  },
+  "woman_in_tuxedo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_tuxedo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F935-200D-2640-FE0F"
+  },
+  "bride_with_veil_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bride_with_veil_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F470"
+  },
+  "man_with_veil_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_veil_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F470-200D-2642-FE0F"
+  },
+  "woman_with_veil_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_veil_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F470-200D-2640-FE0F"
+  },
+  "pregnant_woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F930"
+  },
+  "pregnant_man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC3"
+  },
+  "pregnant_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC4"
+  },
+  "breast-feeding_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":breast-feeding_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F931"
+  },
+  "woman_feeding_baby_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_feeding_baby_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F37C"
+  },
+  "man_feeding_baby_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_feeding_baby_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F37C"
+  },
+  "person_feeding_baby_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_feeding_baby_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F37C"
+  },
+  "angel_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":angel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F47C"
+  },
+  "santa_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":santa_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F385"
+  },
+  "mrs_claus_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mrs_claus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F936"
+  },
+  "mx_claus_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mx_claus_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F384"
+  },
+  "superhero_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":superhero_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B8"
+  },
+  "male_superhero_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_superhero_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B8-200D-2642-FE0F"
+  },
+  "female_superhero_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_superhero_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B8-200D-2640-FE0F"
+  },
+  "supervillain_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":supervillain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B9"
+  },
+  "male_supervillain_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_supervillain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B9-200D-2642-FE0F"
+  },
+  "female_supervillain_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_supervillain_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9B9-200D-2640-FE0F"
+  },
+  "mage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D9"
+  },
+  "male_mage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_mage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D9-200D-2642-FE0F"
+  },
+  "female_mage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_mage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D9-200D-2640-FE0F"
+  },
+  "fairy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":fairy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DA"
+  },
+  "male_fairy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_fairy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DA-200D-2642-FE0F"
+  },
+  "female_fairy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_fairy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DA-200D-2640-FE0F"
+  },
+  "vampire_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":vampire_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DB"
+  },
+  "male_vampire_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_vampire_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DB-200D-2642-FE0F"
+  },
+  "female_vampire_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_vampire_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DB-200D-2640-FE0F"
+  },
+  "merperson_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":merperson_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DC"
+  },
+  "merman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":merman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DC-200D-2642-FE0F"
+  },
+  "mermaid_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mermaid_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DC-200D-2640-FE0F"
+  },
+  "elf_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":elf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DD"
+  },
+  "male_elf_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_elf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DD-200D-2642-FE0F"
+  },
+  "female_elf_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_elf_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DD-200D-2640-FE0F"
+  },
+  "genie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":genie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DE"
+  },
+  "male_genie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_genie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DE-200D-2642-FE0F"
+  },
+  "female_genie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_genie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DE-200D-2640-FE0F"
+  },
+  "zombie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":zombie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DF"
+  },
+  "male_zombie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":male_zombie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DF-200D-2642-FE0F"
+  },
+  "female_zombie_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":female_zombie_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9DF-200D-2640-FE0F"
+  },
+  "troll_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":troll_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CC"
+  },
+  "massage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":massage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F486"
+  },
+  "man-getting-massage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-massage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F486-200D-2642-FE0F"
+  },
+  "woman-getting-massage_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-massage_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F486-200D-2640-FE0F"
+  },
+  "haircut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":haircut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F487"
+  },
+  "man-getting-haircut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-haircut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F487-200D-2642-FE0F"
+  },
+  "woman-getting-haircut_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-haircut_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F487-200D-2640-FE0F"
+  },
+  "walking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":walking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6"
+  },
+  "man-walking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-walking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6-200D-2642-FE0F"
+  },
+  "woman-walking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-walking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6-200D-2640-FE0F"
+  },
+  "person_walking_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_walking_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6-200D-27A1-FE0F"
+  },
+  "woman_walking_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_walking_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6-200D-2640-FE0F-200D-27A1-FE0F"
+  },
+  "man_walking_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_walking_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B6-200D-2642-FE0F-200D-27A1-FE0F"
+  },
+  "standing_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":standing_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CD"
+  },
+  "man_standing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_standing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CD-200D-2642-FE0F"
+  },
+  "woman_standing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_standing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CD-200D-2640-FE0F"
+  },
+  "kneeling_person_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":kneeling_person_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE"
+  },
+  "man_kneeling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE-200D-2642-FE0F"
+  },
+  "woman_kneeling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE-200D-2640-FE0F"
+  },
+  "person_kneeling_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_kneeling_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE-200D-27A1-FE0F"
+  },
+  "woman_kneeling_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE-200D-2640-FE0F-200D-27A1-FE0F"
+  },
+  "man_kneeling_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9CE-200D-2642-FE0F-200D-27A1-FE0F"
+  },
+  "person_with_probing_cane_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_probing_cane_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9AF"
+  },
+  "person_with_white_cane_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_white_cane_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9AF-200D-27A1-FE0F"
+  },
+  "man_with_probing_cane_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_probing_cane_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9AF"
+  },
+  "man_with_white_cane_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_white_cane_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9AF-200D-27A1-FE0F"
+  },
+  "woman_with_probing_cane_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_probing_cane_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9AF"
+  },
+  "woman_with_white_cane_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_white_cane_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9AF-200D-27A1-FE0F"
+  },
+  "person_in_motorized_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9BC"
+  },
+  "person_in_motorized_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9BC-200D-27A1-FE0F"
+  },
+  "man_in_motorized_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9BC"
+  },
+  "man_in_motorized_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9BC-200D-27A1-FE0F"
+  },
+  "woman_in_motorized_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9BC"
+  },
+  "woman_in_motorized_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9BC-200D-27A1-FE0F"
+  },
+  "person_in_manual_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9BD"
+  },
+  "person_in_manual_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9BD-200D-27A1-FE0F"
+  },
+  "man_in_manual_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9BD"
+  },
+  "man_in_manual_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F9BD-200D-27A1-FE0F"
+  },
+  "woman_in_manual_wheelchair_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9BD"
+  },
+  "woman_in_manual_wheelchair_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F9BD-200D-27A1-FE0F"
+  },
+  "runner_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":runner_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3"
+  },
+  "man-running_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-running_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3-200D-2642-FE0F"
+  },
+  "woman-running_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-running_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3-200D-2640-FE0F"
+  },
+  "person_running_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_running_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3-200D-27A1-FE0F"
+  },
+  "woman_running_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_running_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3-200D-2640-FE0F-200D-27A1-FE0F"
+  },
+  "man_running_facing_right_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_running_facing_right_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C3-200D-2642-FE0F-200D-27A1-FE0F"
+  },
+  "dancer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":dancer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F483"
+  },
+  "man_dancing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_dancing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F57A"
+  },
+  "dancers_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":dancers_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46F"
+  },
+  "men-with-bunny-ears-partying_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":men-with-bunny-ears-partying_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46F-200D-2642-FE0F"
+  },
+  "women-with-bunny-ears-partying_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":women-with-bunny-ears-partying_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46F-200D-2640-FE0F"
+  },
+  "person_in_steamy_room_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_steamy_room_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D6"
+  },
+  "man_in_steamy_room_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_steamy_room_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D6-200D-2642-FE0F"
+  },
+  "woman_in_steamy_room_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_steamy_room_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D6-200D-2640-FE0F"
+  },
+  "person_climbing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_climbing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D7"
+  },
+  "man_climbing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_climbing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D7-200D-2642-FE0F"
+  },
+  "woman_climbing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_climbing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D7-200D-2640-FE0F"
+  },
+  "fencer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":fencer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93A"
+  },
+  "horse_racing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":horse_racing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C7"
+  },
+  "snowboarder_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":snowboarder_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C2"
+  },
+  "man-golfing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-golfing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CC-FE0F-200D-2642-FE0F"
+  },
+  "woman-golfing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-golfing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CC-FE0F-200D-2640-FE0F"
+  },
+  "surfer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":surfer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C4"
+  },
+  "man-surfing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-surfing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C4-200D-2642-FE0F"
+  },
+  "woman-surfing_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-surfing_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3C4-200D-2640-FE0F"
+  },
+  "rowboat_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":rowboat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A3"
+  },
+  "man-rowing-boat_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-rowing-boat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A3-200D-2642-FE0F"
+  },
+  "woman-rowing-boat_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-rowing-boat_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6A3-200D-2640-FE0F"
+  },
+  "swimmer_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":swimmer_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CA"
+  },
+  "man-swimming_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-swimming_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CA-200D-2642-FE0F"
+  },
+  "woman-swimming_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-swimming_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CA-200D-2640-FE0F"
+  },
+  "man-bouncing-ball_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bouncing-ball_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26F9-FE0F-200D-2642-FE0F"
+  },
+  "woman-bouncing-ball_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bouncing-ball_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "26F9-FE0F-200D-2640-FE0F"
+  },
+  "man-lifting-weights_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-lifting-weights_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CB-FE0F-200D-2642-FE0F"
+  },
+  "woman-lifting-weights_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-lifting-weights_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F3CB-FE0F-200D-2640-FE0F"
+  },
+  "bicyclist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bicyclist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B4"
+  },
+  "man-biking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-biking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B4-200D-2642-FE0F"
+  },
+  "woman-biking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-biking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B4-200D-2640-FE0F"
+  },
+  "mountain_bicyclist_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":mountain_bicyclist_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B5"
+  },
+  "man-mountain-biking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-mountain-biking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B5-200D-2642-FE0F"
+  },
+  "woman-mountain-biking_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-mountain-biking_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6B5-200D-2640-FE0F"
+  },
+  "person_doing_cartwheel_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_doing_cartwheel_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F938"
+  },
+  "man-cartwheeling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-cartwheeling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F938-200D-2642-FE0F"
+  },
+  "woman-cartwheeling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-cartwheeling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F938-200D-2640-FE0F"
+  },
+  "wrestlers_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":wrestlers_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93C"
+  },
+  "man-wrestling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wrestling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93C-200D-2642-FE0F"
+  },
+  "woman-wrestling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wrestling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93C-200D-2640-FE0F"
+  },
+  "water_polo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":water_polo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93D"
+  },
+  "man-playing-water-polo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-water-polo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93D-200D-2642-FE0F"
+  },
+  "woman-playing-water-polo_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-water-polo_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93D-200D-2640-FE0F"
+  },
+  "handball_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":handball_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93E"
+  },
+  "man-playing-handball_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-handball_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93E-200D-2642-FE0F"
+  },
+  "woman-playing-handball_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-handball_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F93E-200D-2640-FE0F"
+  },
+  "juggling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":juggling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F939"
+  },
+  "man-juggling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-juggling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F939-200D-2642-FE0F"
+  },
+  "woman-juggling_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-juggling_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F939-200D-2640-FE0F"
+  },
+  "person_in_lotus_position_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_lotus_position_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D8"
+  },
+  "man_in_lotus_position_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_lotus_position_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D8-200D-2642-FE0F"
+  },
+  "woman_in_lotus_position_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_lotus_position_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D8-200D-2640-FE0F"
+  },
+  "bath_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bath_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6C0"
+  },
+  "sleeping_accommodation_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":sleeping_accommodation_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F6CC"
+  },
+  "people_holding_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":people_holding_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F91D-200D-1F9D1"
+  },
+  "two_women_holding_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":two_women_holding_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46D"
+  },
+  "man_and_woman_holding_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man_and_woman_holding_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46B"
+  },
+  "two_men_holding_hands_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":two_men_holding_hands_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46C"
+  },
+  "couplekiss_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":couplekiss_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F48F"
+  },
+  "woman-kiss-man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2764-FE0F-200D-1F48B-200D-1F468"
+  },
+  "man-kiss-man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-kiss-man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-2764-FE0F-200D-1F48B-200D-1F468"
+  },
+  "woman-kiss-woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2764-FE0F-200D-1F48B-200D-1F469"
+  },
+  "couple_with_heart_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":couple_with_heart_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F491"
+  },
+  "woman-heart-man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2764-FE0F-200D-1F468"
+  },
+  "man-heart-man_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-heart-man_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-2764-FE0F-200D-1F468"
+  },
+  "woman-heart-woman_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-woman_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-2764-FE0F-200D-1F469"
+  },
+  "man-woman-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F469-200D-1F466"
+  },
+  "man-woman-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F469-200D-1F467"
+  },
+  "man-woman-girl-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F469-200D-1F467-200D-1F466"
+  },
+  "man-woman-boy-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F469-200D-1F466-200D-1F466"
+  },
+  "man-woman-girl-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F469-200D-1F467-200D-1F467"
+  },
+  "man-man-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F468-200D-1F466"
+  },
+  "man-man-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F468-200D-1F467"
+  },
+  "man-man-girl-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F468-200D-1F467-200D-1F466"
+  },
+  "man-man-boy-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F468-200D-1F466-200D-1F466"
+  },
+  "man-man-girl-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F468-200D-1F467-200D-1F467"
+  },
+  "woman-woman-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F469-200D-1F466"
+  },
+  "woman-woman-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F469-200D-1F467"
+  },
+  "woman-woman-girl-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F469-200D-1F467-200D-1F466"
+  },
+  "woman-woman-boy-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F469-200D-1F466-200D-1F466"
+  },
+  "woman-woman-girl-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F469-200D-1F467-200D-1F467"
+  },
+  "man-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F466"
+  },
+  "man-boy-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F466-200D-1F466"
+  },
+  "man-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F467"
+  },
+  "man-girl-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F467-200D-1F466"
+  },
+  "man-girl-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F468-200D-1F467-200D-1F467"
+  },
+  "woman-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F466"
+  },
+  "woman-boy-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F466-200D-1F466"
+  },
+  "woman-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F467"
+  },
+  "woman-girl-boy_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-boy_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F467-200D-1F466"
+  },
+  "woman-girl-girl_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-girl_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F469-200D-1F467-200D-1F467"
+  },
+  "bust_in_silhouette_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":bust_in_silhouette_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F464"
+  },
+  "busts_in_silhouette_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":busts_in_silhouette_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F465"
+  },
+  "people_hugging_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":people_hugging_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1FAC2"
+  },
+  "family_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":family_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F46A"
+  },
+  "family_adult_adult_child_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_adult_child_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9D1-200D-1F9D2"
+  },
+  "family_adult_adult_child_child_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_adult_child_child_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9D1-200D-1F9D2-200D-1F9D2"
+  },
+  "family_adult_child_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_child_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9D2"
+  },
+  "family_adult_child_child_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":family_adult_child_child_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F9D1-200D-1F9D2-200D-1F9D2"
+  },
+  "footprints_openmoji": {
+    "group": "People & Body",
+    "keys": [
+      ":footprints_openmoji:"
+    ],
+    "api": "openmoji",
+    "location": "1F463"
+  }
+}

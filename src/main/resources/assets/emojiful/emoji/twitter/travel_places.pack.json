@@ -1,0 +1,1746 @@
+{
+  "earth_africa_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_africa_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30d"
+  },
+  "earth_americas_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_americas_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30e"
+  },
+  "earth_asia_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":earth_asia_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30f"
+  },
+  "globe_with_meridians_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":globe_with_meridians_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f310"
+  },
+  "world_map_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":world_map_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5fa-fe0f"
+  },
+  "japan_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japan_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5fe"
+  },
+  "compass_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":compass_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9ed"
+  },
+  "snow_capped_mountain_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snow_capped_mountain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d4-fe0f"
+  },
+  "mountain_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f0-fe0f"
+  },
+  "volcano_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":volcano_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30b"
+  },
+  "mount_fuji_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mount_fuji_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5fb"
+  },
+  "camping_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":camping_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d5-fe0f"
+  },
+  "beach_with_umbrella_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":beach_with_umbrella_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d6-fe0f"
+  },
+  "desert_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":desert_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3dc-fe0f"
+  },
+  "desert_island_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":desert_island_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3dd-fe0f"
+  },
+  "national_park_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":national_park_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3de-fe0f"
+  },
+  "stadium_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stadium_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3df-fe0f"
+  },
+  "classical_building_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":classical_building_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3db-fe0f"
+  },
+  "building_construction_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":building_construction_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d7-fe0f"
+  },
+  "bricks_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bricks_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f1"
+  },
+  "rock_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1faa8"
+  },
+  "wood_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wood_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fab5"
+  },
+  "hut_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hut_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6d6"
+  },
+  "house_buildings_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_buildings_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d8-fe0f"
+  },
+  "derelict_house_building_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":derelict_house_building_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3da-fe0f"
+  },
+  "house_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e0"
+  },
+  "house_with_garden_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":house_with_garden_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e1"
+  },
+  "office_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":office_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e2"
+  },
+  "post_office_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":post_office_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e3"
+  },
+  "european_post_office_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_post_office_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e4"
+  },
+  "hospital_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hospital_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e5"
+  },
+  "bank_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bank_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e6"
+  },
+  "hotel_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e8"
+  },
+  "love_hotel_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":love_hotel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3e9"
+  },
+  "convenience_store_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":convenience_store_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ea"
+  },
+  "school_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":school_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3eb"
+  },
+  "department_store_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":department_store_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ec"
+  },
+  "factory_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":factory_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ed"
+  },
+  "japanese_castle_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":japanese_castle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ef"
+  },
+  "european_castle_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":european_castle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3f0"
+  },
+  "wedding_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wedding_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f492"
+  },
+  "tokyo_tower_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tokyo_tower_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5fc"
+  },
+  "statue_of_liberty_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":statue_of_liberty_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f5fd"
+  },
+  "church_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":church_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26ea"
+  },
+  "mosque_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mosque_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f54c"
+  },
+  "hindu_temple_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hindu_temple_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6d5"
+  },
+  "synagogue_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":synagogue_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f54d"
+  },
+  "shinto_shrine_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":shinto_shrine_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26e9-fe0f"
+  },
+  "kaaba_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":kaaba_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f54b"
+  },
+  "fountain_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fountain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f2"
+  },
+  "tent_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tent_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26fa"
+  },
+  "foggy_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":foggy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f301"
+  },
+  "night_with_stars_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":night_with_stars_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f303"
+  },
+  "cityscape_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cityscape_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3d9-fe0f"
+  },
+  "sunrise_over_mountains_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_over_mountains_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f304"
+  },
+  "sunrise_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunrise_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f305"
+  },
+  "city_sunset_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunset_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f306"
+  },
+  "city_sunrise_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":city_sunrise_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f307"
+  },
+  "bridge_at_night_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bridge_at_night_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f309"
+  },
+  "hotsprings_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hotsprings_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2668-fe0f"
+  },
+  "carousel_horse_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":carousel_horse_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a0"
+  },
+  "playground_slide_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":playground_slide_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6dd"
+  },
+  "ferris_wheel_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ferris_wheel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a1"
+  },
+  "roller_coaster_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_coaster_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3a2"
+  },
+  "barber_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":barber_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f488"
+  },
+  "circus_tent_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":circus_tent_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3aa"
+  },
+  "steam_locomotive_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":steam_locomotive_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f682"
+  },
+  "railway_car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":railway_car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f683"
+  },
+  "bullettrain_side_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_side_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f684"
+  },
+  "bullettrain_front_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bullettrain_front_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f685"
+  },
+  "train2_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f686"
+  },
+  "metro_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":metro_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f687"
+  },
+  "light_rail_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":light_rail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f688"
+  },
+  "station_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":station_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f689"
+  },
+  "tram_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tram_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68a"
+  },
+  "monorail_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":monorail_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69d"
+  },
+  "mountain_railway_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_railway_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69e"
+  },
+  "train_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":train_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68b"
+  },
+  "bus_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68c"
+  },
+  "oncoming_bus_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_bus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68d"
+  },
+  "trolleybus_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":trolleybus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68e"
+  },
+  "minibus_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":minibus_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f690"
+  },
+  "ambulance_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ambulance_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f691"
+  },
+  "fire_engine_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_engine_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f692"
+  },
+  "police_car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":police_car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f693"
+  },
+  "oncoming_police_car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_police_car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f694"
+  },
+  "taxi_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":taxi_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f695"
+  },
+  "oncoming_taxi_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_taxi_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f696"
+  },
+  "car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f697"
+  },
+  "oncoming_automobile_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oncoming_automobile_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f698"
+  },
+  "blue_car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":blue_car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f699"
+  },
+  "pickup_truck_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":pickup_truck_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6fb"
+  },
+  "truck_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":truck_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69a"
+  },
+  "articulated_lorry_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":articulated_lorry_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69b"
+  },
+  "tractor_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tractor_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69c"
+  },
+  "racing_car_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":racing_car_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3ce-fe0f"
+  },
+  "racing_motorcycle_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":racing_motorcycle_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f3cd-fe0f"
+  },
+  "motor_scooter_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motor_scooter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f5"
+  },
+  "manual_wheelchair_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":manual_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9bd"
+  },
+  "motorized_wheelchair_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motorized_wheelchair_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9bc"
+  },
+  "auto_rickshaw_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":auto_rickshaw_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6fa"
+  },
+  "bike_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bike_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6b2"
+  },
+  "scooter_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":scooter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f4"
+  },
+  "skateboard_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":skateboard_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f9"
+  },
+  "roller_skate_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":roller_skate_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6fc"
+  },
+  "busstop_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":busstop_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f68f"
+  },
+  "motorway_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motorway_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e3-fe0f"
+  },
+  "railway_track_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":railway_track_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e4-fe0f"
+  },
+  "oil_drum_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":oil_drum_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e2-fe0f"
+  },
+  "fuelpump_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fuelpump_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26fd"
+  },
+  "wheel_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wheel_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6de"
+  },
+  "rotating_light_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rotating_light_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a8"
+  },
+  "traffic_light_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":traffic_light_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a5"
+  },
+  "vertical_traffic_light_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":vertical_traffic_light_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a6"
+  },
+  "octagonal_sign_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":octagonal_sign_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6d1"
+  },
+  "construction_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":construction_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a7"
+  },
+  "anchor_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":anchor_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2693"
+  },
+  "ring_buoy_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ring_buoy_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6df"
+  },
+  "boat_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":boat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f5"
+  },
+  "canoe_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":canoe_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f6"
+  },
+  "speedboat_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":speedboat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a4"
+  },
+  "passenger_ship_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":passenger_ship_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f3-fe0f"
+  },
+  "ferry_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ferry_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f4-fe0f"
+  },
+  "motor_boat_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":motor_boat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e5-fe0f"
+  },
+  "ship_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ship_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a2"
+  },
+  "airplane_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2708-fe0f"
+  },
+  "small_airplane_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":small_airplane_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6e9-fe0f"
+  },
+  "airplane_departure_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_departure_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6eb"
+  },
+  "airplane_arriving_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":airplane_arriving_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6ec"
+  },
+  "parachute_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":parachute_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa82"
+  },
+  "seat_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":seat_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4ba"
+  },
+  "helicopter_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":helicopter_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f681"
+  },
+  "suspension_railway_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":suspension_railway_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f69f"
+  },
+  "mountain_cableway_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mountain_cableway_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a0"
+  },
+  "aerial_tramway_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":aerial_tramway_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6a1"
+  },
+  "satellite_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":satellite_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f0-fe0f"
+  },
+  "rocket_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rocket_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f680"
+  },
+  "flying_saucer_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":flying_saucer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6f8"
+  },
+  "bellhop_bell_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":bellhop_bell_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f6ce-fe0f"
+  },
+  "luggage_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":luggage_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f9f3"
+  },
+  "hourglass_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_twitter:"
+    ],
+    "api": "twitter",
+    "location": "231b"
+  },
+  "hourglass_flowing_sand_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":hourglass_flowing_sand_twitter:"
+    ],
+    "api": "twitter",
+    "location": "23f3"
+  },
+  "watch_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":watch_twitter:"
+    ],
+    "api": "twitter",
+    "location": "231a"
+  },
+  "alarm_clock_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":alarm_clock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "23f0"
+  },
+  "stopwatch_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stopwatch_twitter:"
+    ],
+    "api": "twitter",
+    "location": "23f1-fe0f"
+  },
+  "timer_clock_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":timer_clock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "23f2-fe0f"
+  },
+  "mantelpiece_clock_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mantelpiece_clock_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f570-fe0f"
+  },
+  "clock12_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock12_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55b"
+  },
+  "clock1230_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1230_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f567"
+  },
+  "clock1_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f550"
+  },
+  "clock130_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock130_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55c"
+  },
+  "clock2_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f551"
+  },
+  "clock230_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock230_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55d"
+  },
+  "clock3_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock3_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f552"
+  },
+  "clock330_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock330_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55e"
+  },
+  "clock4_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock4_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f553"
+  },
+  "clock430_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock430_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55f"
+  },
+  "clock5_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock5_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f554"
+  },
+  "clock530_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock530_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f560"
+  },
+  "clock6_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock6_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f555"
+  },
+  "clock630_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock630_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f561"
+  },
+  "clock7_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock7_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f556"
+  },
+  "clock730_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock730_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f562"
+  },
+  "clock8_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock8_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f557"
+  },
+  "clock830_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock830_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f563"
+  },
+  "clock9_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock9_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f558"
+  },
+  "clock930_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock930_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f564"
+  },
+  "clock10_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock10_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f559"
+  },
+  "clock1030_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1030_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f565"
+  },
+  "clock11_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock11_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f55a"
+  },
+  "clock1130_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":clock1130_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f566"
+  },
+  "new_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f311"
+  },
+  "waxing_crescent_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waxing_crescent_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f312"
+  },
+  "first_quarter_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f313"
+  },
+  "moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f314"
+  },
+  "full_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f315"
+  },
+  "waning_gibbous_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_gibbous_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f316"
+  },
+  "last_quarter_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f317"
+  },
+  "waning_crescent_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":waning_crescent_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f318"
+  },
+  "crescent_moon_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":crescent_moon_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f319"
+  },
+  "new_moon_with_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":new_moon_with_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31a"
+  },
+  "first_quarter_moon_with_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":first_quarter_moon_with_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31b"
+  },
+  "last_quarter_moon_with_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":last_quarter_moon_with_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31c"
+  },
+  "thermometer_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":thermometer_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f321-fe0f"
+  },
+  "sunny_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sunny_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2600-fe0f"
+  },
+  "full_moon_with_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":full_moon_with_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31d"
+  },
+  "sun_with_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":sun_with_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31e"
+  },
+  "ringed_planet_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ringed_planet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1fa90"
+  },
+  "star_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2b50"
+  },
+  "star2_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":star2_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f31f"
+  },
+  "stars_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":stars_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f320"
+  },
+  "milky_way_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":milky_way_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30c"
+  },
+  "cloud_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cloud_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2601-fe0f"
+  },
+  "partly_sunny_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":partly_sunny_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26c5"
+  },
+  "thunder_cloud_and_rain_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":thunder_cloud_and_rain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26c8-fe0f"
+  },
+  "mostly_sunny_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":mostly_sunny_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f324-fe0f"
+  },
+  "barely_sunny_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":barely_sunny_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f325-fe0f"
+  },
+  "partly_sunny_rain_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":partly_sunny_rain_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f326-fe0f"
+  },
+  "rain_cloud_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rain_cloud_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f327-fe0f"
+  },
+  "snow_cloud_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snow_cloud_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f328-fe0f"
+  },
+  "lightning_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":lightning_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f329-fe0f"
+  },
+  "tornado_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":tornado_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f32a-fe0f"
+  },
+  "fog_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fog_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f32b-fe0f"
+  },
+  "wind_blowing_face_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":wind_blowing_face_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f32c-fe0f"
+  },
+  "cyclone_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":cyclone_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f300"
+  },
+  "rainbow_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":rainbow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f308"
+  },
+  "closed_umbrella_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":closed_umbrella_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f302"
+  },
+  "umbrella_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2602-fe0f"
+  },
+  "umbrella_with_rain_drops_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_with_rain_drops_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2614"
+  },
+  "umbrella_on_ground_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":umbrella_on_ground_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26f1-fe0f"
+  },
+  "zap_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":zap_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26a1"
+  },
+  "snowflake_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowflake_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2744-fe0f"
+  },
+  "snowman_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2603-fe0f"
+  },
+  "snowman_without_snow_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":snowman_without_snow_twitter:"
+    ],
+    "api": "twitter",
+    "location": "26c4"
+  },
+  "comet_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":comet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "2604-fe0f"
+  },
+  "fire_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":fire_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f525"
+  },
+  "droplet_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":droplet_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f4a7"
+  },
+  "ocean_twitter": {
+    "group": "Travel & Places",
+    "keys": [
+      ":ocean_twitter:"
+    ],
+    "api": "twitter",
+    "location": "1f30a"
+  }
+}

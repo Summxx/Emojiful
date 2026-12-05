@@ -1,0 +1,1660 @@
+{
+  "atm": {
+    "group": "Symbols",
+    "keys": [
+      ":atm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3e7"
+  },
+  "put_litter_in_its_place": {
+    "group": "Symbols",
+    "keys": [
+      ":put_litter_in_its_place:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6ae"
+  },
+  "potable_water": {
+    "group": "Symbols",
+    "keys": [
+      ":potable_water:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b0"
+  },
+  "wheelchair": {
+    "group": "Symbols",
+    "keys": [
+      ":wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "267f"
+  },
+  "mens": {
+    "group": "Symbols",
+    "keys": [
+      ":mens:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b9"
+  },
+  "womens": {
+    "group": "Symbols",
+    "keys": [
+      ":womens:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6ba"
+  },
+  "restroom": {
+    "group": "Symbols",
+    "keys": [
+      ":restroom:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6bb"
+  },
+  "baby_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":baby_symbol:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6bc"
+  },
+  "wc": {
+    "group": "Symbols",
+    "keys": [
+      ":wc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6be"
+  },
+  "passport_control": {
+    "group": "Symbols",
+    "keys": [
+      ":passport_control:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6c2"
+  },
+  "customs": {
+    "group": "Symbols",
+    "keys": [
+      ":customs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6c3"
+  },
+  "baggage_claim": {
+    "group": "Symbols",
+    "keys": [
+      ":baggage_claim:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6c4"
+  },
+  "left_luggage": {
+    "group": "Symbols",
+    "keys": [
+      ":left_luggage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6c5"
+  },
+  "warning": {
+    "group": "Symbols",
+    "keys": [
+      ":warning:"
+    ],
+    "api": "jsdelivr",
+    "location": "26a0"
+  },
+  "children_crossing": {
+    "group": "Symbols",
+    "keys": [
+      ":children_crossing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b8"
+  },
+  "no_entry": {
+    "group": "Symbols",
+    "keys": [
+      ":no_entry:"
+    ],
+    "api": "jsdelivr",
+    "location": "26d4"
+  },
+  "no_entry_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":no_entry_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6ab"
+  },
+  "no_bicycles": {
+    "group": "Symbols",
+    "keys": [
+      ":no_bicycles:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b3"
+  },
+  "no_smoking": {
+    "group": "Symbols",
+    "keys": [
+      ":no_smoking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6ad"
+  },
+  "do_not_litter": {
+    "group": "Symbols",
+    "keys": [
+      ":do_not_litter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6af"
+  },
+  "non-potable_water": {
+    "group": "Symbols",
+    "keys": [
+      ":non-potable_water:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b1"
+  },
+  "no_pedestrians": {
+    "group": "Symbols",
+    "keys": [
+      ":no_pedestrians:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b7"
+  },
+  "no_mobile_phones": {
+    "group": "Symbols",
+    "keys": [
+      ":no_mobile_phones:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4f5"
+  },
+  "underage": {
+    "group": "Symbols",
+    "keys": [
+      ":underage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51e"
+  },
+  "radioactive_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":radioactive_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2622"
+  },
+  "biohazard_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":biohazard_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2623"
+  },
+  "arrow_up": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b06"
+  },
+  "arrow_upper_right": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_upper_right:"
+    ],
+    "api": "jsdelivr",
+    "location": "2197"
+  },
+  "arrow_right": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_right:"
+    ],
+    "api": "jsdelivr",
+    "location": "27a1"
+  },
+  "arrow_lower_right": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_lower_right:"
+    ],
+    "api": "jsdelivr",
+    "location": "2198"
+  },
+  "arrow_down": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b07"
+  },
+  "arrow_lower_left": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_lower_left:"
+    ],
+    "api": "jsdelivr",
+    "location": "2199"
+  },
+  "arrow_left": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_left:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b05"
+  },
+  "arrow_upper_left": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_upper_left:"
+    ],
+    "api": "jsdelivr",
+    "location": "2196"
+  },
+  "arrow_up_down": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "2195"
+  },
+  "left_right_arrow": {
+    "group": "Symbols",
+    "keys": [
+      ":left_right_arrow:"
+    ],
+    "api": "jsdelivr",
+    "location": "2194"
+  },
+  "leftwards_arrow_with_hook": {
+    "group": "Symbols",
+    "keys": [
+      ":leftwards_arrow_with_hook:"
+    ],
+    "api": "jsdelivr",
+    "location": "21a9"
+  },
+  "arrow_right_hook": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_right_hook:"
+    ],
+    "api": "jsdelivr",
+    "location": "21aa"
+  },
+  "arrow_heading_up": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_heading_up:"
+    ],
+    "api": "jsdelivr",
+    "location": "2934"
+  },
+  "arrow_heading_down": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_heading_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "2935"
+  },
+  "arrows_clockwise": {
+    "group": "Symbols",
+    "keys": [
+      ":arrows_clockwise:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f503"
+  },
+  "arrows_counterclockwise": {
+    "group": "Symbols",
+    "keys": [
+      ":arrows_counterclockwise:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f504"
+  },
+  "back": {
+    "group": "Symbols",
+    "keys": [
+      ":back:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f519"
+  },
+  "end": {
+    "group": "Symbols",
+    "keys": [
+      ":end:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51a"
+  },
+  "on": {
+    "group": "Symbols",
+    "keys": [
+      ":on:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51b"
+  },
+  "soon": {
+    "group": "Symbols",
+    "keys": [
+      ":soon:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51c"
+  },
+  "top": {
+    "group": "Symbols",
+    "keys": [
+      ":top:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51d"
+  },
+  "place_of_worship": {
+    "group": "Symbols",
+    "keys": [
+      ":place_of_worship:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6d0"
+  },
+  "atom_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":atom_symbol:"
+    ],
+    "api": "jsdelivr",
+    "location": "269b"
+  },
+  "om_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":om_symbol:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f549"
+  },
+  "star_of_david": {
+    "group": "Symbols",
+    "keys": [
+      ":star_of_david:"
+    ],
+    "api": "jsdelivr",
+    "location": "2721"
+  },
+  "wheel_of_dharma": {
+    "group": "Symbols",
+    "keys": [
+      ":wheel_of_dharma:"
+    ],
+    "api": "jsdelivr",
+    "location": "2638"
+  },
+  "yin_yang": {
+    "group": "Symbols",
+    "keys": [
+      ":yin_yang:"
+    ],
+    "api": "jsdelivr",
+    "location": "262f"
+  },
+  "latin_cross": {
+    "group": "Symbols",
+    "keys": [
+      ":latin_cross:"
+    ],
+    "api": "jsdelivr",
+    "location": "271d"
+  },
+  "orthodox_cross": {
+    "group": "Symbols",
+    "keys": [
+      ":orthodox_cross:"
+    ],
+    "api": "jsdelivr",
+    "location": "2626"
+  },
+  "star_and_crescent": {
+    "group": "Symbols",
+    "keys": [
+      ":star_and_crescent:"
+    ],
+    "api": "jsdelivr",
+    "location": "262a"
+  },
+  "peace_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":peace_symbol:"
+    ],
+    "api": "jsdelivr",
+    "location": "262e"
+  },
+  "menorah_with_nine_branches": {
+    "group": "Symbols",
+    "keys": [
+      ":menorah_with_nine_branches:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f54e"
+  },
+  "six_pointed_star": {
+    "group": "Symbols",
+    "keys": [
+      ":six_pointed_star:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f52f"
+  },
+  "aries": {
+    "group": "Symbols",
+    "keys": [
+      ":aries:"
+    ],
+    "api": "jsdelivr",
+    "location": "2648"
+  },
+  "taurus": {
+    "group": "Symbols",
+    "keys": [
+      ":taurus:"
+    ],
+    "api": "jsdelivr",
+    "location": "2649"
+  },
+  "gemini": {
+    "group": "Symbols",
+    "keys": [
+      ":gemini:"
+    ],
+    "api": "jsdelivr",
+    "location": "264a"
+  },
+  "cancer": {
+    "group": "Symbols",
+    "keys": [
+      ":cancer:"
+    ],
+    "api": "jsdelivr",
+    "location": "264b"
+  },
+  "leo": {
+    "group": "Symbols",
+    "keys": [
+      ":leo:"
+    ],
+    "api": "jsdelivr",
+    "location": "264c"
+  },
+  "virgo": {
+    "group": "Symbols",
+    "keys": [
+      ":virgo:"
+    ],
+    "api": "jsdelivr",
+    "location": "264d"
+  },
+  "libra": {
+    "group": "Symbols",
+    "keys": [
+      ":libra:"
+    ],
+    "api": "jsdelivr",
+    "location": "264e"
+  },
+  "scorpius": {
+    "group": "Symbols",
+    "keys": [
+      ":scorpius:"
+    ],
+    "api": "jsdelivr",
+    "location": "264f"
+  },
+  "sagittarius": {
+    "group": "Symbols",
+    "keys": [
+      ":sagittarius:"
+    ],
+    "api": "jsdelivr",
+    "location": "2650"
+  },
+  "capricorn": {
+    "group": "Symbols",
+    "keys": [
+      ":capricorn:"
+    ],
+    "api": "jsdelivr",
+    "location": "2651"
+  },
+  "aquarius": {
+    "group": "Symbols",
+    "keys": [
+      ":aquarius:"
+    ],
+    "api": "jsdelivr",
+    "location": "2652"
+  },
+  "pisces": {
+    "group": "Symbols",
+    "keys": [
+      ":pisces:"
+    ],
+    "api": "jsdelivr",
+    "location": "2653"
+  },
+  "ophiuchus": {
+    "group": "Symbols",
+    "keys": [
+      ":ophiuchus:"
+    ],
+    "api": "jsdelivr",
+    "location": "26ce"
+  },
+  "twisted_rightwards_arrows": {
+    "group": "Symbols",
+    "keys": [
+      ":twisted_rightwards_arrows:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f500"
+  },
+  "repeat": {
+    "group": "Symbols",
+    "keys": [
+      ":repeat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f501"
+  },
+  "repeat_one": {
+    "group": "Symbols",
+    "keys": [
+      ":repeat_one:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f502"
+  },
+  "arrow_forward": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_forward:"
+    ],
+    "api": "jsdelivr",
+    "location": "25b6"
+  },
+  "fast_forward": {
+    "group": "Symbols",
+    "keys": [
+      ":fast_forward:"
+    ],
+    "api": "jsdelivr",
+    "location": "23e9"
+  },
+  "black_right_pointing_double_triangle_with_vertical_bar": {
+    "group": "Symbols",
+    "keys": [
+      ":black_right_pointing_double_triangle_with_vertical_bar:"
+    ],
+    "api": "jsdelivr",
+    "location": "23ed"
+  },
+  "black_right_pointing_triangle_with_double_vertical_bar": {
+    "group": "Symbols",
+    "keys": [
+      ":black_right_pointing_triangle_with_double_vertical_bar:"
+    ],
+    "api": "jsdelivr",
+    "location": "23ef"
+  },
+  "arrow_backward": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_backward:"
+    ],
+    "api": "jsdelivr",
+    "location": "25c0"
+  },
+  "rewind": {
+    "group": "Symbols",
+    "keys": [
+      ":rewind:"
+    ],
+    "api": "jsdelivr",
+    "location": "23ea"
+  },
+  "black_left_pointing_double_triangle_with_vertical_bar": {
+    "group": "Symbols",
+    "keys": [
+      ":black_left_pointing_double_triangle_with_vertical_bar:"
+    ],
+    "api": "jsdelivr",
+    "location": "23ee"
+  },
+  "arrow_up_small": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up_small:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f53c"
+  },
+  "arrow_double_up": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_double_up:"
+    ],
+    "api": "jsdelivr",
+    "location": "23eb"
+  },
+  "arrow_down_small": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_down_small:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f53d"
+  },
+  "arrow_double_down": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_double_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "23ec"
+  },
+  "double_vertical_bar": {
+    "group": "Symbols",
+    "keys": [
+      ":double_vertical_bar:"
+    ],
+    "api": "jsdelivr",
+    "location": "23f8"
+  },
+  "black_square_for_stop": {
+    "group": "Symbols",
+    "keys": [
+      ":black_square_for_stop:"
+    ],
+    "api": "jsdelivr",
+    "location": "23f9"
+  },
+  "black_circle_for_record": {
+    "group": "Symbols",
+    "keys": [
+      ":black_circle_for_record:"
+    ],
+    "api": "jsdelivr",
+    "location": "23fa"
+  },
+  "eject": {
+    "group": "Symbols",
+    "keys": [
+      ":eject:"
+    ],
+    "api": "jsdelivr",
+    "location": "23cf"
+  },
+  "cinema": {
+    "group": "Symbols",
+    "keys": [
+      ":cinema:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3a6"
+  },
+  "low_brightness": {
+    "group": "Symbols",
+    "keys": [
+      ":low_brightness:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f505"
+  },
+  "high_brightness": {
+    "group": "Symbols",
+    "keys": [
+      ":high_brightness:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f506"
+  },
+  "signal_strength": {
+    "group": "Symbols",
+    "keys": [
+      ":signal_strength:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4f6"
+  },
+  "vibration_mode": {
+    "group": "Symbols",
+    "keys": [
+      ":vibration_mode:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4f3"
+  },
+  "mobile_phone_off": {
+    "group": "Symbols",
+    "keys": [
+      ":mobile_phone_off:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4f4"
+  },
+  "female_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":female_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2640"
+  },
+  "male_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":male_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2642"
+  },
+  "transgender_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":transgender_symbol:"
+    ],
+    "api": "jsdelivr",
+    "location": "26a7"
+  },
+  "heavy_multiplication_x": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_multiplication_x:"
+    ],
+    "api": "jsdelivr",
+    "location": "2716"
+  },
+  "heavy_plus_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_plus_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2795"
+  },
+  "heavy_minus_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_minus_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2796"
+  },
+  "heavy_division_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_division_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "2797"
+  },
+  "heavy_equals_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_equals_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7f0"
+  },
+  "infinity": {
+    "group": "Symbols",
+    "keys": [
+      ":infinity:"
+    ],
+    "api": "jsdelivr",
+    "location": "267e"
+  },
+  "bangbang": {
+    "group": "Symbols",
+    "keys": [
+      ":bangbang:"
+    ],
+    "api": "jsdelivr",
+    "location": "203c"
+  },
+  "interrobang": {
+    "group": "Symbols",
+    "keys": [
+      ":interrobang:"
+    ],
+    "api": "jsdelivr",
+    "location": "2049"
+  },
+  "question": {
+    "group": "Symbols",
+    "keys": [
+      ":question:"
+    ],
+    "api": "jsdelivr",
+    "location": "2753"
+  },
+  "grey_question": {
+    "group": "Symbols",
+    "keys": [
+      ":grey_question:"
+    ],
+    "api": "jsdelivr",
+    "location": "2754"
+  },
+  "grey_exclamation": {
+    "group": "Symbols",
+    "keys": [
+      ":grey_exclamation:"
+    ],
+    "api": "jsdelivr",
+    "location": "2755"
+  },
+  "exclamation": {
+    "group": "Symbols",
+    "keys": [
+      ":exclamation:",
+      ":heavy_exclamation_mark:"
+    ],
+    "api": "jsdelivr",
+    "location": "2757"
+  },
+  "wavy_dash": {
+    "group": "Symbols",
+    "keys": [
+      ":wavy_dash:"
+    ],
+    "api": "jsdelivr",
+    "location": "3030"
+  },
+  "currency_exchange": {
+    "group": "Symbols",
+    "keys": [
+      ":currency_exchange:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4b1"
+  },
+  "heavy_dollar_sign": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_dollar_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4b2"
+  },
+  "medical_symbol": {
+    "group": "Symbols",
+    "keys": [
+      ":medical_symbol:",
+      ":staff_of_aesculapius:"
+    ],
+    "api": "jsdelivr",
+    "location": "2695"
+  },
+  "recycle": {
+    "group": "Symbols",
+    "keys": [
+      ":recycle:"
+    ],
+    "api": "jsdelivr",
+    "location": "267b"
+  },
+  "fleur_de_lis": {
+    "group": "Symbols",
+    "keys": [
+      ":fleur_de_lis:"
+    ],
+    "api": "jsdelivr",
+    "location": "269c"
+  },
+  "trident": {
+    "group": "Symbols",
+    "keys": [
+      ":trident:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f531"
+  },
+  "name_badge": {
+    "group": "Symbols",
+    "keys": [
+      ":name_badge:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4db"
+  },
+  "beginner": {
+    "group": "Symbols",
+    "keys": [
+      ":beginner:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f530"
+  },
+  "o": {
+    "group": "Symbols",
+    "keys": [
+      ":o:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b55"
+  },
+  "white_check_mark": {
+    "group": "Symbols",
+    "keys": [
+      ":white_check_mark:"
+    ],
+    "api": "jsdelivr",
+    "location": "2705"
+  },
+  "ballot_box_with_check": {
+    "group": "Symbols",
+    "keys": [
+      ":ballot_box_with_check:"
+    ],
+    "api": "jsdelivr",
+    "location": "2611"
+  },
+  "heavy_check_mark": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_check_mark:"
+    ],
+    "api": "jsdelivr",
+    "location": "2714"
+  },
+  "x": {
+    "group": "Symbols",
+    "keys": [
+      ":x:"
+    ],
+    "api": "jsdelivr",
+    "location": "274c"
+  },
+  "negative_squared_cross_mark": {
+    "group": "Symbols",
+    "keys": [
+      ":negative_squared_cross_mark:"
+    ],
+    "api": "jsdelivr",
+    "location": "274e"
+  },
+  "curly_loop": {
+    "group": "Symbols",
+    "keys": [
+      ":curly_loop:"
+    ],
+    "api": "jsdelivr",
+    "location": "27b0"
+  },
+  "loop": {
+    "group": "Symbols",
+    "keys": [
+      ":loop:"
+    ],
+    "api": "jsdelivr",
+    "location": "27bf"
+  },
+  "part_alternation_mark": {
+    "group": "Symbols",
+    "keys": [
+      ":part_alternation_mark:"
+    ],
+    "api": "jsdelivr",
+    "location": "303d"
+  },
+  "eight_spoked_asterisk": {
+    "group": "Symbols",
+    "keys": [
+      ":eight_spoked_asterisk:"
+    ],
+    "api": "jsdelivr",
+    "location": "2733"
+  },
+  "eight_pointed_black_star": {
+    "group": "Symbols",
+    "keys": [
+      ":eight_pointed_black_star:"
+    ],
+    "api": "jsdelivr",
+    "location": "2734"
+  },
+  "sparkle": {
+    "group": "Symbols",
+    "keys": [
+      ":sparkle:"
+    ],
+    "api": "jsdelivr",
+    "location": "2747"
+  },
+  "tm": {
+    "group": "Symbols",
+    "keys": [
+      ":tm:"
+    ],
+    "api": "jsdelivr",
+    "location": "2122"
+  },
+  "keycap_ten": {
+    "group": "Symbols",
+    "keys": [
+      ":keycap_ten:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f51f"
+  },
+  "capital_abcd": {
+    "group": "Symbols",
+    "keys": [
+      ":capital_abcd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f520"
+  },
+  "abcd": {
+    "group": "Symbols",
+    "keys": [
+      ":abcd:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f521"
+  },
+  "1234": {
+    "group": "Symbols",
+    "keys": [
+      ":1234:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f522"
+  },
+  "symbols": {
+    "group": "Symbols",
+    "keys": [
+      ":symbols:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f523"
+  },
+  "abc": {
+    "group": "Symbols",
+    "keys": [
+      ":abc:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f524"
+  },
+  "a": {
+    "group": "Symbols",
+    "keys": [
+      ":a:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f170"
+  },
+  "ab": {
+    "group": "Symbols",
+    "keys": [
+      ":ab:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f18e"
+  },
+  "b": {
+    "group": "Symbols",
+    "keys": [
+      ":b:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f171"
+  },
+  "cl": {
+    "group": "Symbols",
+    "keys": [
+      ":cl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f191"
+  },
+  "cool": {
+    "group": "Symbols",
+    "keys": [
+      ":cool:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f192"
+  },
+  "free": {
+    "group": "Symbols",
+    "keys": [
+      ":free:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f193"
+  },
+  "information_source": {
+    "group": "Symbols",
+    "keys": [
+      ":information_source:"
+    ],
+    "api": "jsdelivr",
+    "location": "2139"
+  },
+  "id": {
+    "group": "Symbols",
+    "keys": [
+      ":id:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f194"
+  },
+  "m": {
+    "group": "Symbols",
+    "keys": [
+      ":m:"
+    ],
+    "api": "jsdelivr",
+    "location": "24c2"
+  },
+  "new": {
+    "group": "Symbols",
+    "keys": [
+      ":new:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f195"
+  },
+  "ng": {
+    "group": "Symbols",
+    "keys": [
+      ":ng:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f196"
+  },
+  "o2": {
+    "group": "Symbols",
+    "keys": [
+      ":o2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f17e"
+  },
+  "ok": {
+    "group": "Symbols",
+    "keys": [
+      ":ok:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f197"
+  },
+  "parking": {
+    "group": "Symbols",
+    "keys": [
+      ":parking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f17f"
+  },
+  "sos": {
+    "group": "Symbols",
+    "keys": [
+      ":sos:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f198"
+  },
+  "up": {
+    "group": "Symbols",
+    "keys": [
+      ":up:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f199"
+  },
+  "vs": {
+    "group": "Symbols",
+    "keys": [
+      ":vs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f19a"
+  },
+  "koko": {
+    "group": "Symbols",
+    "keys": [
+      ":koko:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f201"
+  },
+  "sa": {
+    "group": "Symbols",
+    "keys": [
+      ":sa:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f202"
+  },
+  "u6708": {
+    "group": "Symbols",
+    "keys": [
+      ":u6708:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f237"
+  },
+  "u6709": {
+    "group": "Symbols",
+    "keys": [
+      ":u6709:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f236"
+  },
+  "u6307": {
+    "group": "Symbols",
+    "keys": [
+      ":u6307:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f22f"
+  },
+  "ideograph_advantage": {
+    "group": "Symbols",
+    "keys": [
+      ":ideograph_advantage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f250"
+  },
+  "u5272": {
+    "group": "Symbols",
+    "keys": [
+      ":u5272:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f239"
+  },
+  "u7121": {
+    "group": "Symbols",
+    "keys": [
+      ":u7121:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f21a"
+  },
+  "u7981": {
+    "group": "Symbols",
+    "keys": [
+      ":u7981:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f232"
+  },
+  "accept": {
+    "group": "Symbols",
+    "keys": [
+      ":accept:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f251"
+  },
+  "u7533": {
+    "group": "Symbols",
+    "keys": [
+      ":u7533:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f238"
+  },
+  "u5408": {
+    "group": "Symbols",
+    "keys": [
+      ":u5408:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f234"
+  },
+  "u7a7a": {
+    "group": "Symbols",
+    "keys": [
+      ":u7a7a:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f233"
+  },
+  "congratulations": {
+    "group": "Symbols",
+    "keys": [
+      ":congratulations:"
+    ],
+    "api": "jsdelivr",
+    "location": "3297"
+  },
+  "secret": {
+    "group": "Symbols",
+    "keys": [
+      ":secret:"
+    ],
+    "api": "jsdelivr",
+    "location": "3299"
+  },
+  "u55b6": {
+    "group": "Symbols",
+    "keys": [
+      ":u55b6:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f23a"
+  },
+  "u6e80": {
+    "group": "Symbols",
+    "keys": [
+      ":u6e80:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f235"
+  },
+  "red_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":red_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f534"
+  },
+  "large_orange_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e0"
+  },
+  "large_yellow_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_yellow_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e1"
+  },
+  "large_green_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_green_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e2"
+  },
+  "large_blue_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f535"
+  },
+  "large_purple_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_purple_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e3"
+  },
+  "large_brown_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":large_brown_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e4"
+  },
+  "black_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":black_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "26ab"
+  },
+  "white_circle": {
+    "group": "Symbols",
+    "keys": [
+      ":white_circle:"
+    ],
+    "api": "jsdelivr",
+    "location": "26aa"
+  },
+  "large_red_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_red_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e5"
+  },
+  "large_orange_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e7"
+  },
+  "large_yellow_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_yellow_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e8"
+  },
+  "large_green_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_green_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e9"
+  },
+  "large_blue_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7e6"
+  },
+  "large_purple_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_purple_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7ea"
+  },
+  "large_brown_square": {
+    "group": "Symbols",
+    "keys": [
+      ":large_brown_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f7eb"
+  },
+  "black_large_square": {
+    "group": "Symbols",
+    "keys": [
+      ":black_large_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b1b"
+  },
+  "white_large_square": {
+    "group": "Symbols",
+    "keys": [
+      ":white_large_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "2b1c"
+  },
+  "black_medium_square": {
+    "group": "Symbols",
+    "keys": [
+      ":black_medium_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25fc"
+  },
+  "white_medium_square": {
+    "group": "Symbols",
+    "keys": [
+      ":white_medium_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25fb"
+  },
+  "black_medium_small_square": {
+    "group": "Symbols",
+    "keys": [
+      ":black_medium_small_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25fe"
+  },
+  "white_medium_small_square": {
+    "group": "Symbols",
+    "keys": [
+      ":white_medium_small_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25fd"
+  },
+  "black_small_square": {
+    "group": "Symbols",
+    "keys": [
+      ":black_small_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25aa"
+  },
+  "white_small_square": {
+    "group": "Symbols",
+    "keys": [
+      ":white_small_square:"
+    ],
+    "api": "jsdelivr",
+    "location": "25ab"
+  },
+  "large_orange_diamond": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_diamond:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f536"
+  },
+  "large_blue_diamond": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_diamond:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f537"
+  },
+  "small_orange_diamond": {
+    "group": "Symbols",
+    "keys": [
+      ":small_orange_diamond:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f538"
+  },
+  "small_blue_diamond": {
+    "group": "Symbols",
+    "keys": [
+      ":small_blue_diamond:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f539"
+  },
+  "small_red_triangle": {
+    "group": "Symbols",
+    "keys": [
+      ":small_red_triangle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f53a"
+  },
+  "small_red_triangle_down": {
+    "group": "Symbols",
+    "keys": [
+      ":small_red_triangle_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f53b"
+  },
+  "diamond_shape_with_a_dot_inside": {
+    "group": "Symbols",
+    "keys": [
+      ":diamond_shape_with_a_dot_inside:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4a0"
+  },
+  "radio_button": {
+    "group": "Symbols",
+    "keys": [
+      ":radio_button:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f518"
+  },
+  "white_square_button": {
+    "group": "Symbols",
+    "keys": [
+      ":white_square_button:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f533"
+  },
+  "black_square_button": {
+    "group": "Symbols",
+    "keys": [
+      ":black_square_button:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f532"
+  }
+}

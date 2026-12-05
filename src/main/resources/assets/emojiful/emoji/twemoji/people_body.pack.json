@@ -1,0 +1,2905 @@
+{
+  "wave": {
+    "group": "People & Body",
+    "keys": [
+      ":wave:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44b"
+  },
+  "raised_back_of_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_back_of_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91a"
+  },
+  "raised_hand_with_fingers_splayed": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hand_with_fingers_splayed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f590"
+  },
+  "hand": {
+    "group": "People & Body",
+    "keys": [
+      ":hand:",
+      ":raised_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "270b"
+  },
+  "spock-hand": {
+    "group": "People & Body",
+    "keys": [
+      ":spock-hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f596"
+  },
+  "rightwards_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":rightwards_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf1"
+  },
+  "leftwards_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":leftwards_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf2"
+  },
+  "palm_down_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_down_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf3"
+  },
+  "palm_up_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":palm_up_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf4"
+  },
+  "ok_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44c"
+  },
+  "pinched_fingers": {
+    "group": "People & Body",
+    "keys": [
+      ":pinched_fingers:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f90c"
+  },
+  "pinching_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":pinching_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f90f"
+  },
+  "v": {
+    "group": "People & Body",
+    "keys": [
+      ":v:"
+    ],
+    "api": "jsdelivr",
+    "location": "270c"
+  },
+  "crossed_fingers": {
+    "group": "People & Body",
+    "keys": [
+      ":crossed_fingers:",
+      ":hand_with_index_and_middle_fingers_crossed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91e"
+  },
+  "hand_with_index_finger_and_thumb_crossed": {
+    "group": "People & Body",
+    "keys": [
+      ":hand_with_index_finger_and_thumb_crossed:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf0"
+  },
+  "i_love_you_hand_sign": {
+    "group": "People & Body",
+    "keys": [
+      ":i_love_you_hand_sign:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91f"
+  },
+  "the_horns": {
+    "group": "People & Body",
+    "keys": [
+      ":the_horns:",
+      ":sign_of_the_horns:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f918"
+  },
+  "call_me_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":call_me_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f919"
+  },
+  "point_left": {
+    "group": "People & Body",
+    "keys": [
+      ":point_left:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f448"
+  },
+  "point_right": {
+    "group": "People & Body",
+    "keys": [
+      ":point_right:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f449"
+  },
+  "point_up_2": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up_2:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f446"
+  },
+  "middle_finger": {
+    "group": "People & Body",
+    "keys": [
+      ":middle_finger:",
+      ":reversed_hand_with_middle_finger_extended:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f595"
+  },
+  "point_down": {
+    "group": "People & Body",
+    "keys": [
+      ":point_down:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f447"
+  },
+  "point_up": {
+    "group": "People & Body",
+    "keys": [
+      ":point_up:"
+    ],
+    "api": "jsdelivr",
+    "location": "261d"
+  },
+  "index_pointing_at_the_viewer": {
+    "group": "People & Body",
+    "keys": [
+      ":index_pointing_at_the_viewer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf5"
+  },
+  "+1": {
+    "group": "People & Body",
+    "keys": [
+      ":+1:",
+      ":thumbsup:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44d"
+  },
+  "-1": {
+    "group": "People & Body",
+    "keys": [
+      ":-1:",
+      ":thumbsdown:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44e"
+  },
+  "fist": {
+    "group": "People & Body",
+    "keys": [
+      ":fist:"
+    ],
+    "api": "jsdelivr",
+    "location": "270a"
+  },
+  "facepunch": {
+    "group": "People & Body",
+    "keys": [
+      ":facepunch:",
+      ":punch:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44a"
+  },
+  "left-facing_fist": {
+    "group": "People & Body",
+    "keys": [
+      ":left-facing_fist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91b"
+  },
+  "right-facing_fist": {
+    "group": "People & Body",
+    "keys": [
+      ":right-facing_fist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91c"
+  },
+  "clap": {
+    "group": "People & Body",
+    "keys": [
+      ":clap:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f44f"
+  },
+  "raised_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":raised_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64c"
+  },
+  "heart_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":heart_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1faf6"
+  },
+  "open_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":open_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f450"
+  },
+  "palms_up_together": {
+    "group": "People & Body",
+    "keys": [
+      ":palms_up_together:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f932"
+  },
+  "handshake": {
+    "group": "People & Body",
+    "keys": [
+      ":handshake:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f91d"
+  },
+  "pray": {
+    "group": "People & Body",
+    "keys": [
+      ":pray:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64f"
+  },
+  "writing_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":writing_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "270d"
+  },
+  "nail_care": {
+    "group": "People & Body",
+    "keys": [
+      ":nail_care:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f485"
+  },
+  "selfie": {
+    "group": "People & Body",
+    "keys": [
+      ":selfie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f933"
+  },
+  "muscle": {
+    "group": "People & Body",
+    "keys": [
+      ":muscle:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f4aa"
+  },
+  "mechanical_arm": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_arm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9be"
+  },
+  "mechanical_leg": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanical_leg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9bf"
+  },
+  "leg": {
+    "group": "People & Body",
+    "keys": [
+      ":leg:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b5"
+  },
+  "foot": {
+    "group": "People & Body",
+    "keys": [
+      ":foot:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b6"
+  },
+  "ear": {
+    "group": "People & Body",
+    "keys": [
+      ":ear:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f442"
+  },
+  "ear_with_hearing_aid": {
+    "group": "People & Body",
+    "keys": [
+      ":ear_with_hearing_aid:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9bb"
+  },
+  "nose": {
+    "group": "People & Body",
+    "keys": [
+      ":nose:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f443"
+  },
+  "brain": {
+    "group": "People & Body",
+    "keys": [
+      ":brain:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9e0"
+  },
+  "anatomical_heart": {
+    "group": "People & Body",
+    "keys": [
+      ":anatomical_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac0"
+  },
+  "lungs": {
+    "group": "People & Body",
+    "keys": [
+      ":lungs:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac1"
+  },
+  "tooth": {
+    "group": "People & Body",
+    "keys": [
+      ":tooth:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b7"
+  },
+  "bone": {
+    "group": "People & Body",
+    "keys": [
+      ":bone:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b4"
+  },
+  "eyes": {
+    "group": "People & Body",
+    "keys": [
+      ":eyes:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f440"
+  },
+  "eye": {
+    "group": "People & Body",
+    "keys": [
+      ":eye:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f441"
+  },
+  "tongue": {
+    "group": "People & Body",
+    "keys": [
+      ":tongue:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f445"
+  },
+  "lips": {
+    "group": "People & Body",
+    "keys": [
+      ":lips:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f444"
+  },
+  "biting_lip": {
+    "group": "People & Body",
+    "keys": [
+      ":biting_lip:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fae6"
+  },
+  "baby": {
+    "group": "People & Body",
+    "keys": [
+      ":baby:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f476"
+  },
+  "child": {
+    "group": "People & Body",
+    "keys": [
+      ":child:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d2"
+  },
+  "boy": {
+    "group": "People & Body",
+    "keys": [
+      ":boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f466"
+  },
+  "girl": {
+    "group": "People & Body",
+    "keys": [
+      ":girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f467"
+  },
+  "adult": {
+    "group": "People & Body",
+    "keys": [
+      ":adult:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1"
+  },
+  "person_with_blond_hair": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_blond_hair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f471"
+  },
+  "man": {
+    "group": "People & Body",
+    "keys": [
+      ":man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468"
+  },
+  "bearded_person": {
+    "group": "People & Body",
+    "keys": [
+      ":bearded_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d4"
+  },
+  "man_with_beard": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_beard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d4-200d-2642-fe0f"
+  },
+  "woman_with_beard": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_beard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d4-200d-2640-fe0f"
+  },
+  "red_haired_man": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9b0"
+  },
+  "curly_haired_man": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9b1"
+  },
+  "white_haired_man": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9b3"
+  },
+  "bald_man": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9b2"
+  },
+  "woman": {
+    "group": "People & Body",
+    "keys": [
+      ":woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469"
+  },
+  "red_haired_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9b0"
+  },
+  "red_haired_person": {
+    "group": "People & Body",
+    "keys": [
+      ":red_haired_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9b0"
+  },
+  "curly_haired_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9b1"
+  },
+  "curly_haired_person": {
+    "group": "People & Body",
+    "keys": [
+      ":curly_haired_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9b1"
+  },
+  "white_haired_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9b3"
+  },
+  "white_haired_person": {
+    "group": "People & Body",
+    "keys": [
+      ":white_haired_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9b3"
+  },
+  "bald_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9b2"
+  },
+  "bald_person": {
+    "group": "People & Body",
+    "keys": [
+      ":bald_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9b2"
+  },
+  "blond-haired-woman": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f471-200d-2640-fe0f"
+  },
+  "blond-haired-man": {
+    "group": "People & Body",
+    "keys": [
+      ":blond-haired-man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f471-200d-2642-fe0f"
+  },
+  "older_adult": {
+    "group": "People & Body",
+    "keys": [
+      ":older_adult:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d3"
+  },
+  "older_man": {
+    "group": "People & Body",
+    "keys": [
+      ":older_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f474"
+  },
+  "older_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":older_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f475"
+  },
+  "person_frowning": {
+    "group": "People & Body",
+    "keys": [
+      ":person_frowning:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64d"
+  },
+  "man-frowning": {
+    "group": "People & Body",
+    "keys": [
+      ":man-frowning:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64d-200d-2642-fe0f"
+  },
+  "woman-frowning": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-frowning:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64d-200d-2640-fe0f"
+  },
+  "person_with_pouting_face": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_pouting_face:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64e"
+  },
+  "man-pouting": {
+    "group": "People & Body",
+    "keys": [
+      ":man-pouting:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64e-200d-2642-fe0f"
+  },
+  "woman-pouting": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-pouting:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64e-200d-2640-fe0f"
+  },
+  "no_good": {
+    "group": "People & Body",
+    "keys": [
+      ":no_good:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f645"
+  },
+  "man-gesturing-no": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-no:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f645-200d-2642-fe0f"
+  },
+  "woman-gesturing-no": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-no:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f645-200d-2640-fe0f"
+  },
+  "ok_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":ok_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f646"
+  },
+  "man-gesturing-ok": {
+    "group": "People & Body",
+    "keys": [
+      ":man-gesturing-ok:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f646-200d-2642-fe0f"
+  },
+  "woman-gesturing-ok": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-gesturing-ok:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f646-200d-2640-fe0f"
+  },
+  "information_desk_person": {
+    "group": "People & Body",
+    "keys": [
+      ":information_desk_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f481"
+  },
+  "man-tipping-hand": {
+    "group": "People & Body",
+    "keys": [
+      ":man-tipping-hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f481-200d-2642-fe0f"
+  },
+  "woman-tipping-hand": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-tipping-hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f481-200d-2640-fe0f"
+  },
+  "raising_hand": {
+    "group": "People & Body",
+    "keys": [
+      ":raising_hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64b"
+  },
+  "man-raising-hand": {
+    "group": "People & Body",
+    "keys": [
+      ":man-raising-hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64b-200d-2642-fe0f"
+  },
+  "woman-raising-hand": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-raising-hand:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f64b-200d-2640-fe0f"
+  },
+  "deaf_person": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cf"
+  },
+  "deaf_man": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cf-200d-2642-fe0f"
+  },
+  "deaf_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":deaf_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cf-200d-2640-fe0f"
+  },
+  "bow": {
+    "group": "People & Body",
+    "keys": [
+      ":bow:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f647"
+  },
+  "man-bowing": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bowing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f647-200d-2642-fe0f"
+  },
+  "woman-bowing": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bowing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f647-200d-2640-fe0f"
+  },
+  "face_palm": {
+    "group": "People & Body",
+    "keys": [
+      ":face_palm:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f926"
+  },
+  "man-facepalming": {
+    "group": "People & Body",
+    "keys": [
+      ":man-facepalming:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f926-200d-2642-fe0f"
+  },
+  "woman-facepalming": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-facepalming:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f926-200d-2640-fe0f"
+  },
+  "shrug": {
+    "group": "People & Body",
+    "keys": [
+      ":shrug:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f937"
+  },
+  "man-shrugging": {
+    "group": "People & Body",
+    "keys": [
+      ":man-shrugging:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f937-200d-2642-fe0f"
+  },
+  "woman-shrugging": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-shrugging:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f937-200d-2640-fe0f"
+  },
+  "health_worker": {
+    "group": "People & Body",
+    "keys": [
+      ":health_worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-2695-fe0f"
+  },
+  "male-doctor": {
+    "group": "People & Body",
+    "keys": [
+      ":male-doctor:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-2695-fe0f"
+  },
+  "female-doctor": {
+    "group": "People & Body",
+    "keys": [
+      ":female-doctor:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2695-fe0f"
+  },
+  "student": {
+    "group": "People & Body",
+    "keys": [
+      ":student:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f393"
+  },
+  "male-student": {
+    "group": "People & Body",
+    "keys": [
+      ":male-student:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f393"
+  },
+  "female-student": {
+    "group": "People & Body",
+    "keys": [
+      ":female-student:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f393"
+  },
+  "teacher": {
+    "group": "People & Body",
+    "keys": [
+      ":teacher:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f3eb"
+  },
+  "male-teacher": {
+    "group": "People & Body",
+    "keys": [
+      ":male-teacher:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f3eb"
+  },
+  "female-teacher": {
+    "group": "People & Body",
+    "keys": [
+      ":female-teacher:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f3eb"
+  },
+  "judge": {
+    "group": "People & Body",
+    "keys": [
+      ":judge:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-2696-fe0f"
+  },
+  "male-judge": {
+    "group": "People & Body",
+    "keys": [
+      ":male-judge:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-2696-fe0f"
+  },
+  "female-judge": {
+    "group": "People & Body",
+    "keys": [
+      ":female-judge:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2696-fe0f"
+  },
+  "farmer": {
+    "group": "People & Body",
+    "keys": [
+      ":farmer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f33e"
+  },
+  "male-farmer": {
+    "group": "People & Body",
+    "keys": [
+      ":male-farmer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f33e"
+  },
+  "female-farmer": {
+    "group": "People & Body",
+    "keys": [
+      ":female-farmer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f33e"
+  },
+  "cook": {
+    "group": "People & Body",
+    "keys": [
+      ":cook:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f373"
+  },
+  "male-cook": {
+    "group": "People & Body",
+    "keys": [
+      ":male-cook:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f373"
+  },
+  "female-cook": {
+    "group": "People & Body",
+    "keys": [
+      ":female-cook:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f373"
+  },
+  "mechanic": {
+    "group": "People & Body",
+    "keys": [
+      ":mechanic:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f527"
+  },
+  "male-mechanic": {
+    "group": "People & Body",
+    "keys": [
+      ":male-mechanic:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f527"
+  },
+  "female-mechanic": {
+    "group": "People & Body",
+    "keys": [
+      ":female-mechanic:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f527"
+  },
+  "factory_worker": {
+    "group": "People & Body",
+    "keys": [
+      ":factory_worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f3ed"
+  },
+  "male-factory-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":male-factory-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f3ed"
+  },
+  "female-factory-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":female-factory-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f3ed"
+  },
+  "office_worker": {
+    "group": "People & Body",
+    "keys": [
+      ":office_worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f4bc"
+  },
+  "male-office-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":male-office-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f4bc"
+  },
+  "female-office-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":female-office-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f4bc"
+  },
+  "scientist": {
+    "group": "People & Body",
+    "keys": [
+      ":scientist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f52c"
+  },
+  "male-scientist": {
+    "group": "People & Body",
+    "keys": [
+      ":male-scientist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f52c"
+  },
+  "female-scientist": {
+    "group": "People & Body",
+    "keys": [
+      ":female-scientist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f52c"
+  },
+  "technologist": {
+    "group": "People & Body",
+    "keys": [
+      ":technologist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f4bb"
+  },
+  "male-technologist": {
+    "group": "People & Body",
+    "keys": [
+      ":male-technologist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f4bb"
+  },
+  "female-technologist": {
+    "group": "People & Body",
+    "keys": [
+      ":female-technologist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f4bb"
+  },
+  "singer": {
+    "group": "People & Body",
+    "keys": [
+      ":singer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f3a4"
+  },
+  "male-singer": {
+    "group": "People & Body",
+    "keys": [
+      ":male-singer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f3a4"
+  },
+  "female-singer": {
+    "group": "People & Body",
+    "keys": [
+      ":female-singer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f3a4"
+  },
+  "artist": {
+    "group": "People & Body",
+    "keys": [
+      ":artist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f3a8"
+  },
+  "male-artist": {
+    "group": "People & Body",
+    "keys": [
+      ":male-artist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f3a8"
+  },
+  "female-artist": {
+    "group": "People & Body",
+    "keys": [
+      ":female-artist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f3a8"
+  },
+  "pilot": {
+    "group": "People & Body",
+    "keys": [
+      ":pilot:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-2708-fe0f"
+  },
+  "male-pilot": {
+    "group": "People & Body",
+    "keys": [
+      ":male-pilot:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-2708-fe0f"
+  },
+  "female-pilot": {
+    "group": "People & Body",
+    "keys": [
+      ":female-pilot:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2708-fe0f"
+  },
+  "astronaut": {
+    "group": "People & Body",
+    "keys": [
+      ":astronaut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f680"
+  },
+  "male-astronaut": {
+    "group": "People & Body",
+    "keys": [
+      ":male-astronaut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f680"
+  },
+  "female-astronaut": {
+    "group": "People & Body",
+    "keys": [
+      ":female-astronaut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f680"
+  },
+  "firefighter": {
+    "group": "People & Body",
+    "keys": [
+      ":firefighter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f692"
+  },
+  "male-firefighter": {
+    "group": "People & Body",
+    "keys": [
+      ":male-firefighter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f692"
+  },
+  "female-firefighter": {
+    "group": "People & Body",
+    "keys": [
+      ":female-firefighter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f692"
+  },
+  "cop": {
+    "group": "People & Body",
+    "keys": [
+      ":cop:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46e"
+  },
+  "male-police-officer": {
+    "group": "People & Body",
+    "keys": [
+      ":male-police-officer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46e-200d-2642-fe0f"
+  },
+  "female-police-officer": {
+    "group": "People & Body",
+    "keys": [
+      ":female-police-officer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46e-200d-2640-fe0f"
+  },
+  "sleuth_or_spy": {
+    "group": "People & Body",
+    "keys": [
+      ":sleuth_or_spy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f575"
+  },
+  "male-detective": {
+    "group": "People & Body",
+    "keys": [
+      ":male-detective:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f575-fe0f-200d-2642-fe0f"
+  },
+  "female-detective": {
+    "group": "People & Body",
+    "keys": [
+      ":female-detective:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f575-fe0f-200d-2640-fe0f"
+  },
+  "guardsman": {
+    "group": "People & Body",
+    "keys": [
+      ":guardsman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f482"
+  },
+  "male-guard": {
+    "group": "People & Body",
+    "keys": [
+      ":male-guard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f482-200d-2642-fe0f"
+  },
+  "female-guard": {
+    "group": "People & Body",
+    "keys": [
+      ":female-guard:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f482-200d-2640-fe0f"
+  },
+  "ninja": {
+    "group": "People & Body",
+    "keys": [
+      ":ninja:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f977"
+  },
+  "construction_worker": {
+    "group": "People & Body",
+    "keys": [
+      ":construction_worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f477"
+  },
+  "male-construction-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":male-construction-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f477-200d-2642-fe0f"
+  },
+  "female-construction-worker": {
+    "group": "People & Body",
+    "keys": [
+      ":female-construction-worker:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f477-200d-2640-fe0f"
+  },
+  "person_with_crown": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_crown:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac5"
+  },
+  "prince": {
+    "group": "People & Body",
+    "keys": [
+      ":prince:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f934"
+  },
+  "princess": {
+    "group": "People & Body",
+    "keys": [
+      ":princess:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f478"
+  },
+  "man_with_turban": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_turban:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f473"
+  },
+  "man-wearing-turban": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wearing-turban:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f473-200d-2642-fe0f"
+  },
+  "woman-wearing-turban": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wearing-turban:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f473-200d-2640-fe0f"
+  },
+  "man_with_gua_pi_mao": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_gua_pi_mao:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f472"
+  },
+  "person_with_headscarf": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_headscarf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d5"
+  },
+  "person_in_tuxedo": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_tuxedo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f935"
+  },
+  "man_in_tuxedo": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_tuxedo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f935-200d-2642-fe0f"
+  },
+  "woman_in_tuxedo": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_tuxedo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f935-200d-2640-fe0f"
+  },
+  "bride_with_veil": {
+    "group": "People & Body",
+    "keys": [
+      ":bride_with_veil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f470"
+  },
+  "man_with_veil": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_veil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f470-200d-2642-fe0f"
+  },
+  "woman_with_veil": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_veil:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f470-200d-2640-fe0f"
+  },
+  "pregnant_woman": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f930"
+  },
+  "pregnant_man": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac3"
+  },
+  "pregnant_person": {
+    "group": "People & Body",
+    "keys": [
+      ":pregnant_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac4"
+  },
+  "breast-feeding": {
+    "group": "People & Body",
+    "keys": [
+      ":breast-feeding:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f931"
+  },
+  "woman_feeding_baby": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_feeding_baby:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f37c"
+  },
+  "man_feeding_baby": {
+    "group": "People & Body",
+    "keys": [
+      ":man_feeding_baby:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f37c"
+  },
+  "person_feeding_baby": {
+    "group": "People & Body",
+    "keys": [
+      ":person_feeding_baby:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f37c"
+  },
+  "angel": {
+    "group": "People & Body",
+    "keys": [
+      ":angel:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f47c"
+  },
+  "santa": {
+    "group": "People & Body",
+    "keys": [
+      ":santa:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f385"
+  },
+  "mrs_claus": {
+    "group": "People & Body",
+    "keys": [
+      ":mrs_claus:",
+      ":mother_christmas:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f936"
+  },
+  "mx_claus": {
+    "group": "People & Body",
+    "keys": [
+      ":mx_claus:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f384"
+  },
+  "superhero": {
+    "group": "People & Body",
+    "keys": [
+      ":superhero:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b8"
+  },
+  "male_superhero": {
+    "group": "People & Body",
+    "keys": [
+      ":male_superhero:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b8-200d-2642-fe0f"
+  },
+  "female_superhero": {
+    "group": "People & Body",
+    "keys": [
+      ":female_superhero:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b8-200d-2640-fe0f"
+  },
+  "supervillain": {
+    "group": "People & Body",
+    "keys": [
+      ":supervillain:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b9"
+  },
+  "male_supervillain": {
+    "group": "People & Body",
+    "keys": [
+      ":male_supervillain:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b9-200d-2642-fe0f"
+  },
+  "female_supervillain": {
+    "group": "People & Body",
+    "keys": [
+      ":female_supervillain:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9b9-200d-2640-fe0f"
+  },
+  "mage": {
+    "group": "People & Body",
+    "keys": [
+      ":mage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d9"
+  },
+  "male_mage": {
+    "group": "People & Body",
+    "keys": [
+      ":male_mage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d9-200d-2642-fe0f"
+  },
+  "female_mage": {
+    "group": "People & Body",
+    "keys": [
+      ":female_mage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d9-200d-2640-fe0f"
+  },
+  "fairy": {
+    "group": "People & Body",
+    "keys": [
+      ":fairy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9da"
+  },
+  "male_fairy": {
+    "group": "People & Body",
+    "keys": [
+      ":male_fairy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9da-200d-2642-fe0f"
+  },
+  "female_fairy": {
+    "group": "People & Body",
+    "keys": [
+      ":female_fairy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9da-200d-2640-fe0f"
+  },
+  "vampire": {
+    "group": "People & Body",
+    "keys": [
+      ":vampire:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9db"
+  },
+  "male_vampire": {
+    "group": "People & Body",
+    "keys": [
+      ":male_vampire:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9db-200d-2642-fe0f"
+  },
+  "female_vampire": {
+    "group": "People & Body",
+    "keys": [
+      ":female_vampire:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9db-200d-2640-fe0f"
+  },
+  "merperson": {
+    "group": "People & Body",
+    "keys": [
+      ":merperson:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dc"
+  },
+  "merman": {
+    "group": "People & Body",
+    "keys": [
+      ":merman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dc-200d-2642-fe0f"
+  },
+  "mermaid": {
+    "group": "People & Body",
+    "keys": [
+      ":mermaid:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dc-200d-2640-fe0f"
+  },
+  "elf": {
+    "group": "People & Body",
+    "keys": [
+      ":elf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dd"
+  },
+  "male_elf": {
+    "group": "People & Body",
+    "keys": [
+      ":male_elf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dd-200d-2642-fe0f"
+  },
+  "female_elf": {
+    "group": "People & Body",
+    "keys": [
+      ":female_elf:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9dd-200d-2640-fe0f"
+  },
+  "genie": {
+    "group": "People & Body",
+    "keys": [
+      ":genie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9de"
+  },
+  "male_genie": {
+    "group": "People & Body",
+    "keys": [
+      ":male_genie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9de-200d-2642-fe0f"
+  },
+  "female_genie": {
+    "group": "People & Body",
+    "keys": [
+      ":female_genie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9de-200d-2640-fe0f"
+  },
+  "zombie": {
+    "group": "People & Body",
+    "keys": [
+      ":zombie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9df"
+  },
+  "male_zombie": {
+    "group": "People & Body",
+    "keys": [
+      ":male_zombie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9df-200d-2642-fe0f"
+  },
+  "female_zombie": {
+    "group": "People & Body",
+    "keys": [
+      ":female_zombie:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9df-200d-2640-fe0f"
+  },
+  "troll": {
+    "group": "People & Body",
+    "keys": [
+      ":troll:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cc"
+  },
+  "massage": {
+    "group": "People & Body",
+    "keys": [
+      ":massage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f486"
+  },
+  "man-getting-massage": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-massage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f486-200d-2642-fe0f"
+  },
+  "woman-getting-massage": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-massage:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f486-200d-2640-fe0f"
+  },
+  "haircut": {
+    "group": "People & Body",
+    "keys": [
+      ":haircut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f487"
+  },
+  "man-getting-haircut": {
+    "group": "People & Body",
+    "keys": [
+      ":man-getting-haircut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f487-200d-2642-fe0f"
+  },
+  "woman-getting-haircut": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-getting-haircut:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f487-200d-2640-fe0f"
+  },
+  "walking": {
+    "group": "People & Body",
+    "keys": [
+      ":walking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b6"
+  },
+  "man-walking": {
+    "group": "People & Body",
+    "keys": [
+      ":man-walking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b6-200d-2642-fe0f"
+  },
+  "woman-walking": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-walking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b6-200d-2640-fe0f"
+  },
+  "standing_person": {
+    "group": "People & Body",
+    "keys": [
+      ":standing_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cd"
+  },
+  "man_standing": {
+    "group": "People & Body",
+    "keys": [
+      ":man_standing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cd-200d-2642-fe0f"
+  },
+  "woman_standing": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_standing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9cd-200d-2640-fe0f"
+  },
+  "kneeling_person": {
+    "group": "People & Body",
+    "keys": [
+      ":kneeling_person:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ce"
+  },
+  "man_kneeling": {
+    "group": "People & Body",
+    "keys": [
+      ":man_kneeling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ce-200d-2642-fe0f"
+  },
+  "woman_kneeling": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_kneeling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9ce-200d-2640-fe0f"
+  },
+  "person_with_probing_cane": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_probing_cane:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9af"
+  },
+  "man_with_probing_cane": {
+    "group": "People & Body",
+    "keys": [
+      ":man_with_probing_cane:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9af"
+  },
+  "woman_with_probing_cane": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_with_probing_cane:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9af"
+  },
+  "person_in_motorized_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_motorized_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9bc"
+  },
+  "man_in_motorized_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_motorized_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9bc"
+  },
+  "woman_in_motorized_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_motorized_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9bc"
+  },
+  "person_in_manual_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_manual_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f9bd"
+  },
+  "man_in_manual_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_manual_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f9bd"
+  },
+  "woman_in_manual_wheelchair": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_manual_wheelchair:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f9bd"
+  },
+  "runner": {
+    "group": "People & Body",
+    "keys": [
+      ":runner:",
+      ":running:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c3"
+  },
+  "man-running": {
+    "group": "People & Body",
+    "keys": [
+      ":man-running:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c3-200d-2642-fe0f"
+  },
+  "woman-running": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-running:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c3-200d-2640-fe0f"
+  },
+  "dancer": {
+    "group": "People & Body",
+    "keys": [
+      ":dancer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f483"
+  },
+  "man_dancing": {
+    "group": "People & Body",
+    "keys": [
+      ":man_dancing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f57a"
+  },
+  "man_in_business_suit_levitating": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_business_suit_levitating:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f574"
+  },
+  "dancers": {
+    "group": "People & Body",
+    "keys": [
+      ":dancers:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46f"
+  },
+  "men-with-bunny-ears-partying": {
+    "group": "People & Body",
+    "keys": [
+      ":men-with-bunny-ears-partying:",
+      ":man-with-bunny-ears-partying:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46f-200d-2642-fe0f"
+  },
+  "women-with-bunny-ears-partying": {
+    "group": "People & Body",
+    "keys": [
+      ":women-with-bunny-ears-partying:",
+      ":woman-with-bunny-ears-partying:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46f-200d-2640-fe0f"
+  },
+  "person_in_steamy_room": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_steamy_room:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d6"
+  },
+  "man_in_steamy_room": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_steamy_room:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d6-200d-2642-fe0f"
+  },
+  "woman_in_steamy_room": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_steamy_room:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d6-200d-2640-fe0f"
+  },
+  "person_climbing": {
+    "group": "People & Body",
+    "keys": [
+      ":person_climbing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d7"
+  },
+  "man_climbing": {
+    "group": "People & Body",
+    "keys": [
+      ":man_climbing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d7-200d-2642-fe0f"
+  },
+  "woman_climbing": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_climbing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d7-200d-2640-fe0f"
+  },
+  "fencer": {
+    "group": "People & Body",
+    "keys": [
+      ":fencer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93a"
+  },
+  "horse_racing": {
+    "group": "People & Body",
+    "keys": [
+      ":horse_racing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c7"
+  },
+  "skier": {
+    "group": "People & Body",
+    "keys": [
+      ":skier:"
+    ],
+    "api": "jsdelivr",
+    "location": "26f7"
+  },
+  "snowboarder": {
+    "group": "People & Body",
+    "keys": [
+      ":snowboarder:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c2"
+  },
+  "golfer": {
+    "group": "People & Body",
+    "keys": [
+      ":golfer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cc"
+  },
+  "man-golfing": {
+    "group": "People & Body",
+    "keys": [
+      ":man-golfing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cc-fe0f-200d-2642-fe0f"
+  },
+  "woman-golfing": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-golfing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cc-fe0f-200d-2640-fe0f"
+  },
+  "surfer": {
+    "group": "People & Body",
+    "keys": [
+      ":surfer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c4"
+  },
+  "man-surfing": {
+    "group": "People & Body",
+    "keys": [
+      ":man-surfing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c4-200d-2642-fe0f"
+  },
+  "woman-surfing": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-surfing:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3c4-200d-2640-fe0f"
+  },
+  "rowboat": {
+    "group": "People & Body",
+    "keys": [
+      ":rowboat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6a3"
+  },
+  "man-rowing-boat": {
+    "group": "People & Body",
+    "keys": [
+      ":man-rowing-boat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6a3-200d-2642-fe0f"
+  },
+  "woman-rowing-boat": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-rowing-boat:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6a3-200d-2640-fe0f"
+  },
+  "swimmer": {
+    "group": "People & Body",
+    "keys": [
+      ":swimmer:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3ca"
+  },
+  "man-swimming": {
+    "group": "People & Body",
+    "keys": [
+      ":man-swimming:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3ca-200d-2642-fe0f"
+  },
+  "woman-swimming": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-swimming:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3ca-200d-2640-fe0f"
+  },
+  "person_with_ball": {
+    "group": "People & Body",
+    "keys": [
+      ":person_with_ball:"
+    ],
+    "api": "jsdelivr",
+    "location": "26f9"
+  },
+  "man-bouncing-ball": {
+    "group": "People & Body",
+    "keys": [
+      ":man-bouncing-ball:"
+    ],
+    "api": "jsdelivr",
+    "location": "26f9-fe0f-200d-2642-fe0f"
+  },
+  "woman-bouncing-ball": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-bouncing-ball:"
+    ],
+    "api": "jsdelivr",
+    "location": "26f9-fe0f-200d-2640-fe0f"
+  },
+  "weight_lifter": {
+    "group": "People & Body",
+    "keys": [
+      ":weight_lifter:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cb"
+  },
+  "man-lifting-weights": {
+    "group": "People & Body",
+    "keys": [
+      ":man-lifting-weights:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cb-fe0f-200d-2642-fe0f"
+  },
+  "woman-lifting-weights": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-lifting-weights:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f3cb-fe0f-200d-2640-fe0f"
+  },
+  "bicyclist": {
+    "group": "People & Body",
+    "keys": [
+      ":bicyclist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b4"
+  },
+  "man-biking": {
+    "group": "People & Body",
+    "keys": [
+      ":man-biking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b4-200d-2642-fe0f"
+  },
+  "woman-biking": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-biking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b4-200d-2640-fe0f"
+  },
+  "mountain_bicyclist": {
+    "group": "People & Body",
+    "keys": [
+      ":mountain_bicyclist:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b5"
+  },
+  "man-mountain-biking": {
+    "group": "People & Body",
+    "keys": [
+      ":man-mountain-biking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b5-200d-2642-fe0f"
+  },
+  "woman-mountain-biking": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-mountain-biking:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6b5-200d-2640-fe0f"
+  },
+  "person_doing_cartwheel": {
+    "group": "People & Body",
+    "keys": [
+      ":person_doing_cartwheel:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f938"
+  },
+  "man-cartwheeling": {
+    "group": "People & Body",
+    "keys": [
+      ":man-cartwheeling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f938-200d-2642-fe0f"
+  },
+  "woman-cartwheeling": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-cartwheeling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f938-200d-2640-fe0f"
+  },
+  "wrestlers": {
+    "group": "People & Body",
+    "keys": [
+      ":wrestlers:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93c"
+  },
+  "man-wrestling": {
+    "group": "People & Body",
+    "keys": [
+      ":man-wrestling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93c-200d-2642-fe0f"
+  },
+  "woman-wrestling": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-wrestling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93c-200d-2640-fe0f"
+  },
+  "water_polo": {
+    "group": "People & Body",
+    "keys": [
+      ":water_polo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93d"
+  },
+  "man-playing-water-polo": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-water-polo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93d-200d-2642-fe0f"
+  },
+  "woman-playing-water-polo": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-water-polo:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93d-200d-2640-fe0f"
+  },
+  "handball": {
+    "group": "People & Body",
+    "keys": [
+      ":handball:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93e"
+  },
+  "man-playing-handball": {
+    "group": "People & Body",
+    "keys": [
+      ":man-playing-handball:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93e-200d-2642-fe0f"
+  },
+  "woman-playing-handball": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-playing-handball:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f93e-200d-2640-fe0f"
+  },
+  "juggling": {
+    "group": "People & Body",
+    "keys": [
+      ":juggling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f939"
+  },
+  "man-juggling": {
+    "group": "People & Body",
+    "keys": [
+      ":man-juggling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f939-200d-2642-fe0f"
+  },
+  "woman-juggling": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-juggling:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f939-200d-2640-fe0f"
+  },
+  "person_in_lotus_position": {
+    "group": "People & Body",
+    "keys": [
+      ":person_in_lotus_position:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d8"
+  },
+  "man_in_lotus_position": {
+    "group": "People & Body",
+    "keys": [
+      ":man_in_lotus_position:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d8-200d-2642-fe0f"
+  },
+  "woman_in_lotus_position": {
+    "group": "People & Body",
+    "keys": [
+      ":woman_in_lotus_position:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d8-200d-2640-fe0f"
+  },
+  "bath": {
+    "group": "People & Body",
+    "keys": [
+      ":bath:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6c0"
+  },
+  "sleeping_accommodation": {
+    "group": "People & Body",
+    "keys": [
+      ":sleeping_accommodation:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f6cc"
+  },
+  "people_holding_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":people_holding_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f9d1-200d-1f91d-200d-1f9d1"
+  },
+  "two_women_holding_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":two_women_holding_hands:",
+      ":women_holding_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46d"
+  },
+  "man_and_woman_holding_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":man_and_woman_holding_hands:",
+      ":woman_and_man_holding_hands:",
+      ":couple:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46b"
+  },
+  "two_men_holding_hands": {
+    "group": "People & Body",
+    "keys": [
+      ":two_men_holding_hands:",
+      ":men_holding_hands:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46c"
+  },
+  "couplekiss": {
+    "group": "People & Body",
+    "keys": [
+      ":couplekiss:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f48f"
+  },
+  "woman-kiss-man": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "man-kiss-man": {
+    "group": "People & Body",
+    "keys": [
+      ":man-kiss-man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-2764-fe0f-200d-1f48b-200d-1f468"
+  },
+  "woman-kiss-woman": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-kiss-woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2764-fe0f-200d-1f48b-200d-1f469"
+  },
+  "couple_with_heart": {
+    "group": "People & Body",
+    "keys": [
+      ":couple_with_heart:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f491"
+  },
+  "woman-heart-man": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2764-fe0f-200d-1f468"
+  },
+  "man-heart-man": {
+    "group": "People & Body",
+    "keys": [
+      ":man-heart-man:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-2764-fe0f-200d-1f468"
+  },
+  "woman-heart-woman": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-heart-woman:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-2764-fe0f-200d-1f469"
+  },
+  "man-woman-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f469-200d-1f466"
+  },
+  "man-woman-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f469-200d-1f467"
+  },
+  "man-woman-girl-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "man-woman-boy-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-boy-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "man-woman-girl-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-woman-girl-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-man-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f468-200d-1f466"
+  },
+  "man-man-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f468-200d-1f467"
+  },
+  "man-man-girl-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f466"
+  },
+  "man-man-boy-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-boy-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f468-200d-1f466-200d-1f466"
+  },
+  "man-man-girl-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-man-girl-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f468-200d-1f467-200d-1f467"
+  },
+  "woman-woman-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f469-200d-1f466"
+  },
+  "woman-woman-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f469-200d-1f467"
+  },
+  "woman-woman-girl-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f466"
+  },
+  "woman-woman-boy-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-boy-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f469-200d-1f466-200d-1f466"
+  },
+  "woman-woman-girl-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-woman-girl-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f469-200d-1f467-200d-1f467"
+  },
+  "man-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f466"
+  },
+  "man-boy-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-boy-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f466-200d-1f466"
+  },
+  "man-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f467"
+  },
+  "man-girl-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f467-200d-1f466"
+  },
+  "man-girl-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":man-girl-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f468-200d-1f467-200d-1f467"
+  },
+  "woman-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f466"
+  },
+  "woman-boy-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-boy-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f466-200d-1f466"
+  },
+  "woman-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f467"
+  },
+  "woman-girl-boy": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-boy:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f467-200d-1f466"
+  },
+  "woman-girl-girl": {
+    "group": "People & Body",
+    "keys": [
+      ":woman-girl-girl:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f469-200d-1f467-200d-1f467"
+  },
+  "speaking_head_in_silhouette": {
+    "group": "People & Body",
+    "keys": [
+      ":speaking_head_in_silhouette:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f5e3"
+  },
+  "bust_in_silhouette": {
+    "group": "People & Body",
+    "keys": [
+      ":bust_in_silhouette:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f464"
+  },
+  "busts_in_silhouette": {
+    "group": "People & Body",
+    "keys": [
+      ":busts_in_silhouette:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f465"
+  },
+  "people_hugging": {
+    "group": "People & Body",
+    "keys": [
+      ":people_hugging:"
+    ],
+    "api": "jsdelivr",
+    "location": "1fac2"
+  },
+  "family": {
+    "group": "People & Body",
+    "keys": [
+      ":family:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f46a"
+  },
+  "footprints": {
+    "group": "People & Body",
+    "keys": [
+      ":footprints:"
+    ],
+    "api": "jsdelivr",
+    "location": "1f463"
+  }
+}

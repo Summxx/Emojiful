@@ -1,0 +1,1762 @@
+{
+  "atm_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":atm_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3e7"
+  },
+  "put_litter_in_its_place_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":put_litter_in_its_place_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6ae"
+  },
+  "potable_water_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":potable_water_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b0"
+  },
+  "wheelchair_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":wheelchair_apple:"
+    ],
+    "api": "apple",
+    "location": "267f"
+  },
+  "mens_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":mens_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b9"
+  },
+  "womens_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":womens_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6ba"
+  },
+  "restroom_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":restroom_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6bb"
+  },
+  "baby_symbol_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":baby_symbol_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6bc"
+  },
+  "wc_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":wc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6be"
+  },
+  "passport_control_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":passport_control_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6c2"
+  },
+  "customs_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":customs_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6c3"
+  },
+  "baggage_claim_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":baggage_claim_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6c4"
+  },
+  "left_luggage_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":left_luggage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6c5"
+  },
+  "warning_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":warning_apple:"
+    ],
+    "api": "apple",
+    "location": "26a0-fe0f"
+  },
+  "children_crossing_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":children_crossing_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b8"
+  },
+  "no_entry_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_entry_apple:"
+    ],
+    "api": "apple",
+    "location": "26d4"
+  },
+  "no_entry_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_entry_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6ab"
+  },
+  "no_bicycles_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_bicycles_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b3"
+  },
+  "no_smoking_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_smoking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6ad"
+  },
+  "do_not_litter_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":do_not_litter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6af"
+  },
+  "non-potable_water_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":non-potable_water_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b1"
+  },
+  "no_pedestrians_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_pedestrians_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6b7"
+  },
+  "no_mobile_phones_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":no_mobile_phones_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4f5"
+  },
+  "underage_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":underage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51e"
+  },
+  "radioactive_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":radioactive_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "2622-fe0f"
+  },
+  "biohazard_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":biohazard_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "2623-fe0f"
+  },
+  "arrow_up_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up_apple:"
+    ],
+    "api": "apple",
+    "location": "2b06-fe0f"
+  },
+  "arrow_upper_right_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_upper_right_apple:"
+    ],
+    "api": "apple",
+    "location": "2197-fe0f"
+  },
+  "arrow_right_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_right_apple:"
+    ],
+    "api": "apple",
+    "location": "27a1-fe0f"
+  },
+  "arrow_lower_right_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_lower_right_apple:"
+    ],
+    "api": "apple",
+    "location": "2198-fe0f"
+  },
+  "arrow_down_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_down_apple:"
+    ],
+    "api": "apple",
+    "location": "2b07-fe0f"
+  },
+  "arrow_lower_left_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_lower_left_apple:"
+    ],
+    "api": "apple",
+    "location": "2199-fe0f"
+  },
+  "arrow_left_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_left_apple:"
+    ],
+    "api": "apple",
+    "location": "2b05-fe0f"
+  },
+  "arrow_upper_left_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_upper_left_apple:"
+    ],
+    "api": "apple",
+    "location": "2196-fe0f"
+  },
+  "arrow_up_down_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up_down_apple:"
+    ],
+    "api": "apple",
+    "location": "2195-fe0f"
+  },
+  "left_right_arrow_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":left_right_arrow_apple:"
+    ],
+    "api": "apple",
+    "location": "2194-fe0f"
+  },
+  "leftwards_arrow_with_hook_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":leftwards_arrow_with_hook_apple:"
+    ],
+    "api": "apple",
+    "location": "21a9-fe0f"
+  },
+  "arrow_right_hook_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_right_hook_apple:"
+    ],
+    "api": "apple",
+    "location": "21aa-fe0f"
+  },
+  "arrow_heading_up_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_heading_up_apple:"
+    ],
+    "api": "apple",
+    "location": "2934-fe0f"
+  },
+  "arrow_heading_down_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_heading_down_apple:"
+    ],
+    "api": "apple",
+    "location": "2935-fe0f"
+  },
+  "arrows_clockwise_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrows_clockwise_apple:"
+    ],
+    "api": "apple",
+    "location": "1f503"
+  },
+  "arrows_counterclockwise_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrows_counterclockwise_apple:"
+    ],
+    "api": "apple",
+    "location": "1f504"
+  },
+  "back_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":back_apple:"
+    ],
+    "api": "apple",
+    "location": "1f519"
+  },
+  "end_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":end_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51a"
+  },
+  "on_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":on_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51b"
+  },
+  "soon_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":soon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51c"
+  },
+  "top_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":top_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51d"
+  },
+  "place_of_worship_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":place_of_worship_apple:"
+    ],
+    "api": "apple",
+    "location": "1f6d0"
+  },
+  "atom_symbol_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":atom_symbol_apple:"
+    ],
+    "api": "apple",
+    "location": "269b-fe0f"
+  },
+  "om_symbol_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":om_symbol_apple:"
+    ],
+    "api": "apple",
+    "location": "1f549-fe0f"
+  },
+  "star_of_david_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":star_of_david_apple:"
+    ],
+    "api": "apple",
+    "location": "2721-fe0f"
+  },
+  "wheel_of_dharma_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":wheel_of_dharma_apple:"
+    ],
+    "api": "apple",
+    "location": "2638-fe0f"
+  },
+  "yin_yang_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":yin_yang_apple:"
+    ],
+    "api": "apple",
+    "location": "262f-fe0f"
+  },
+  "latin_cross_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":latin_cross_apple:"
+    ],
+    "api": "apple",
+    "location": "271d-fe0f"
+  },
+  "orthodox_cross_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":orthodox_cross_apple:"
+    ],
+    "api": "apple",
+    "location": "2626-fe0f"
+  },
+  "star_and_crescent_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":star_and_crescent_apple:"
+    ],
+    "api": "apple",
+    "location": "262a-fe0f"
+  },
+  "peace_symbol_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":peace_symbol_apple:"
+    ],
+    "api": "apple",
+    "location": "262e-fe0f"
+  },
+  "menorah_with_nine_branches_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":menorah_with_nine_branches_apple:"
+    ],
+    "api": "apple",
+    "location": "1f54e"
+  },
+  "six_pointed_star_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":six_pointed_star_apple:"
+    ],
+    "api": "apple",
+    "location": "1f52f"
+  },
+  "khanda": {
+    "group": "Symbols",
+    "keys": [
+      ":khanda:"
+    ],
+    "api": "apple",
+    "location": "1faaf"
+  },
+  "aries_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":aries_apple:"
+    ],
+    "api": "apple",
+    "location": "2648"
+  },
+  "taurus_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":taurus_apple:"
+    ],
+    "api": "apple",
+    "location": "2649"
+  },
+  "gemini_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":gemini_apple:"
+    ],
+    "api": "apple",
+    "location": "264a"
+  },
+  "cancer_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":cancer_apple:"
+    ],
+    "api": "apple",
+    "location": "264b"
+  },
+  "leo_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":leo_apple:"
+    ],
+    "api": "apple",
+    "location": "264c"
+  },
+  "virgo_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":virgo_apple:"
+    ],
+    "api": "apple",
+    "location": "264d"
+  },
+  "libra_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":libra_apple:"
+    ],
+    "api": "apple",
+    "location": "264e"
+  },
+  "scorpius_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":scorpius_apple:"
+    ],
+    "api": "apple",
+    "location": "264f"
+  },
+  "sagittarius_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":sagittarius_apple:"
+    ],
+    "api": "apple",
+    "location": "2650"
+  },
+  "capricorn_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":capricorn_apple:"
+    ],
+    "api": "apple",
+    "location": "2651"
+  },
+  "aquarius_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":aquarius_apple:"
+    ],
+    "api": "apple",
+    "location": "2652"
+  },
+  "pisces_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":pisces_apple:"
+    ],
+    "api": "apple",
+    "location": "2653"
+  },
+  "ophiuchus_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ophiuchus_apple:"
+    ],
+    "api": "apple",
+    "location": "26ce"
+  },
+  "twisted_rightwards_arrows_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":twisted_rightwards_arrows_apple:"
+    ],
+    "api": "apple",
+    "location": "1f500"
+  },
+  "repeat_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":repeat_apple:"
+    ],
+    "api": "apple",
+    "location": "1f501"
+  },
+  "repeat_one_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":repeat_one_apple:"
+    ],
+    "api": "apple",
+    "location": "1f502"
+  },
+  "arrow_forward_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_forward_apple:"
+    ],
+    "api": "apple",
+    "location": "25b6-fe0f"
+  },
+  "fast_forward_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":fast_forward_apple:"
+    ],
+    "api": "apple",
+    "location": "23e9"
+  },
+  "black_right_pointing_double_triangle_with_vertical_bar_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_right_pointing_double_triangle_with_vertical_bar_apple:"
+    ],
+    "api": "apple",
+    "location": "23ed-fe0f"
+  },
+  "black_right_pointing_triangle_with_double_vertical_bar_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_right_pointing_triangle_with_double_vertical_bar_apple:"
+    ],
+    "api": "apple",
+    "location": "23ef-fe0f"
+  },
+  "arrow_backward_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_backward_apple:"
+    ],
+    "api": "apple",
+    "location": "25c0-fe0f"
+  },
+  "rewind_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":rewind_apple:"
+    ],
+    "api": "apple",
+    "location": "23ea"
+  },
+  "black_left_pointing_double_triangle_with_vertical_bar_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_left_pointing_double_triangle_with_vertical_bar_apple:"
+    ],
+    "api": "apple",
+    "location": "23ee-fe0f"
+  },
+  "arrow_up_small_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_up_small_apple:"
+    ],
+    "api": "apple",
+    "location": "1f53c"
+  },
+  "arrow_double_up_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_double_up_apple:"
+    ],
+    "api": "apple",
+    "location": "23eb"
+  },
+  "arrow_down_small_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_down_small_apple:"
+    ],
+    "api": "apple",
+    "location": "1f53d"
+  },
+  "arrow_double_down_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":arrow_double_down_apple:"
+    ],
+    "api": "apple",
+    "location": "23ec"
+  },
+  "double_vertical_bar_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":double_vertical_bar_apple:"
+    ],
+    "api": "apple",
+    "location": "23f8-fe0f"
+  },
+  "black_square_for_stop_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_square_for_stop_apple:"
+    ],
+    "api": "apple",
+    "location": "23f9-fe0f"
+  },
+  "black_circle_for_record_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_circle_for_record_apple:"
+    ],
+    "api": "apple",
+    "location": "23fa-fe0f"
+  },
+  "eject_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":eject_apple:"
+    ],
+    "api": "apple",
+    "location": "23cf-fe0f"
+  },
+  "cinema_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":cinema_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3a6"
+  },
+  "low_brightness_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":low_brightness_apple:"
+    ],
+    "api": "apple",
+    "location": "1f505"
+  },
+  "high_brightness_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":high_brightness_apple:"
+    ],
+    "api": "apple",
+    "location": "1f506"
+  },
+  "signal_strength_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":signal_strength_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4f6"
+  },
+  "wireless": {
+    "group": "Symbols",
+    "keys": [
+      ":wireless:"
+    ],
+    "api": "apple",
+    "location": "1f6dc"
+  },
+  "vibration_mode_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":vibration_mode_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4f3"
+  },
+  "mobile_phone_off_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":mobile_phone_off_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4f4"
+  },
+  "transgender_symbol_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":transgender_symbol_apple:"
+    ],
+    "api": "apple",
+    "location": "26a7-fe0f"
+  },
+  "heavy_multiplication_x_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_multiplication_x_apple:"
+    ],
+    "api": "apple",
+    "location": "2716-fe0f"
+  },
+  "heavy_plus_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_plus_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "2795"
+  },
+  "heavy_minus_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_minus_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "2796"
+  },
+  "heavy_division_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_division_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "2797"
+  },
+  "heavy_equals_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_equals_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7f0"
+  },
+  "infinity_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":infinity_apple:"
+    ],
+    "api": "apple",
+    "location": "267e-fe0f"
+  },
+  "bangbang_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":bangbang_apple:"
+    ],
+    "api": "apple",
+    "location": "203c-fe0f"
+  },
+  "interrobang_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":interrobang_apple:"
+    ],
+    "api": "apple",
+    "location": "2049-fe0f"
+  },
+  "question_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":question_apple:"
+    ],
+    "api": "apple",
+    "location": "2753"
+  },
+  "grey_question_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":grey_question_apple:"
+    ],
+    "api": "apple",
+    "location": "2754"
+  },
+  "grey_exclamation_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":grey_exclamation_apple:"
+    ],
+    "api": "apple",
+    "location": "2755"
+  },
+  "exclamation_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":exclamation_apple:"
+    ],
+    "api": "apple",
+    "location": "2757"
+  },
+  "wavy_dash_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":wavy_dash_apple:"
+    ],
+    "api": "apple",
+    "location": "3030-fe0f"
+  },
+  "currency_exchange_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":currency_exchange_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4b1"
+  },
+  "heavy_dollar_sign_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_dollar_sign_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4b2"
+  },
+  "recycle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":recycle_apple:"
+    ],
+    "api": "apple",
+    "location": "267b-fe0f"
+  },
+  "fleur_de_lis_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":fleur_de_lis_apple:"
+    ],
+    "api": "apple",
+    "location": "269c-fe0f"
+  },
+  "trident_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":trident_apple:"
+    ],
+    "api": "apple",
+    "location": "1f531"
+  },
+  "name_badge_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":name_badge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4db"
+  },
+  "beginner_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":beginner_apple:"
+    ],
+    "api": "apple",
+    "location": "1f530"
+  },
+  "o_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":o_apple:"
+    ],
+    "api": "apple",
+    "location": "2b55"
+  },
+  "white_check_mark_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_check_mark_apple:"
+    ],
+    "api": "apple",
+    "location": "2705"
+  },
+  "ballot_box_with_check_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ballot_box_with_check_apple:"
+    ],
+    "api": "apple",
+    "location": "2611-fe0f"
+  },
+  "heavy_check_mark_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":heavy_check_mark_apple:"
+    ],
+    "api": "apple",
+    "location": "2714-fe0f"
+  },
+  "x_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":x_apple:"
+    ],
+    "api": "apple",
+    "location": "274c"
+  },
+  "negative_squared_cross_mark_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":negative_squared_cross_mark_apple:"
+    ],
+    "api": "apple",
+    "location": "274e"
+  },
+  "curly_loop_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":curly_loop_apple:"
+    ],
+    "api": "apple",
+    "location": "27b0"
+  },
+  "loop_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":loop_apple:"
+    ],
+    "api": "apple",
+    "location": "27bf"
+  },
+  "part_alternation_mark_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":part_alternation_mark_apple:"
+    ],
+    "api": "apple",
+    "location": "303d-fe0f"
+  },
+  "eight_spoked_asterisk_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":eight_spoked_asterisk_apple:"
+    ],
+    "api": "apple",
+    "location": "2733-fe0f"
+  },
+  "eight_pointed_black_star_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":eight_pointed_black_star_apple:"
+    ],
+    "api": "apple",
+    "location": "2734-fe0f"
+  },
+  "sparkle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":sparkle_apple:"
+    ],
+    "api": "apple",
+    "location": "2747-fe0f"
+  },
+  "copyright": {
+    "group": "Symbols",
+    "keys": [
+      ":copyright:"
+    ],
+    "api": "apple",
+    "location": "00a9-fe0f"
+  },
+  "registered": {
+    "group": "Symbols",
+    "keys": [
+      ":registered:"
+    ],
+    "api": "apple",
+    "location": "00ae-fe0f"
+  },
+  "tm_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":tm_apple:"
+    ],
+    "api": "apple",
+    "location": "2122-fe0f"
+  },
+  "hash": {
+    "group": "Symbols",
+    "keys": [
+      ":hash:"
+    ],
+    "api": "apple",
+    "location": "0023-fe0f-20e3"
+  },
+  "keycap_star": {
+    "group": "Symbols",
+    "keys": [
+      ":keycap_star:"
+    ],
+    "api": "apple",
+    "location": "002a-fe0f-20e3"
+  },
+  "zero": {
+    "group": "Symbols",
+    "keys": [
+      ":zero:"
+    ],
+    "api": "apple",
+    "location": "0030-fe0f-20e3"
+  },
+  "one": {
+    "group": "Symbols",
+    "keys": [
+      ":one:"
+    ],
+    "api": "apple",
+    "location": "0031-fe0f-20e3"
+  },
+  "two": {
+    "group": "Symbols",
+    "keys": [
+      ":two:"
+    ],
+    "api": "apple",
+    "location": "0032-fe0f-20e3"
+  },
+  "three": {
+    "group": "Symbols",
+    "keys": [
+      ":three:"
+    ],
+    "api": "apple",
+    "location": "0033-fe0f-20e3"
+  },
+  "four": {
+    "group": "Symbols",
+    "keys": [
+      ":four:"
+    ],
+    "api": "apple",
+    "location": "0034-fe0f-20e3"
+  },
+  "five": {
+    "group": "Symbols",
+    "keys": [
+      ":five:"
+    ],
+    "api": "apple",
+    "location": "0035-fe0f-20e3"
+  },
+  "six": {
+    "group": "Symbols",
+    "keys": [
+      ":six:"
+    ],
+    "api": "apple",
+    "location": "0036-fe0f-20e3"
+  },
+  "seven": {
+    "group": "Symbols",
+    "keys": [
+      ":seven:"
+    ],
+    "api": "apple",
+    "location": "0037-fe0f-20e3"
+  },
+  "eight": {
+    "group": "Symbols",
+    "keys": [
+      ":eight:"
+    ],
+    "api": "apple",
+    "location": "0038-fe0f-20e3"
+  },
+  "nine": {
+    "group": "Symbols",
+    "keys": [
+      ":nine:"
+    ],
+    "api": "apple",
+    "location": "0039-fe0f-20e3"
+  },
+  "keycap_ten_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":keycap_ten_apple:"
+    ],
+    "api": "apple",
+    "location": "1f51f"
+  },
+  "capital_abcd_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":capital_abcd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f520"
+  },
+  "abcd_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":abcd_apple:"
+    ],
+    "api": "apple",
+    "location": "1f521"
+  },
+  "1234_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":1234_apple:"
+    ],
+    "api": "apple",
+    "location": "1f522"
+  },
+  "symbols_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":symbols_apple:"
+    ],
+    "api": "apple",
+    "location": "1f523"
+  },
+  "abc_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":abc_apple:"
+    ],
+    "api": "apple",
+    "location": "1f524"
+  },
+  "a_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":a_apple:"
+    ],
+    "api": "apple",
+    "location": "1f170-fe0f"
+  },
+  "ab_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ab_apple:"
+    ],
+    "api": "apple",
+    "location": "1f18e"
+  },
+  "b_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":b_apple:"
+    ],
+    "api": "apple",
+    "location": "1f171-fe0f"
+  },
+  "cl_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":cl_apple:"
+    ],
+    "api": "apple",
+    "location": "1f191"
+  },
+  "cool_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":cool_apple:"
+    ],
+    "api": "apple",
+    "location": "1f192"
+  },
+  "free_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":free_apple:"
+    ],
+    "api": "apple",
+    "location": "1f193"
+  },
+  "information_source_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":information_source_apple:"
+    ],
+    "api": "apple",
+    "location": "2139-fe0f"
+  },
+  "id_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":id_apple:"
+    ],
+    "api": "apple",
+    "location": "1f194"
+  },
+  "m_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":m_apple:"
+    ],
+    "api": "apple",
+    "location": "24c2-fe0f"
+  },
+  "new_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":new_apple:"
+    ],
+    "api": "apple",
+    "location": "1f195"
+  },
+  "ng_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ng_apple:"
+    ],
+    "api": "apple",
+    "location": "1f196"
+  },
+  "o2_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":o2_apple:"
+    ],
+    "api": "apple",
+    "location": "1f17e-fe0f"
+  },
+  "ok_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ok_apple:"
+    ],
+    "api": "apple",
+    "location": "1f197"
+  },
+  "parking_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":parking_apple:"
+    ],
+    "api": "apple",
+    "location": "1f17f-fe0f"
+  },
+  "sos_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":sos_apple:"
+    ],
+    "api": "apple",
+    "location": "1f198"
+  },
+  "up_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":up_apple:"
+    ],
+    "api": "apple",
+    "location": "1f199"
+  },
+  "vs_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":vs_apple:"
+    ],
+    "api": "apple",
+    "location": "1f19a"
+  },
+  "koko_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":koko_apple:"
+    ],
+    "api": "apple",
+    "location": "1f201"
+  },
+  "sa_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":sa_apple:"
+    ],
+    "api": "apple",
+    "location": "1f202-fe0f"
+  },
+  "u6708_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u6708_apple:"
+    ],
+    "api": "apple",
+    "location": "1f237-fe0f"
+  },
+  "u6709_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u6709_apple:"
+    ],
+    "api": "apple",
+    "location": "1f236"
+  },
+  "u6307_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u6307_apple:"
+    ],
+    "api": "apple",
+    "location": "1f22f"
+  },
+  "ideograph_advantage_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":ideograph_advantage_apple:"
+    ],
+    "api": "apple",
+    "location": "1f250"
+  },
+  "u5272_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u5272_apple:"
+    ],
+    "api": "apple",
+    "location": "1f239"
+  },
+  "u7121_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u7121_apple:"
+    ],
+    "api": "apple",
+    "location": "1f21a"
+  },
+  "u7981_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u7981_apple:"
+    ],
+    "api": "apple",
+    "location": "1f232"
+  },
+  "accept_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":accept_apple:"
+    ],
+    "api": "apple",
+    "location": "1f251"
+  },
+  "u7533_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u7533_apple:"
+    ],
+    "api": "apple",
+    "location": "1f238"
+  },
+  "u5408_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u5408_apple:"
+    ],
+    "api": "apple",
+    "location": "1f234"
+  },
+  "u7a7a_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u7a7a_apple:"
+    ],
+    "api": "apple",
+    "location": "1f233"
+  },
+  "congratulations_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":congratulations_apple:"
+    ],
+    "api": "apple",
+    "location": "3297-fe0f"
+  },
+  "secret_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":secret_apple:"
+    ],
+    "api": "apple",
+    "location": "3299-fe0f"
+  },
+  "u55b6_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u55b6_apple:"
+    ],
+    "api": "apple",
+    "location": "1f23a"
+  },
+  "u6e80_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":u6e80_apple:"
+    ],
+    "api": "apple",
+    "location": "1f235"
+  },
+  "red_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":red_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f534"
+  },
+  "large_orange_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e0"
+  },
+  "large_yellow_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_yellow_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e1"
+  },
+  "large_green_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_green_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e2"
+  },
+  "large_blue_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f535"
+  },
+  "large_purple_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_purple_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e3"
+  },
+  "large_brown_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_brown_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e4"
+  },
+  "black_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "26ab"
+  },
+  "white_circle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_circle_apple:"
+    ],
+    "api": "apple",
+    "location": "26aa"
+  },
+  "large_red_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_red_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e5"
+  },
+  "large_orange_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e7"
+  },
+  "large_yellow_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_yellow_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e8"
+  },
+  "large_green_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_green_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e9"
+  },
+  "large_blue_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7e6"
+  },
+  "large_purple_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_purple_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7ea"
+  },
+  "large_brown_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_brown_square_apple:"
+    ],
+    "api": "apple",
+    "location": "1f7eb"
+  },
+  "black_large_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_large_square_apple:"
+    ],
+    "api": "apple",
+    "location": "2b1b"
+  },
+  "white_large_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_large_square_apple:"
+    ],
+    "api": "apple",
+    "location": "2b1c"
+  },
+  "black_medium_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_medium_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25fc-fe0f"
+  },
+  "white_medium_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_medium_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25fb-fe0f"
+  },
+  "black_medium_small_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_medium_small_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25fe"
+  },
+  "white_medium_small_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_medium_small_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25fd"
+  },
+  "black_small_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_small_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25aa-fe0f"
+  },
+  "white_small_square_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_small_square_apple:"
+    ],
+    "api": "apple",
+    "location": "25ab-fe0f"
+  },
+  "large_orange_diamond_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_orange_diamond_apple:"
+    ],
+    "api": "apple",
+    "location": "1f536"
+  },
+  "large_blue_diamond_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":large_blue_diamond_apple:"
+    ],
+    "api": "apple",
+    "location": "1f537"
+  },
+  "small_orange_diamond_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":small_orange_diamond_apple:"
+    ],
+    "api": "apple",
+    "location": "1f538"
+  },
+  "small_blue_diamond_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":small_blue_diamond_apple:"
+    ],
+    "api": "apple",
+    "location": "1f539"
+  },
+  "small_red_triangle_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":small_red_triangle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f53a"
+  },
+  "small_red_triangle_down_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":small_red_triangle_down_apple:"
+    ],
+    "api": "apple",
+    "location": "1f53b"
+  },
+  "diamond_shape_with_a_dot_inside_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":diamond_shape_with_a_dot_inside_apple:"
+    ],
+    "api": "apple",
+    "location": "1f4a0"
+  },
+  "radio_button_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":radio_button_apple:"
+    ],
+    "api": "apple",
+    "location": "1f518"
+  },
+  "white_square_button_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":white_square_button_apple:"
+    ],
+    "api": "apple",
+    "location": "1f533"
+  },
+  "black_square_button_apple": {
+    "group": "Symbols",
+    "keys": [
+      ":black_square_button_apple:"
+    ],
+    "api": "apple",
+    "location": "1f532"
+  }
+}

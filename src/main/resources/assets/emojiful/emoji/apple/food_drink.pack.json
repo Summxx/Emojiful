@@ -1,0 +1,1082 @@
+{
+  "grapes_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":grapes_apple:"
+    ],
+    "api": "apple",
+    "location": "1f347"
+  },
+  "melon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":melon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f348"
+  },
+  "watermelon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":watermelon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f349"
+  },
+  "tangerine_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tangerine_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34a"
+  },
+  "lemon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lemon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34b"
+  },
+  "lime": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lime:"
+    ],
+    "api": "apple",
+    "location": "1f34b-200d-1f7e9"
+  },
+  "banana_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":banana_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34c"
+  },
+  "pineapple_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pineapple_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34d"
+  },
+  "mango_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":mango_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96d"
+  },
+  "apple_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":apple_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34e"
+  },
+  "green_apple_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":green_apple_apple:"
+    ],
+    "api": "apple",
+    "location": "1f34f"
+  },
+  "pear_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pear_apple:"
+    ],
+    "api": "apple",
+    "location": "1f350"
+  },
+  "peach_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":peach_apple:"
+    ],
+    "api": "apple",
+    "location": "1f351"
+  },
+  "cherries_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cherries_apple:"
+    ],
+    "api": "apple",
+    "location": "1f352"
+  },
+  "strawberry_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":strawberry_apple:"
+    ],
+    "api": "apple",
+    "location": "1f353"
+  },
+  "blueberries_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":blueberries_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad0"
+  },
+  "kiwifruit_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":kiwifruit_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95d"
+  },
+  "tomato_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tomato_apple:"
+    ],
+    "api": "apple",
+    "location": "1f345"
+  },
+  "olive_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":olive_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad2"
+  },
+  "coconut_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":coconut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f965"
+  },
+  "avocado_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":avocado_apple:"
+    ],
+    "api": "apple",
+    "location": "1f951"
+  },
+  "eggplant_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":eggplant_apple:"
+    ],
+    "api": "apple",
+    "location": "1f346"
+  },
+  "potato_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":potato_apple:"
+    ],
+    "api": "apple",
+    "location": "1f954"
+  },
+  "carrot_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":carrot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f955"
+  },
+  "corn_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":corn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f33d"
+  },
+  "hot_pepper_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hot_pepper_apple:"
+    ],
+    "api": "apple",
+    "location": "1f336-fe0f"
+  },
+  "bell_pepper_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bell_pepper_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad1"
+  },
+  "cucumber_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cucumber_apple:"
+    ],
+    "api": "apple",
+    "location": "1f952"
+  },
+  "leafy_green_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":leafy_green_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96c"
+  },
+  "broccoli_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":broccoli_apple:"
+    ],
+    "api": "apple",
+    "location": "1f966"
+  },
+  "garlic_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":garlic_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c4"
+  },
+  "onion_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":onion_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c5"
+  },
+  "peanuts_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":peanuts_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95c"
+  },
+  "beans_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beans_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad8"
+  },
+  "chestnut_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chestnut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f330"
+  },
+  "ginger_root": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ginger_root:"
+    ],
+    "api": "apple",
+    "location": "1fada"
+  },
+  "pea_pod": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pea_pod:"
+    ],
+    "api": "apple",
+    "location": "1fadb"
+  },
+  "brown_mushroom": {
+    "group": "Food & Drink",
+    "keys": [
+      ":brown_mushroom:"
+    ],
+    "api": "apple",
+    "location": "1f344-200d-1f7eb"
+  },
+  "bread_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bread_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35e"
+  },
+  "croissant_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":croissant_apple:"
+    ],
+    "api": "apple",
+    "location": "1f950"
+  },
+  "baguette_bread_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":baguette_bread_apple:"
+    ],
+    "api": "apple",
+    "location": "1f956"
+  },
+  "flatbread_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":flatbread_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad3"
+  },
+  "pretzel_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pretzel_apple:"
+    ],
+    "api": "apple",
+    "location": "1f968"
+  },
+  "bagel_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bagel_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96f"
+  },
+  "pancakes_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pancakes_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95e"
+  },
+  "waffle_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":waffle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c7"
+  },
+  "cheese_wedge_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cheese_wedge_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c0"
+  },
+  "meat_on_bone_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":meat_on_bone_apple:"
+    ],
+    "api": "apple",
+    "location": "1f356"
+  },
+  "poultry_leg_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":poultry_leg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f357"
+  },
+  "cut_of_meat_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cut_of_meat_apple:"
+    ],
+    "api": "apple",
+    "location": "1f969"
+  },
+  "bacon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bacon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f953"
+  },
+  "hamburger_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hamburger_apple:"
+    ],
+    "api": "apple",
+    "location": "1f354"
+  },
+  "fries_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fries_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35f"
+  },
+  "pizza_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pizza_apple:"
+    ],
+    "api": "apple",
+    "location": "1f355"
+  },
+  "hotdog_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hotdog_apple:"
+    ],
+    "api": "apple",
+    "location": "1f32d"
+  },
+  "sandwich_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sandwich_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96a"
+  },
+  "taco_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":taco_apple:"
+    ],
+    "api": "apple",
+    "location": "1f32e"
+  },
+  "burrito_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":burrito_apple:"
+    ],
+    "api": "apple",
+    "location": "1f32f"
+  },
+  "tamale_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tamale_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad4"
+  },
+  "stuffed_flatbread_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":stuffed_flatbread_apple:"
+    ],
+    "api": "apple",
+    "location": "1f959"
+  },
+  "falafel_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":falafel_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c6"
+  },
+  "egg_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":egg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95a"
+  },
+  "fried_egg_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fried_egg_apple:"
+    ],
+    "api": "apple",
+    "location": "1f373"
+  },
+  "shallow_pan_of_food_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shallow_pan_of_food_apple:"
+    ],
+    "api": "apple",
+    "location": "1f958"
+  },
+  "stew_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":stew_apple:"
+    ],
+    "api": "apple",
+    "location": "1f372"
+  },
+  "fondue_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fondue_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad5"
+  },
+  "bowl_with_spoon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bowl_with_spoon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f963"
+  },
+  "green_salad_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":green_salad_apple:"
+    ],
+    "api": "apple",
+    "location": "1f957"
+  },
+  "popcorn_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":popcorn_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37f"
+  },
+  "butter_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":butter_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c8"
+  },
+  "salt_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":salt_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c2"
+  },
+  "canned_food_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":canned_food_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96b"
+  },
+  "bento_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bento_apple:"
+    ],
+    "api": "apple",
+    "location": "1f371"
+  },
+  "rice_cracker_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_cracker_apple:"
+    ],
+    "api": "apple",
+    "location": "1f358"
+  },
+  "rice_ball_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_ball_apple:"
+    ],
+    "api": "apple",
+    "location": "1f359"
+  },
+  "rice_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":rice_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35a"
+  },
+  "curry_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":curry_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35b"
+  },
+  "ramen_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ramen_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35c"
+  },
+  "spaghetti_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":spaghetti_apple:"
+    ],
+    "api": "apple",
+    "location": "1f35d"
+  },
+  "sweet_potato_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sweet_potato_apple:"
+    ],
+    "api": "apple",
+    "location": "1f360"
+  },
+  "oden_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":oden_apple:"
+    ],
+    "api": "apple",
+    "location": "1f362"
+  },
+  "sushi_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sushi_apple:"
+    ],
+    "api": "apple",
+    "location": "1f363"
+  },
+  "fried_shrimp_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fried_shrimp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f364"
+  },
+  "fish_cake_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fish_cake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f365"
+  },
+  "moon_cake_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":moon_cake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f96e"
+  },
+  "dango_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":dango_apple:"
+    ],
+    "api": "apple",
+    "location": "1f361"
+  },
+  "dumpling_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":dumpling_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95f"
+  },
+  "fortune_cookie_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fortune_cookie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f960"
+  },
+  "takeout_box_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":takeout_box_apple:"
+    ],
+    "api": "apple",
+    "location": "1f961"
+  },
+  "crab_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":crab_apple:"
+    ],
+    "api": "apple",
+    "location": "1f980"
+  },
+  "lobster_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lobster_apple:"
+    ],
+    "api": "apple",
+    "location": "1f99e"
+  },
+  "shrimp_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shrimp_apple:"
+    ],
+    "api": "apple",
+    "location": "1f990"
+  },
+  "squid_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":squid_apple:"
+    ],
+    "api": "apple",
+    "location": "1f991"
+  },
+  "oyster_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":oyster_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9aa"
+  },
+  "icecream_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":icecream_apple:"
+    ],
+    "api": "apple",
+    "location": "1f366"
+  },
+  "shaved_ice_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":shaved_ice_apple:"
+    ],
+    "api": "apple",
+    "location": "1f367"
+  },
+  "ice_cream_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ice_cream_apple:"
+    ],
+    "api": "apple",
+    "location": "1f368"
+  },
+  "doughnut_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":doughnut_apple:"
+    ],
+    "api": "apple",
+    "location": "1f369"
+  },
+  "cookie_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cookie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36a"
+  },
+  "birthday_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":birthday_apple:"
+    ],
+    "api": "apple",
+    "location": "1f382"
+  },
+  "cake_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f370"
+  },
+  "cupcake_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cupcake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c1"
+  },
+  "pie_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pie_apple:"
+    ],
+    "api": "apple",
+    "location": "1f967"
+  },
+  "chocolate_bar_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chocolate_bar_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36b"
+  },
+  "candy_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":candy_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36c"
+  },
+  "lollipop_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":lollipop_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36d"
+  },
+  "custard_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":custard_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36e"
+  },
+  "honey_pot_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":honey_pot_apple:"
+    ],
+    "api": "apple",
+    "location": "1f36f"
+  },
+  "baby_bottle_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":baby_bottle_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37c"
+  },
+  "glass_of_milk_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":glass_of_milk_apple:"
+    ],
+    "api": "apple",
+    "location": "1f95b"
+  },
+  "coffee_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":coffee_apple:"
+    ],
+    "api": "apple",
+    "location": "2615"
+  },
+  "teapot_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":teapot_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad6"
+  },
+  "tea_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tea_apple:"
+    ],
+    "api": "apple",
+    "location": "1f375"
+  },
+  "sake_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":sake_apple:"
+    ],
+    "api": "apple",
+    "location": "1f376"
+  },
+  "champagne_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":champagne_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37e"
+  },
+  "wine_glass_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":wine_glass_apple:"
+    ],
+    "api": "apple",
+    "location": "1f377"
+  },
+  "cocktail_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cocktail_apple:"
+    ],
+    "api": "apple",
+    "location": "1f378"
+  },
+  "tropical_drink_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tropical_drink_apple:"
+    ],
+    "api": "apple",
+    "location": "1f379"
+  },
+  "beer_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beer_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37a"
+  },
+  "beers_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beers_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37b"
+  },
+  "clinking_glasses_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":clinking_glasses_apple:"
+    ],
+    "api": "apple",
+    "location": "1f942"
+  },
+  "tumbler_glass_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":tumbler_glass_apple:"
+    ],
+    "api": "apple",
+    "location": "1f943"
+  },
+  "pouring_liquid_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":pouring_liquid_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad7"
+  },
+  "cup_with_straw_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":cup_with_straw_apple:"
+    ],
+    "api": "apple",
+    "location": "1f964"
+  },
+  "bubble_tea_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":bubble_tea_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9cb"
+  },
+  "beverage_box_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":beverage_box_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c3"
+  },
+  "mate_drink_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":mate_drink_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9c9"
+  },
+  "ice_cube_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":ice_cube_apple:"
+    ],
+    "api": "apple",
+    "location": "1f9ca"
+  },
+  "chopsticks_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":chopsticks_apple:"
+    ],
+    "api": "apple",
+    "location": "1f962"
+  },
+  "knife_fork_plate_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":knife_fork_plate_apple:"
+    ],
+    "api": "apple",
+    "location": "1f37d-fe0f"
+  },
+  "fork_and_knife_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":fork_and_knife_apple:"
+    ],
+    "api": "apple",
+    "location": "1f374"
+  },
+  "spoon_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":spoon_apple:"
+    ],
+    "api": "apple",
+    "location": "1f944"
+  },
+  "hocho_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":hocho_apple:"
+    ],
+    "api": "apple",
+    "location": "1f52a"
+  },
+  "jar_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":jar_apple:"
+    ],
+    "api": "apple",
+    "location": "1fad9"
+  },
+  "amphora_apple": {
+    "group": "Food & Drink",
+    "keys": [
+      ":amphora_apple:"
+    ],
+    "api": "apple",
+    "location": "1f3fa"
+  }
+}

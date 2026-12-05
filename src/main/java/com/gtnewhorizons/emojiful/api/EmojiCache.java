@@ -8,6 +8,8 @@ import java.security.NoSuchAlgorithmException;
 import java.util.regex.Pattern;
 
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ServerData;
+import net.minecraft.server.MinecraftServer;
 
 public final class EmojiCache {
 
@@ -15,11 +17,11 @@ public final class EmojiCache {
 
     private EmojiCache() {}
 
-    public static File resolve(String name) {
-        File directory = new File(Minecraft.getMinecraft().mcDataDir, "emojiful/cache");
-        File cacheFile = new File(directory, safeFileName(name) + ".png");
+    public static File resolve(File directory, String name) {
+        File target = directory == null ? globalDirectory() : directory;
+        File cacheFile = new File(target, safeFileName(name) + ".png");
         try {
-            String directoryPath = directory.getCanonicalPath();
+            String directoryPath = target.getCanonicalPath();
             if (!cacheFile.getCanonicalPath().startsWith(directoryPath)) {
                 throw new IllegalArgumentException(
                         "Emoji cache path escapes the cache directory, malicious server datapack");
@@ -27,10 +29,27 @@ public final class EmojiCache {
         } catch (IOException e) {
             throw new IllegalStateException(e);
         }
-        if (!directory.isDirectory() && !directory.mkdirs()) {
-            throw new IllegalStateException("Could not create the emoji cache directory");
+        if (!target.isDirectory() && !target.mkdirs()) {
+            throw new IllegalStateException("Could not create the emoji cache directory " + target);
         }
         return cacheFile;
+    }
+
+    public static File globalDirectory() {
+        return new File(Minecraft.getMinecraft().mcDataDir, "emojiful/emojis");
+    }
+
+    public static File worldDirectory() {
+        Minecraft minecraft = Minecraft.getMinecraft();
+        MinecraftServer server = minecraft.getIntegratedServer();
+        if (server != null) {
+            return new File(new File(minecraft.mcDataDir, "saves"), server.getFolderName() + "/emojiful/emojis");
+        }
+        ServerData serverData = minecraft.func_147104_D();
+        if (serverData != null && serverData.serverIP != null && !serverData.serverIP.trim().isEmpty()) {
+            return new File(new File(minecraft.mcDataDir, "emojiful/servers"), safeFileName(serverData.serverIP));
+        }
+        return globalDirectory();
     }
 
     static String safeFileName(String name) {
