@@ -31,7 +31,6 @@ import com.gtnewhorizons.emojiful.api.EmojiCategory;
 import com.gtnewhorizons.emojiful.api.EmojiDefinition;
 import com.gtnewhorizons.emojiful.api.EmojiProvider;
 import com.gtnewhorizons.emojiful.client.EmojiFavorites;
-import com.gtnewhorizons.emojiful.client.EmojiPrefetch;
 import com.gtnewhorizons.emojiful.render.EmojiRenderer;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 
@@ -62,7 +61,6 @@ public class ClientEmojiHandler {
         indexEmojis();
         logSummary();
         preload(Constants.EMOJI_LIST, PRELOAD_LIMIT);
-        EmojiPrefetch.prepare();
     }
 
     /**

@@ -7,6 +7,7 @@ import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Configuration;
 
 import com.gtnewhorizons.emojiful.client.CommandEmojiful;
+import com.gtnewhorizons.emojiful.client.EmojiPrefetch;
 import com.gtnewhorizons.emojiful.network.PacketEmojiSync;
 import com.gtnewhorizons.emojiful.server.ServerEmojiHandler;
 
@@ -43,6 +44,7 @@ public class Emojiful {
             FMLCommonHandler.instance().bus().register(new ClientHandler());
             ClientCommandHandler.instance.registerCommand(new CommandEmojiful());
             ClientEmojiHandler.setup();
+            EmojiPrefetch.loadMissing();
         }
     }
 }
