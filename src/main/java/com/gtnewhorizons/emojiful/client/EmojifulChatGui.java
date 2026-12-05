@@ -205,18 +205,31 @@ public class EmojifulChatGui extends GuiChat {
 
     private void drawPicker(int mouseX, int mouseY) {
         drawRect(this.panelX, this.panelY, this.panelX + PANEL_WIDTH, this.panelY + this.panelHeight, 0xC0000000);
+        String hoveredTab = null;
         for (int[] rect : this.tabRects) {
             boolean selected = rect[4] == this.selectedTab;
             boolean hovered = mouseX >= rect[0] && mouseX < rect[2] && mouseY >= rect[1] && mouseY < rect[3];
+            String name = rect[4] == 0 ? "All" : ClientEmojiHandler.CATEGORIES.get(rect[4] - 1).name();
+            if (hovered) {
+                hoveredTab = name;
+            }
             if (selected) {
                 drawRect(rect[0], rect[1], rect[2], rect[3], 0x80FFFFFF);
             } else if (hovered) {
                 drawRect(rect[0], rect[1], rect[2], rect[3], 0x40FFFFFF);
             }
-            String label = rect[4] == 0 ? "All" : abbreviate(ClientEmojiHandler.CATEGORIES.get(rect[4] - 1).name());
+            String label = abbreviate(name);
             this.fontRendererObj.drawStringWithShadow(label, rect[0] + 2, rect[1] + 1, selected ? 0x000000 : 0xFFFFFF);
         }
         this.refreshVisible();
+        if (this.visible.isEmpty()) {
+            String hint = this.getQuery().isEmpty() ? "No emojis" : "No emojis found";
+            this.fontRendererObj.drawStringWithShadow(
+                    hint,
+                    this.panelX + (PANEL_WIDTH - this.fontRendererObj.getStringWidth(hint)) / 2,
+                    this.gridTop + ROWS * CELL / 2 - 4,
+                    0xAAAAAA);
+        }
         for (int row = 0; row < ROWS; ++row) {
             for (int column = 0; column < COLUMNS; ++column) {
                 int index = (this.pickerScroll + row) * COLUMNS + column;
@@ -247,6 +260,9 @@ public class EmojifulChatGui extends GuiChat {
             }
             this.searchField.drawTextBox();
         }
+        if (hoveredTab != null) {
+            this.func_146283_a(Collections.singletonList(hoveredTab), mouseX, mouseY);
+        }
     }
 
     private void drawSuggestions() {
@@ -265,8 +281,12 @@ public class EmojifulChatGui extends GuiChat {
         }
     }
 
+    private String getQuery() {
+        return this.searchField == null ? "" : this.searchField.getText().trim().toLowerCase(Locale.ROOT);
+    }
+
     private void refreshVisible() {
-        String query = this.searchField == null ? "" : this.searchField.getText().trim().toLowerCase(Locale.ROOT);
+        String query = this.getQuery();
         if (query.equals(this.lastQuery) && this.selectedTab == this.lastTab) {
             return;
         }
