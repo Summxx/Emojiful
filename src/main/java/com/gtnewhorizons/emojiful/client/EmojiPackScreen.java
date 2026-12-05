@@ -253,6 +253,32 @@ public class EmojiPackScreen extends ModularScreen {
             }
         }
 
+        /**
+         * Adds the pack when it is not there yet and removes it again when it is, so repeated clicks toggle it.
+         */
+        private void toggle(EmojiPacks.Pack pack) {
+            if (this.busy) {
+                return;
+            }
+            if (!EmojiPacks.installedFile(pack).isFile()) {
+                download(pack);
+                return;
+            }
+            this.failed = false;
+            this.progressDone = 0;
+            this.progressTotal = 0;
+            try {
+                EmojiPacks.uninstall(pack);
+                this.status = I18n.format("emojiful.menu.packs.removed", pack.name);
+                refreshInstalled();
+                ClientEmojiHandler.reload();
+            } catch (Exception e) {
+                Constants.LOG.warn("Could not remove the emoji pack " + pack.name, e);
+                this.failed = true;
+                this.status = I18n.format("emojiful.menu.packs.failed", String.valueOf(e.getMessage()));
+            }
+        }
+
         private void download(EmojiPacks.Pack pack) {
             if (this.busy) {
                 return;
@@ -360,11 +386,9 @@ public class EmojiPackScreen extends ModularScreen {
             hoverBackground(new Rectangle().color(CELL_HOVER));
             overlay(new RowLabel(this));
             addTooltipLine(entry.label);
-            addTooltipLine(installedLabel());
+            addTooltipLine(I18n.format("emojiful.menu.packs.toggle"));
             onMouseTapped(mouseButton -> {
-                if (!this.installed) {
-                    browser.download(entry.pack);
-                }
+                browser.toggle(entry.pack);
                 return true;
             });
         }
@@ -376,9 +400,6 @@ public class EmojiPackScreen extends ModularScreen {
             this.installed = EmojiPacks.installedFile(this.entry.pack).isFile();
         }
 
-        private String installedLabel() {
-            return I18n.format(this.installed ? "emojiful.menu.packs.installed" : "emojiful.menu.packs.add");
-        }
     }
 
     /**

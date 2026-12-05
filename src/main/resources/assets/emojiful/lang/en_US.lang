@@ -21,3 +21,5 @@ emojiful.menu.packs.progress=%s (%s%%)
 emojiful.menu.packs.styles=Styles
 emojiful.menu.packs.search=Search packs
 emojiful.menu.packs.count=%s packs
+emojiful.menu.packs.toggle=Click to add or remove
+emojiful.menu.packs.removed=Removed %s

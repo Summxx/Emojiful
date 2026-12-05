@@ -160,6 +160,20 @@ public final class EmojiPacks {
         return target;
     }
 
+    /**
+     * Removes a pack that was added before, so the browser can toggle it off again.
+     */
+    public static void uninstall(Pack pack) throws IOException {
+        File target = installedFile(pack);
+        if (!target.isFile()) {
+            return;
+        }
+        if (!target.delete()) {
+            throw new IOException("Could not delete " + target);
+        }
+        Constants.LOG.info("Removed the emoji pack " + pack.name);
+    }
+
     private static String readResource(String path, Progress progress) throws IOException {
         URL url = EmojiPacks.class.getClassLoader().getResource(path);
         if (url == null) {
