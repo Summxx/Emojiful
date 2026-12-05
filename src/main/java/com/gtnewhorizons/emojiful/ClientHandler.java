@@ -6,6 +6,7 @@ import net.minecraftforge.client.event.GuiOpenEvent;
 import com.gtnewhorizons.emojiful.client.EmojifulChatGui;
 
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
+import cpw.mods.fml.common.network.FMLNetworkEvent;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 
@@ -17,5 +18,10 @@ public class ClientHandler {
         if (event.gui instanceof GuiChat && !(event.gui instanceof EmojifulChatGui)) {
             event.gui = new EmojifulChatGui();
         }
+    }
+
+    @SubscribeEvent
+    public void onDisconnect(FMLNetworkEvent.ClientDisconnectionFromServerEvent event) {
+        ClientEmojiHandler.clearServerEmojis();
     }
 }
