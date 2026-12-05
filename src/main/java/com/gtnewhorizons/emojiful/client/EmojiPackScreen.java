@@ -247,6 +247,12 @@ public class EmojiPackScreen extends ModularScreen {
             this.grid.scheduleResize();
         }
 
+        private void refreshInstalled() {
+            for (PackRow row : this.rows) {
+                row.refreshInstalled();
+            }
+        }
+
         private void download(EmojiPacks.Pack pack) {
             if (this.busy) {
                 return;
@@ -265,6 +271,7 @@ public class EmojiPackScreen extends ModularScreen {
                     Minecraft.getMinecraft().func_152344_a(() -> {
                         this.busy = false;
                         this.status = I18n.format("emojiful.menu.packs.done", pack.name);
+                        refreshInstalled();
                         ClientEmojiHandler.reload();
                     });
                 } catch (Exception e) {
@@ -326,7 +333,7 @@ public class EmojiPackScreen extends ModularScreen {
             background(new Rectangle().color(0x00000000));
             hoverBackground(new Rectangle().color(NAV_ROW_HOVER));
             addTooltipLine(name);
-            child(this.label.left(4).top(2));
+            child(this.label.size(SIDEBAR_W - 8, 8).left(4).top(2));
             onMouseTapped(mouseButton -> {
                 browser.selectStyle(this.style);
                 return true;
@@ -336,29 +343,73 @@ public class EmojiPackScreen extends ModularScreen {
 
     private static final class PackRow extends ButtonWidget<PackRow> {
 
+        private final Browser browser;
         private final Entry entry;
         private final String searchText;
+        private final int width;
+        private boolean installed;
 
         private PackRow(Browser browser, Entry entry, int width) {
+            this.browser = browser;
             this.entry = entry;
+            this.width = width;
             this.searchText = entry.searchText();
-            boolean installed = EmojiPacks.installedFile(entry.pack).isFile();
+            this.installed = EmojiPacks.installedFile(entry.pack).isFile();
             size(width, PACK_ROW_H);
             background(new Rectangle().color(CELL_FILL));
             hoverBackground(new Rectangle().color(CELL_HOVER));
-            child(
-                    IKey.str(fit(entry.label, Math.max(40, width - 80))).asWidget().left(4).top(3)
-                            .color(installed ? ACCENT : TEXT));
-            String label = entry.pack.count > 0
-                    ? entry.pack.count + (installed ? " · " + I18n.format("emojiful.menu.packs.installed") : "")
-                    : installed ? I18n.format("emojiful.menu.packs.installed") : "";
-            child(IKey.str(label).asWidget().right(6).top(4).color(TEXT_MUTED));
+            overlay(new RowLabel(this));
             addTooltipLine(entry.label);
-            addTooltipLine(I18n.format("emojiful.menu.packs.add"));
+            addTooltipLine(installedLabel());
             onMouseTapped(mouseButton -> {
-                browser.download(entry.pack);
+                if (!this.installed) {
+                    browser.download(entry.pack);
+                }
                 return true;
             });
+        }
+
+        /**
+         * Installed packs stay visible, but they cannot be added twice.
+         */
+        private void refreshInstalled() {
+            this.installed = EmojiPacks.installedFile(this.entry.pack).isFile();
+        }
+
+        private String installedLabel() {
+            return I18n.format(this.installed ? "emojiful.menu.packs.installed" : "emojiful.menu.packs.add");
+        }
+    }
+
+    /**
+     * Draws the pack name and its emoji count directly, so the row text does not depend on widget layout.
+     */
+    private static final class RowLabel implements IDrawable {
+
+        private final PackRow row;
+
+        private RowLabel(PackRow row) {
+            this.row = row;
+        }
+
+        @Override
+        public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
+            Minecraft minecraft = Minecraft.getMinecraft();
+            String name = fit(this.row.entry.label, Math.max(40, this.row.width - 80));
+            minecraft.fontRenderer.drawStringWithShadow(name, x + 4, y + 3, this.row.installed ? ACCENT : TEXT);
+            String count = this.row.entry.pack.count > 0 ? String.valueOf(this.row.entry.pack.count)
+                    : this.row.installed ? I18n.format("emojiful.menu.packs.installed") : "";
+            if (this.row.installed) {
+                count = count.isEmpty() ? I18n.format("emojiful.menu.packs.installed")
+                        : count + " · " + I18n.format("emojiful.menu.packs.installed");
+            }
+            if (!count.isEmpty()) {
+                minecraft.fontRenderer.drawStringWithShadow(
+                        count,
+                        x + this.row.width - 6 - minecraft.fontRenderer.getStringWidth(count),
+                        y + 4,
+                        TEXT);
+            }
         }
     }
 
@@ -400,7 +451,7 @@ public class EmojiPackScreen extends ModularScreen {
                 return;
             }
             float ratio = Math.min(1F, this.browser.progressDone / (float) total);
-            new Rectangle().color(0x30FFFFFF).draw(context, x, y, width, height, widgetTheme);
+            new Rectangle().color(PANEL_BORDER).draw(context, x, y, width, height, widgetTheme);
             new Rectangle().color(ACCENT).draw(context, x, y, Math.max(1, (int) (width * ratio)), height, widgetTheme);
         }
     }
@@ -429,8 +480,7 @@ public class EmojiPackScreen extends ModularScreen {
             if (fitted.length() < text.length() && fitted.length() > 3) {
                 fitted = fitted.substring(0, fitted.length() - 3) + "...";
             }
-            minecraft.fontRenderer
-                    .drawStringWithShadow(fitted, x, y + 1, this.browser.failed ? TEXT_ERROR : TEXT_MUTED);
+            minecraft.fontRenderer.drawStringWithShadow(fitted, x, y + 1, this.browser.failed ? TEXT_ERROR : TEXT);
         }
     }
 }
