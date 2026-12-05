@@ -13,6 +13,7 @@ public class EmojifulConfig {
     private static boolean showEmojiAutocomplete = true;
     private static boolean loadResourcepack = true;
     private static boolean loadDatapack = true;
+    private static boolean logSkippedEmojis = false;
     private static boolean loadGifEmojis = true;
     private static boolean profanityFilter = false;
     private static boolean profanityFilterDownload = true;
@@ -44,6 +45,12 @@ public class EmojifulConfig {
                 "Loads emojis defined by resource packs in assets/<modid>/emojis.json");
         loadDatapack = config
                 .getBoolean("datapack", CATEGORY_EMOJI_TYPES, true, "Loads emojis defined by the server you join");
+        logSkippedEmojis = config.getBoolean(
+                "log_skipped",
+                CATEGORY_EMOJI_TYPES,
+                false,
+                "Logs every emoji definition that gets skipped with the reason, so broken entries in a resource pack "
+                        + "or a config file are easy to find. The number of skipped entries is always logged");
         profanityFilter = config
                 .getBoolean("enabled", CATEGORY_PROFANITY_FILTER, false, "Replace bad words with an emoji");
         profanityFilterDownload = config.getBoolean(
@@ -106,5 +113,9 @@ public class EmojifulConfig {
 
     public static boolean loadDatapack() {
         return loadDatapack;
+    }
+
+    public static boolean logSkippedEmojis() {
+        return logSkippedEmojis;
     }
 }
