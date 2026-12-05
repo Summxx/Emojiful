@@ -90,7 +90,7 @@ public class ClientEmojiHandler {
     public static void reload(List<EmojiDefinition> serverDefinitions) {
         resetEmojis();
         if (EmojifulConfig.getProfanityFilter()) {
-            ProfanityFilter.loadConfigs();
+            ProfanityFilter.loadConfigs(true);
         }
         List<EmojiDefinition> definitions = serverDefinitions == null ? SERVER_DEFINITIONS : serverDefinitions;
         loadFromResourcePacks();

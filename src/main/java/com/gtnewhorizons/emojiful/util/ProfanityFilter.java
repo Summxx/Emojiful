@@ -1,8 +1,11 @@
 package com.gtnewhorizons.emojiful.util;
 
 import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
@@ -10,24 +13,82 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.apache.commons.io.FileUtils;
+
 import com.gtnewhorizons.emojiful.Constants;
 import com.gtnewhorizons.emojiful.EmojifulConfig;
 
+import cpw.mods.fml.common.Loader;
+
 public class ProfanityFilter {
+
+    private static final String WORD_LIST_URL = "https://docs.google.com/spreadsheets/d/1Ufoero85kpr4caXLLaPpcgwB4tX44GgoGJ4F-bVfdI8/export?format=csv";
+    private static final String CACHE_NAME = "profanity.csv";
 
     static final Map<String, String[]> words = new HashMap<>();
 
     static int largestWordLength = 0;
 
     public static void loadConfigs() {
+        loadConfigs(false);
+    }
+
+    /**
+     * @param refresh true to download the word list again, false to use the cached copy when there is one
+     */
+    public static void loadConfigs(boolean refresh) {
+        File cache = getCacheFile();
+        if (!refresh && cache.isFile()) {
+            parse(cache);
+            return;
+        }
+        if (download(cache)) {
+            parse(cache);
+        } else if (cache.isFile()) {
+            Constants.LOG.warn("Could not refresh the profanity word list, using the cached copy");
+            parse(cache);
+        } else {
+            Constants.LOG.warn("No profanity word list available, the filter stays inactive");
+        }
+    }
+
+    private static File getCacheFile() {
+        File directory = new File(Loader.instance().getConfigDir(), Constants.MOD_ID);
+        if (!directory.isDirectory()) {
+            directory.mkdirs();
+        }
+        return new File(directory, CACHE_NAME);
+    }
+
+    private static boolean download(File cache) {
+        HttpURLConnection connection = null;
+        try {
+            connection = (HttpURLConnection) new URL(WORD_LIST_URL).openConnection();
+            connection.setConnectTimeout(10000);
+            connection.setReadTimeout(20000);
+            connection.connect();
+            if (connection.getResponseCode() / 100 != 2) {
+                Constants.LOG
+                        .warn("Unexpected response " + connection.getResponseCode() + " for the profanity word list");
+                return false;
+            }
+            FileUtils.copyInputStreamToFile(connection.getInputStream(), cache);
+            return true;
+        } catch (IOException e) {
+            Constants.LOG.warn("Could not download the profanity word list", e);
+            return false;
+        } finally {
+            if (connection != null) {
+                connection.disconnect();
+            }
+        }
+    }
+
+    private static void parse(File file) {
         words.clear();
         largestWordLength = 0;
         try (BufferedReader reader = new BufferedReader(
-                new InputStreamReader(
-                        new URL(
-                                "https://docs.google.com/spreadsheets/d/1Ufoero85kpr4caXLLaPpcgwB4tX44GgoGJ4F-bVfdI8/export?format=csv")
-                                        .openConnection().getInputStream(),
-                        StandardCharsets.UTF_8))) {
+                new InputStreamReader(new FileInputStream(file), StandardCharsets.UTF_8))) {
             String line;
             int counter = 0;
             while ((line = reader.readLine()) != null) {
@@ -47,12 +108,12 @@ public class ProfanityFilter {
                     }
                     words.put(word.replaceAll(" ", ""), ignored);
                 } catch (Exception e) {
-                    Constants.LOG.error("An exception was caught!", e);
+                    Constants.LOG.error("An exception was caught while reading a filtered word!", e);
                 }
             }
-            Constants.LOG.info("Loaded " + counter + " words to filter out");
+            Constants.LOG.info("Loaded " + counter + " words to filter out from " + file.getName());
         } catch (IOException e) {
-            Constants.LOG.error("IO Exception caught!", e);
+            Constants.LOG.error("Could not read the profanity word list at " + file.getAbsolutePath(), e);
         }
     }
 
