@@ -1,8 +1,8 @@
-package com.hrznstudio.emojiful;
+package com.gtnewhorizons.emojiful;
 
-import com.hrznstudio.emojiful.gui.EmojifulBedChatScreen;
-import com.hrznstudio.emojiful.gui.EmojifulChatScreen;
-import com.hrznstudio.emojiful.util.EmojifulUtil;
+import com.gtnewhorizons.emojiful.gui.EmojifulBedChatScreen;
+import com.gtnewhorizons.emojiful.gui.EmojifulChatScreen;
+import com.gtnewhorizons.emojiful.util.EmojifulUtil;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.client.gui.screens.InBedChatScreen;

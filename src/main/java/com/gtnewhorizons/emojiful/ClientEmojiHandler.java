@@ -1,13 +1,13 @@
-package com.hrznstudio.emojiful;
+package com.gtnewhorizons.emojiful;
 
 import com.esotericsoftware.yamlbeans.YamlReader;
 import com.google.gson.JsonElement;
-import com.hrznstudio.emojiful.api.Emoji;
-import com.hrznstudio.emojiful.api.EmojiCategory;
-import com.hrznstudio.emojiful.api.EmojiFromTwitmoji;
-import com.hrznstudio.emojiful.render.EmojiFontRenderer;
-import com.hrznstudio.emojiful.util.EmojifulUtil;
-import com.hrznstudio.emojiful.util.ProfanityFilter;
+import com.gtnewhorizons.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.EmojiCategory;
+import com.gtnewhorizons.emojiful.api.EmojiFromTwitmoji;
+import com.gtnewhorizons.emojiful.render.EmojiFontRenderer;
+import com.gtnewhorizons.emojiful.util.EmojifulUtil;
+import com.gtnewhorizons.emojiful.util.ProfanityFilter;
 import java.io.StringReader;
 import java.util.*;
 import java.util.stream.Collectors;

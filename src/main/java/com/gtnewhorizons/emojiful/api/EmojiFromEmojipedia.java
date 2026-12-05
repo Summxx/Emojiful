@@ -1,6 +1,6 @@
-package com.hrznstudio.emojiful.api;
+package com.gtnewhorizons.emojiful.api;
 
-import com.hrznstudio.emojiful.Constants;
+import com.gtnewhorizons.emojiful.Constants;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.platform.TextureUtil;
 import com.mojang.blaze3d.systems.RenderSystem;

@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful.api;
+package com.gtnewhorizons.emojiful.api;
 
 import java.io.File;
 import java.nio.charset.StandardCharsets;

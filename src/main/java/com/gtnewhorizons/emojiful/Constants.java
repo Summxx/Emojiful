@@ -1,6 +1,6 @@
-package com.hrznstudio.emojiful;
+package com.gtnewhorizons.emojiful;
 
-import com.hrznstudio.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.Emoji;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

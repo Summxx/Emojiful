@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful.api;
+package com.gtnewhorizons.emojiful.api;
 
 public class EmojiFromGithub extends Emoji {
 

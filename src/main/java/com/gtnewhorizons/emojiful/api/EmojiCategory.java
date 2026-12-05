@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful.api;
+package com.gtnewhorizons.emojiful.api;
 
 public record EmojiCategory(String name, boolean worldBased) {
 }

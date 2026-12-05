@@ -1,7 +1,7 @@
-package com.hrznstudio.emojiful;
+package com.gtnewhorizons.emojiful;
 
-import com.hrznstudio.emojiful.datapack.EmojiRecipe;
-import com.hrznstudio.emojiful.datapack.EmojiRecipeSerializer;
+import com.gtnewhorizons.emojiful.datapack.EmojiRecipe;
+import com.gtnewhorizons.emojiful.datapack.EmojiRecipeSerializer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;

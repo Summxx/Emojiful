@@ -1,13 +1,13 @@
-package com.hrznstudio.emojiful.render;
+package com.gtnewhorizons.emojiful.render;
 
 import com.google.common.cache.CacheBuilder;
 import com.google.common.cache.CacheLoader;
 import com.google.common.cache.LoadingCache;
 import com.google.common.collect.Lists;
-import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.EmojifulConfig;
-import com.hrznstudio.emojiful.api.Emoji;
-import com.hrznstudio.emojiful.util.EmojiUtil;
+import com.gtnewhorizons.emojiful.Constants;
+import com.gtnewhorizons.emojiful.EmojifulConfig;
+import com.gtnewhorizons.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.util.EmojiUtil;
 import com.mojang.blaze3d.font.GlyphInfo;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import io.netty.util.internal.StringUtil;

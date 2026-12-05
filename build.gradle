@@ -164,7 +164,7 @@ tasks.withType(GenerateModuleMetadata) {
 shadowJar {
     configurations = [project.configurations.shade]
     archiveClassifier = ""
-    relocate 'com.esoteric.yamlbeans', 'com.hrznstudio.emojiful.shaded.yamlbeans'
+    relocate 'com.esoteric.yamlbeans', 'com.gtnewhorizons.emojiful.shaded.yamlbeans'
     finalizedBy 'reobfShadowJar'
 }
 

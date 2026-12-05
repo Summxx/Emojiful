@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful;
+package com.gtnewhorizons.emojiful;
 
 import net.minecraftforge.common.ForgeConfigSpec;
 

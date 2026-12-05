@@ -1,6 +1,6 @@
-package com.hrznstudio.emojiful.util;
+package com.gtnewhorizons.emojiful.util;
 
-import com.hrznstudio.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.Emoji;
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;

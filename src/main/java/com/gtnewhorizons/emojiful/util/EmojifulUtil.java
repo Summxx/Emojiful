@@ -1,18 +1,18 @@
-package com.hrznstudio.emojiful.util;
+package com.gtnewhorizons.emojiful.util;
 
 import com.esotericsoftware.yamlbeans.YamlException;
 import com.esotericsoftware.yamlbeans.YamlReader;
 import com.google.common.collect.Lists;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
-import com.hrznstudio.emojiful.ClientEmojiHandler;
-import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.Emojiful;
-import com.hrznstudio.emojiful.EmojifulConfig;
-import com.hrznstudio.emojiful.api.Emoji;
-import com.hrznstudio.emojiful.api.EmojiCategory;
-import com.hrznstudio.emojiful.api.EmojiFromGithub;
-import com.hrznstudio.emojiful.datapack.EmojiRecipe;
+import com.gtnewhorizons.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.Constants;
+import com.gtnewhorizons.emojiful.Emojiful;
+import com.gtnewhorizons.emojiful.EmojifulConfig;
+import com.gtnewhorizons.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.EmojiCategory;
+import com.gtnewhorizons.emojiful.api.EmojiFromGithub;
+import com.gtnewhorizons.emojiful.datapack.EmojiRecipe;
 import java.io.IOException;
 import java.io.StringReader;
 import java.net.URL;

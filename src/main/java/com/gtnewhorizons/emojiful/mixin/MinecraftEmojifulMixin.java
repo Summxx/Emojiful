@@ -1,6 +1,6 @@
-package com.hrznstudio.emojiful.mixin;
+package com.gtnewhorizons.emojiful.mixin;
 
-import com.hrznstudio.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.ClientEmojiHandler;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

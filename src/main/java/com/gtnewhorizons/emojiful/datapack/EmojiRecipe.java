@@ -1,6 +1,6 @@
-package com.hrznstudio.emojiful.datapack;
+package com.gtnewhorizons.emojiful.datapack;
 
-import com.hrznstudio.emojiful.Emojiful;
+import com.gtnewhorizons.emojiful.Emojiful;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.Container;

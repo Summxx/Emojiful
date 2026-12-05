@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful.gui;
+package com.gtnewhorizons.emojiful.gui;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.gui.GuiGraphics;

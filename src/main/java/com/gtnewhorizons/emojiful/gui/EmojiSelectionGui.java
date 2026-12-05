@@ -1,9 +1,9 @@
-package com.hrznstudio.emojiful.gui;
+package com.gtnewhorizons.emojiful.gui;
 
-import com.hrznstudio.emojiful.ClientEmojiHandler;
-import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.api.Emoji;
-import com.hrznstudio.emojiful.api.EmojiCategory;
+import com.gtnewhorizons.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.Constants;
+import com.gtnewhorizons.emojiful.api.Emoji;
+import com.gtnewhorizons.emojiful.api.EmojiCategory;
 import com.mojang.blaze3d.vertex.PoseStack;
 import java.util.*;
 import java.util.stream.Collectors;

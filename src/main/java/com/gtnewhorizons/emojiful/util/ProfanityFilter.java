@@ -1,8 +1,8 @@
-package com.hrznstudio.emojiful.util;
+package com.gtnewhorizons.emojiful.util;
 
 
-import com.hrznstudio.emojiful.Constants;
-import com.hrznstudio.emojiful.EmojifulConfig;
+import com.gtnewhorizons.emojiful.Constants;
+import com.gtnewhorizons.emojiful.EmojifulConfig;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;

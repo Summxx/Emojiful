@@ -1,4 +1,4 @@
-package com.hrznstudio.emojiful.datapack;
+package com.gtnewhorizons.emojiful.datapack;
 
 import com.google.gson.JsonObject;
 import net.minecraft.network.FriendlyByteBuf;
