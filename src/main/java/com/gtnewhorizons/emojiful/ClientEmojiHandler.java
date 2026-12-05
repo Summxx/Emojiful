@@ -14,7 +14,9 @@ import com.esotericsoftware.yamlbeans.YamlReader;
 import com.google.gson.JsonElement;
 import com.gtnewhorizons.emojiful.api.Emoji;
 import com.gtnewhorizons.emojiful.api.EmojiCategory;
+import com.gtnewhorizons.emojiful.api.EmojiFromGithub;
 import com.gtnewhorizons.emojiful.api.EmojiFromTwitmoji;
+import com.gtnewhorizons.emojiful.network.PacketEmojiSync;
 import com.gtnewhorizons.emojiful.render.EmojiRenderer;
 import com.gtnewhorizons.emojiful.util.EmojifulUtil;
 import com.gtnewhorizons.emojiful.util.ProfanityFilter;
@@ -25,6 +27,7 @@ public class ClientEmojiHandler {
     public static List<String> ALL_EMOJIS = new ArrayList<>();
     public static HashMap<EmojiCategory, List<Emoji[]>> SORTED_EMOJIS_FOR_SELECTION = new LinkedHashMap<>();
     public static List<Emoji> EMOJI_WITH_TEXTS = new ArrayList<>();
+    public static final List<Emoji> SERVER_EMOJIS = new ArrayList<>();
     public static int lineAmount;
 
     public static void setup() {
@@ -34,6 +37,7 @@ public class ClientEmojiHandler {
     }
 
     public static void indexEmojis() {
+        lineAmount = 0;
         ALL_EMOJIS = Constants.EMOJI_LIST.stream().map(emoji -> emoji.strings).flatMap(Collection::stream)
                 .collect(Collectors.toList());
         SORTED_EMOJIS_FOR_SELECTION = new LinkedHashMap<>();
@@ -57,6 +61,49 @@ public class ClientEmojiHandler {
             }
         }
         EmojiRenderer.rebuildIndex();
+    }
+
+    public static void addServerEmojis(List<PacketEmojiSync.EmojiEntry> entries) {
+        removeServerEmojis();
+        for (PacketEmojiSync.EmojiEntry entry : entries) {
+            if (entry.name == null || entry.strings.isEmpty()) {
+                continue;
+            }
+            EmojiFromGithub emoji = new EmojiFromGithub();
+            emoji.name = entry.name;
+            emoji.url = entry.url;
+            emoji.strings.addAll(entry.strings);
+            emoji.worldBased = true;
+            String category = entry.category == null ? "Server" : entry.category;
+            if (CATEGORIES.stream().noneMatch(c -> c.name().equals(category))) {
+                CATEGORIES.add(0, new EmojiCategory(category, true));
+            }
+            Constants.EMOJI_MAP.computeIfAbsent(category, s -> new ArrayList<>()).add(emoji);
+            Constants.EMOJI_LIST.add(emoji);
+            SERVER_EMOJIS.add(emoji);
+        }
+        indexEmojis();
+        Constants.LOG.info("Loaded " + SERVER_EMOJIS.size() + " emojis from the server");
+    }
+
+    public static void clearServerEmojis() {
+        removeServerEmojis();
+        indexEmojis();
+    }
+
+    private static void removeServerEmojis() {
+        if (SERVER_EMOJIS.isEmpty()) {
+            return;
+        }
+        for (Emoji emoji : SERVER_EMOJIS) {
+            Constants.EMOJI_LIST.remove(emoji);
+            for (List<Emoji> emojis : Constants.EMOJI_MAP.values()) {
+                emojis.remove(emoji);
+            }
+        }
+        SERVER_EMOJIS.clear();
+        Constants.EMOJI_MAP.entrySet().removeIf(entry -> entry.getValue().isEmpty());
+        CATEGORIES.removeIf(category -> category.worldBased() && !Constants.EMOJI_MAP.containsKey(category.name()));
     }
 
     private static void preInitEmojis() {
