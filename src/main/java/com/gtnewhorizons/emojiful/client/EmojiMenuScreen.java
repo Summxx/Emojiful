@@ -10,7 +10,6 @@ import net.minecraft.client.gui.ScaledResolution;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.util.ResourceLocation;
 
-import com.cleanroommc.modularui.ModularUIConfig;
 import com.cleanroommc.modularui.api.drawable.IDrawable;
 import com.cleanroommc.modularui.api.drawable.IKey;
 import com.cleanroommc.modularui.drawable.Rectangle;
@@ -65,8 +64,6 @@ public class EmojiMenuScreen extends CustomModularScreen {
     private static final int TEXT_MUTED = 0xFFAAAAAA;
     private static final int ACCENT = 0xFF5EA8FF;
 
-    private final boolean previousDebugMode;
-
     private List<EmojiButton> buttons;
     private List<CategoryRow> rows;
     private Grid grid;
@@ -79,9 +76,8 @@ public class EmojiMenuScreen extends CustomModularScreen {
 
     public EmojiMenuScreen() {
         super(Constants.MOD_ID);
-        this.previousDebugMode = ModularUIConfig.guiDebugMode;
-        ModularUIConfig.guiDebugMode = false;
         useTheme("vanilla_dark");
+        EmojiScreens.enter();
     }
 
     @Override
@@ -116,10 +112,11 @@ public class EmojiMenuScreen extends CustomModularScreen {
         panel.child(bar(SIDEBAR_W, 1).left(1).top(TOOLBAR_H + TOOLBAR_H));
 
         panel.child(IKey.lang("emojiful.menu.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        panel.child(new Tab(I18n.format("emojiful.menu.title"), true, null).left(48).top(2).size(40, 12));
         panel.child(
-                new ToolbarButton(I18n.format("emojiful.menu.online"), () -> ClientHandler.openPackBrowser()).left(58)
-                        .top(2).size(46, 12));
-        panel.child(Flow.row().size(130, 10).right(19).top((TOOLBAR_H - 10) / 2).overlay(new CountLabel()));
+                new Tab(I18n.format("emojiful.menu.online"), false, () -> ClientHandler.openPackBrowser()).left(90)
+                        .top(2).size(40, 12));
+        panel.child(Flow.row().size(110, 10).right(19).top((TOOLBAR_H - 10) / 2).overlay(new CountLabel()));
         panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
 
         Flow navTitle = Flow.row().size(SIDEBAR_W, TOOLBAR_H).left(1).top(TOOLBAR_H + 1)
@@ -165,7 +162,7 @@ public class EmojiMenuScreen extends CustomModularScreen {
 
     @Override
     public void onClose() {
-        ModularUIConfig.guiDebugMode = this.previousDebugMode;
+        EmojiScreens.leave();
         super.onClose();
     }
 
@@ -274,14 +271,16 @@ public class EmojiMenuScreen extends CustomModularScreen {
         }
     }
 
-    private static final class ToolbarButton extends ButtonWidget<ToolbarButton> {
+    private static final class Tab extends ButtonWidget<Tab> {
 
-        private ToolbarButton(String label, Runnable action) {
-            background(new Rectangle().color(CELL_FILL));
+        private Tab(String label, boolean active, Runnable action) {
+            background(new Rectangle().color(active ? 0xFF2A2A2A : CELL_FILL));
             hoverBackground(new Rectangle().color(CELL_HOVER));
-            child(IKey.str(label).asWidget().left(4).top(3).color(TEXT));
+            child(IKey.str(label).asWidget().left(4).top(3).color(active ? ACCENT : TEXT));
             onMouseTapped(mouseButton -> {
-                action.run();
+                if (action != null) {
+                    action.run();
+                }
                 return true;
             });
         }

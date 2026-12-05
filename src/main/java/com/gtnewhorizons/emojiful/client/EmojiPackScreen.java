@@ -1,9 +1,14 @@
 package com.gtnewhorizons.emojiful.client;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
 
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.ScaledResolution;
 import net.minecraft.client.resources.I18n;
 
 import com.cleanroommc.modularui.api.drawable.IDrawable;
@@ -13,11 +18,15 @@ import com.cleanroommc.modularui.screen.ModularPanel;
 import com.cleanroommc.modularui.screen.ModularScreen;
 import com.cleanroommc.modularui.screen.viewport.GuiContext;
 import com.cleanroommc.modularui.theme.WidgetTheme;
+import com.cleanroommc.modularui.value.StringValue;
 import com.cleanroommc.modularui.widget.scroll.VerticalScrollData;
 import com.cleanroommc.modularui.widgets.ButtonWidget;
+import com.cleanroommc.modularui.widgets.TextWidget;
 import com.cleanroommc.modularui.widgets.layout.Flow;
 import com.cleanroommc.modularui.widgets.layout.Grid;
+import com.cleanroommc.modularui.widgets.textfield.TextFieldWidget;
 import com.gtnewhorizons.emojiful.ClientEmojiHandler;
+import com.gtnewhorizons.emojiful.ClientHandler;
 import com.gtnewhorizons.emojiful.Constants;
 import com.gtnewhorizons.emojiful.util.EmojiPacks;
 
@@ -25,7 +34,8 @@ import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 
 /**
- * Lists the packs of the configured pack index and downloads the one that gets clicked.
+ * Lists the packs of the configured pack index and downloads the one that gets clicked. The screen uses the same panel,
+ * toolbar, sidebar and search layout as the emoji menu, only the content is different.
  * <p>
  * ModularUI builds the panel inside the screen constructor, before any field of this class is assigned. The panel is
  * therefore created by a static method that receives the pack list and the index error as arguments instead of reading
@@ -34,50 +44,99 @@ import cpw.mods.fml.relauncher.SideOnly;
 @SideOnly(Side.CLIENT)
 public class EmojiPackScreen extends ModularScreen {
 
-    private static final int PANEL_W = 320;
-    private static final int PANEL_H = 220;
+    private static final int PANEL_MARGIN = 20;
     private static final int TOOLBAR_H = 16;
-    private static final int ROW_H = 14;
+    private static final int SIDEBAR_W = 110;
+    private static final int ROW_H = 12;
+    private static final int PACK_ROW_H = 14;
 
     private static final int PANEL_FILL = 0xE0101010;
     private static final int PANEL_BORDER = 0xFF5A5A5A;
-    private static final int ROW_HOVER = 0x40FFFFFF;
+    private static final int NAV_TITLE_FILL = 0xD0202020;
+    private static final int NAV_ROW_SELECTED = 0x20FFFFFF;
+    private static final int NAV_ROW_HOVER = 0x40FFFFFF;
+    private static final int CELL_FILL = 0x20FFFFFF;
+    private static final int CELL_HOVER = 0x40FFFFFF;
     private static final int TEXT = 0xFFE8E8E8;
     private static final int TEXT_MUTED = 0xFFAAAAAA;
     private static final int TEXT_ERROR = 0xFFFF6A6A;
     private static final int ACCENT = 0xFF5EA8FF;
+    private static final int TAB_ACTIVE = 0xFF2A2A2A;
 
     public EmojiPackScreen(List<EmojiPacks.Pack> packs, String error) {
         super(Constants.MOD_ID, context -> buildPanel(packs, error));
         useTheme("vanilla_dark");
+        EmojiScreens.enter();
+    }
+
+    @Override
+    public void onClose() {
+        EmojiScreens.leave();
+        super.onClose();
     }
 
     private static ModularPanel buildPanel(List<EmojiPacks.Pack> packs, String error) {
         Browser browser = new Browser(packs, error);
 
-        ModularPanel panel = ModularPanel.defaultPanel("emojiful_packs").size(PANEL_W, PANEL_H)
-                .background(new Rectangle().color(PANEL_FILL));
-        panel.child(bar(PANEL_W, 1).top(0));
-        panel.child(bar(PANEL_W, 1).bottom(0));
-        panel.child(bar(1, PANEL_H).left(0));
-        panel.child(bar(1, PANEL_H).right(0));
-        panel.child(bar(PANEL_W - 2, 1).left(1).top(TOOLBAR_H));
+        Minecraft minecraft = Minecraft.getMinecraft();
+        ScaledResolution resolution = new ScaledResolution(minecraft, minecraft.displayWidth, minecraft.displayHeight);
+        int panelW = Math.max(260, Math.min(540, resolution.getScaledWidth() - PANEL_MARGIN * 2));
+        int panelH = Math.max(170, Math.min(330, resolution.getScaledHeight() - PANEL_MARGIN * 2));
 
-        panel.child(IKey.lang("emojiful.menu.packs.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        int contentX = SIDEBAR_W + 5;
+        int contentW = Math.max(64, panelW - contentX - 5);
+        int searchTop = TOOLBAR_H + 3;
+        int searchH = 16;
+        int gridTop = searchTop + searchH + 3;
+        int gridH = Math.max(20, panelH - gridTop - 18);
+        int rowsTop = TOOLBAR_H * 2 + 2;
+
+        ModularPanel panel = ModularPanel.defaultPanel("emojiful_packs").size(panelW, panelH)
+                .background(new Rectangle().color(PANEL_FILL));
+        panel.child(bar(panelW, 1).top(0));
+        panel.child(bar(panelW, 1).bottom(0));
+        panel.child(bar(1, panelH).left(0));
+        panel.child(bar(1, panelH).right(0));
+        panel.child(bar(panelW - 2, 1).left(1).top(TOOLBAR_H));
+        panel.child(bar(1, panelH - rowsTop).left(SIDEBAR_W).top(rowsTop));
+        panel.child(bar(SIDEBAR_W, 1).left(1).top(TOOLBAR_H + TOOLBAR_H));
+
+        panel.child(IKey.lang("emojiful.menu.title").asWidget().left(6).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        panel.child(
+                new Tab(I18n.format("emojiful.menu.title"), false, ClientHandler::openEmojiMenu).left(48).top(2)
+                        .size(40, 12));
+        panel.child(new Tab(I18n.format("emojiful.menu.online"), true, null).left(90).top(2).size(40, 12));
+        panel.child(Flow.row().size(110, 10).right(19).top((TOOLBAR_H - 10) / 2).overlay(new CountLabel(browser)));
         panel.child(ButtonWidget.panelCloseButton().size(12).right(3).top(2));
 
-        List<PackRow> rows = new ArrayList<>();
-        for (EmojiPacks.Pack pack : browser.packs) {
-            rows.add(new PackRow(browser, pack));
-        }
-        if (!rows.isEmpty()) {
-            panel.child(
-                    new Grid().width(PANEL_W - 10).height(PANEL_H - TOOLBAR_H - 24).left(5).top(TOOLBAR_H + 3)
-                            .scrollable(new VerticalScrollData(true)).gridOf(1, rows));
-        }
-        panel.child(Flow.row().size(PANEL_W - 10, 2).left(5).bottom(15).overlay(new ProgressBar(browser)));
-        panel.child(Flow.row().size(PANEL_W - 10, 10).left(5).bottom(4).overlay(new StatusLine(browser)));
-        panel.child(bar(PANEL_W - 2, 1).left(1).bottom(TOOLBAR_H));
+        Flow navTitle = Flow.row().size(SIDEBAR_W, TOOLBAR_H).left(1).top(TOOLBAR_H + 1)
+                .background(new Rectangle().color(NAV_TITLE_FILL));
+        navTitle.child(IKey.lang("emojiful.menu.packs.styles").asWidget().left(4).top((TOOLBAR_H - 8) / 2).color(TEXT));
+        panel.child(navTitle);
+
+        Grid navList = new Grid().width(SIDEBAR_W - 1).height(panelH - rowsTop - 1)
+                .scrollable(new VerticalScrollData(true)).gridOf(1, browser.buildStyleRows());
+        panel.child(navList.left(1).top(rowsTop));
+
+        TextFieldWidget search = new TextFieldWidget() {
+
+            @Override
+            protected void onTextChanged() {
+                super.onTextChanged();
+                browser.setQuery(getText());
+            }
+        };
+        search.value(new StringValue("")).hintText(I18n.format("emojiful.menu.packs.search")).hintColor(TEXT_MUTED)
+                .setTextColor(TEXT).setMaxLength(32).left(contentX).top(searchTop).size(contentW, searchH);
+
+        browser.grid = new Grid().width(contentW).height(gridH).collapseDisabledChild()
+                .scrollable(new VerticalScrollData(true)).gridOf(1, browser.buildRows(contentW));
+
+        panel.child(search);
+        panel.child(browser.grid.left(contentX).top(gridTop));
+        panel.child(Flow.row().size(contentW, 2).left(contentX).bottom(14).overlay(new ProgressBar(browser)));
+        panel.child(Flow.row().size(contentW, 10).left(contentX).bottom(3).overlay(new StatusLine(browser)));
+        browser.applyFilter();
         return panel;
     }
 
@@ -85,12 +144,26 @@ public class EmojiPackScreen extends ModularScreen {
         return Flow.row().size(width, height).background(new Rectangle().color(PANEL_BORDER));
     }
 
+    private static String fit(String text, int width) {
+        Minecraft minecraft = Minecraft.getMinecraft();
+        String trimmed = minecraft.fontRenderer.trimStringToWidth(text, width);
+        return trimmed.length() == text.length() ? trimmed
+                : minecraft.fontRenderer.trimStringToWidth(text, width - 6) + "..";
+    }
+
     /**
-     * Holds the packs and the download state that the rows and the status line of the panel share.
+     * Holds the packs, the selected style and the download state that the sidebar, the rows and the status line share.
      */
     private static final class Browser {
 
-        private final List<EmojiPacks.Pack> packs;
+        private final List<Entry> entries = new ArrayList<>();
+        private final List<String> styles = new ArrayList<>();
+        private final List<PackRow> rows = new ArrayList<>();
+        private final List<StyleRow> styleRows = new ArrayList<>();
+
+        private Grid grid;
+        private String selectedStyle;
+        private String query = "";
 
         private volatile String status;
         private volatile boolean failed;
@@ -98,14 +171,81 @@ public class EmojiPackScreen extends ModularScreen {
         private volatile long progressDone;
         private volatile long progressTotal;
 
+        private int shownCount;
+        private int matchedCount;
+
         private Browser(List<EmojiPacks.Pack> packs, String error) {
-            this.packs = packs == null ? new ArrayList<>() : packs;
+            Map<String, Integer> styleNames = new LinkedHashMap<>();
+            for (EmojiPacks.Pack pack : packs == null ? Collections.<EmojiPacks.Pack>emptyList() : packs) {
+                String fullName = pack.name == null ? "Packs" : pack.name;
+                int split = fullName.indexOf('|');
+                String style = split < 0 ? "Packs" : fullName.substring(0, split).trim();
+                String label = split < 0 ? fullName : fullName.substring(split + 1).trim();
+                styleNames.putIfAbsent(style, styleNames.size());
+                entries.add(new Entry(style, label, pack));
+            }
+            styles.addAll(styleNames.keySet());
             if (error != null) {
                 this.status = error;
                 this.failed = true;
-            } else if (this.packs.isEmpty()) {
+            } else if (entries.isEmpty()) {
                 this.status = I18n.format("emojiful.menu.packs.no_index");
             }
+        }
+
+        private List<StyleRow> buildStyleRows() {
+            styleRows.add(new StyleRow(this, null, I18n.format("emojiful.menu.all")));
+            for (String style : styles) {
+                styleRows.add(new StyleRow(this, style, style));
+            }
+            refreshStyleRows();
+            return styleRows;
+        }
+
+        private List<PackRow> buildRows(int width) {
+            for (Entry entry : entries) {
+                rows.add(new PackRow(this, entry, width));
+            }
+            return rows;
+        }
+
+        private void selectStyle(String style) {
+            this.selectedStyle = style;
+            refreshStyleRows();
+            applyFilter();
+        }
+
+        private void refreshStyleRows() {
+            for (StyleRow row : styleRows) {
+                boolean selected = row.style == null ? this.selectedStyle == null
+                        : row.style.equals(this.selectedStyle);
+                row.background(new Rectangle().color(selected ? NAV_ROW_SELECTED : 0x00000000));
+                row.hoverBackground(new Rectangle().color(NAV_ROW_HOVER));
+                row.label.color(selected ? ACCENT : TEXT);
+            }
+        }
+
+        private void setQuery(String text) {
+            this.query = text == null ? "" : text.toLowerCase(Locale.ROOT).trim();
+            applyFilter();
+        }
+
+        private void applyFilter() {
+            if (this.grid == null) {
+                return;
+            }
+            int matched = 0;
+            for (PackRow row : rows) {
+                boolean inSection = this.selectedStyle == null || this.selectedStyle.equals(row.entry.style);
+                boolean matches = inSection && (this.query.isEmpty() || row.searchText.contains(this.query));
+                if (matches) {
+                    ++matched;
+                }
+                row.setEnabled(matches);
+            }
+            this.matchedCount = matched;
+            this.shownCount = matched;
+            this.grid.scheduleResize();
         }
 
         private void download(EmojiPacks.Pack pack) {
@@ -142,23 +282,104 @@ public class EmojiPackScreen extends ModularScreen {
         }
     }
 
-    private static final class PackRow extends ButtonWidget<PackRow> {
+    private static final class Entry {
 
-        private PackRow(Browser browser, EmojiPacks.Pack pack) {
-            boolean installed = EmojiPacks.installedFile(pack).isFile();
-            size(PANEL_W - 10, ROW_H);
-            background(new Rectangle().color(0x00000000));
-            hoverBackground(new Rectangle().color(ROW_HOVER));
-            child(IKey.str(pack.name).asWidget().left(4).top(3).color(installed ? ACCENT : TEXT));
-            String label = pack.count > 0
-                    ? pack.count + (installed ? " · " + I18n.format("emojiful.menu.packs.installed") : "")
-                    : installed ? I18n.format("emojiful.menu.packs.installed") : "";
-            child(IKey.str(label).asWidget().right(6).top(4).color(TEXT_MUTED));
-            addTooltipLine(I18n.format("emojiful.menu.packs.add"));
+        private final String style;
+        private final String label;
+        private final EmojiPacks.Pack pack;
+
+        private Entry(String style, String label, EmojiPacks.Pack pack) {
+            this.style = style;
+            this.label = label;
+            this.pack = pack;
+        }
+
+        private String searchText() {
+            String name = this.pack.name == null ? this.label : this.pack.name;
+            return name.toLowerCase(Locale.ROOT) + " " + this.label.toLowerCase(Locale.ROOT);
+        }
+    }
+
+    private static final class Tab extends ButtonWidget<Tab> {
+
+        private Tab(String label, boolean active, Runnable action) {
+            background(new Rectangle().color(active ? TAB_ACTIVE : CELL_FILL));
+            hoverBackground(new Rectangle().color(CELL_HOVER));
+            child(IKey.str(label).asWidget().left(4).top(3).color(active ? ACCENT : TEXT));
             onMouseTapped(mouseButton -> {
-                browser.download(pack);
+                if (action != null) {
+                    action.run();
+                }
                 return true;
             });
+        }
+    }
+
+    private static final class StyleRow extends ButtonWidget<StyleRow> {
+
+        private final String style;
+        private final TextWidget<?> label;
+
+        private StyleRow(Browser browser, String style, String name) {
+            this.style = style;
+            this.label = IKey.str(fit(name, SIDEBAR_W - 12)).asWidget();
+            size(SIDEBAR_W - 1, ROW_H);
+            background(new Rectangle().color(0x00000000));
+            hoverBackground(new Rectangle().color(NAV_ROW_HOVER));
+            addTooltipLine(name);
+            child(this.label.left(4).top(2));
+            onMouseTapped(mouseButton -> {
+                browser.selectStyle(this.style);
+                return true;
+            });
+        }
+    }
+
+    private static final class PackRow extends ButtonWidget<PackRow> {
+
+        private final Entry entry;
+        private final String searchText;
+
+        private PackRow(Browser browser, Entry entry, int width) {
+            this.entry = entry;
+            this.searchText = entry.searchText();
+            boolean installed = EmojiPacks.installedFile(entry.pack).isFile();
+            size(width, PACK_ROW_H);
+            background(new Rectangle().color(CELL_FILL));
+            hoverBackground(new Rectangle().color(CELL_HOVER));
+            child(
+                    IKey.str(fit(entry.label, Math.max(40, width - 80))).asWidget().left(4).top(3)
+                            .color(installed ? ACCENT : TEXT));
+            String label = entry.pack.count > 0
+                    ? entry.pack.count + (installed ? " · " + I18n.format("emojiful.menu.packs.installed") : "")
+                    : installed ? I18n.format("emojiful.menu.packs.installed") : "";
+            child(IKey.str(label).asWidget().right(6).top(4).color(TEXT_MUTED));
+            addTooltipLine(entry.label);
+            addTooltipLine(I18n.format("emojiful.menu.packs.add"));
+            onMouseTapped(mouseButton -> {
+                browser.download(entry.pack);
+                return true;
+            });
+        }
+    }
+
+    private static final class CountLabel implements IDrawable {
+
+        private final Browser browser;
+
+        private CountLabel(Browser browser) {
+            this.browser = browser;
+        }
+
+        @Override
+        public void draw(GuiContext context, int x, int y, int width, int height, WidgetTheme widgetTheme) {
+            String text = I18n.format("emojiful.menu.packs.count", this.browser.shownCount);
+            Minecraft minecraft = Minecraft.getMinecraft();
+            minecraft.fontRenderer.drawStringWithShadow(
+                    text,
+                    x + width - minecraft.fontRenderer.getStringWidth(text),
+                    y + 1,
+                    TEXT_MUTED);
         }
     }
 

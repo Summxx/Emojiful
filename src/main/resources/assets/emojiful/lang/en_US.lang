@@ -18,3 +18,6 @@ emojiful.menu.packs.no_index=No pack index set, add packs.index_url in config/em
 key.emojiful.packs=Emoji packs
 key.categories.emojiful=Emojiful
 emojiful.menu.packs.progress=%s (%s%%)
+emojiful.menu.packs.styles=Styles
+emojiful.menu.packs.search=Search packs
+emojiful.menu.packs.count=%s packs
