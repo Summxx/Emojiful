@@ -7,10 +7,15 @@ license="MIT"
 [[mods]]
     modId="emojiful"
     version="${file.jarVersion}"
-    displayName="Emojiful"
+    displayName="Emojiful-NH"
     authors="GTNewHorizons"
+    credits="Original Emojiful by HRZN (InnovativeOnlineIndustries)"
+    displayURL="https://github.com/mattiasploesch-cpu/Emojiful-NH"
     description='''
-    Adds Emojis to the Game Chat!!!
+    GTNewHorizons fork of Emojiful for Minecraft 1.20.1 on Forge.
+
+    Renders emojis in chat, adds emoji autocomplete and a selection GUI, and
+    loads server provided emojis from datapacks.
     '''
     mandatory=false
     side="CLIENT"
