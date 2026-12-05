@@ -5,19 +5,13 @@ import java.util.Objects;
 public class EmojiCategory {
 
     private final String name;
-    private final boolean worldBased;
 
-    public EmojiCategory(String name, boolean worldBased) {
+    public EmojiCategory(String name) {
         this.name = name;
-        this.worldBased = worldBased;
     }
 
     public String name() {
         return name;
-    }
-
-    public boolean worldBased() {
-        return worldBased;
     }
 
     @Override
@@ -28,12 +22,11 @@ public class EmojiCategory {
         if (!(object instanceof EmojiCategory)) {
             return false;
         }
-        EmojiCategory category = (EmojiCategory) object;
-        return worldBased == category.worldBased && name.equals(category.name);
+        return name.equals(((EmojiCategory) object).name);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(name, worldBased);
+        return Objects.hash(name);
     }
 }

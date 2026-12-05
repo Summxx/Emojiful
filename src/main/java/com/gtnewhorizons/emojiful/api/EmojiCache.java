@@ -15,9 +15,9 @@ public final class EmojiCache {
 
     private EmojiCache() {}
 
-    public static File resolve(String name, int version) {
+    public static File resolve(String name) {
         File directory = new File(Minecraft.getMinecraft().mcDataDir, "emojiful/cache");
-        File cacheFile = new File(directory, safeFileName(name) + "-" + version);
+        File cacheFile = new File(directory, safeFileName(name) + ".png");
         try {
             String directoryPath = directory.getCanonicalPath();
             if (!cacheFile.getCanonicalPath().startsWith(directoryPath)) {
