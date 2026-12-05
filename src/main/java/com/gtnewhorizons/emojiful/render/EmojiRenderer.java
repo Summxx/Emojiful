@@ -1,6 +1,9 @@
 package com.gtnewhorizons.emojiful.render;
 
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.regex.Matcher;
@@ -59,6 +62,21 @@ public class EmojiRenderer {
 
     public static Emoji getEmoji(String token) {
         return EMOJIS.get(token.toLowerCase(Locale.ROOT));
+    }
+
+    public static List<String> findSuggestions(String prefix) {
+        String lower = prefix.toLowerCase(Locale.ROOT);
+        List<String> suggestions = new ArrayList<>();
+        for (String token : EMOJIS.keySet()) {
+            if (token.length() > lower.length() && token.startsWith(lower)) {
+                suggestions.add(token);
+            }
+        }
+        Collections.sort(suggestions);
+        if (suggestions.size() > 8) {
+            return new ArrayList<>(suggestions.subList(0, 8));
+        }
+        return suggestions;
     }
 
     public static int getStringWidth(FontRenderer font, String text) {
