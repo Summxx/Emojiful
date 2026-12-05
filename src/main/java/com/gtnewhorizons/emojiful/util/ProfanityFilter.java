@@ -38,18 +38,29 @@ public class ProfanityFilter {
      */
     public static void loadConfigs(boolean refresh) {
         File cache = getCacheFile();
+        if (!EmojifulConfig.downloadWordList()) {
+            if (cache.isFile()) {
+                parse(cache);
+            } else {
+                Constants.LOG.info(
+                        "The word list download is disabled and there is no cached copy at " + cache.getAbsolutePath());
+            }
+            return;
+        }
         if (!refresh && cache.isFile()) {
             parse(cache);
             return;
         }
         if (download(cache)) {
             parse(cache);
-        } else if (cache.isFile()) {
+            return;
+        }
+        if (cache.isFile()) {
             Constants.LOG.warn("Could not refresh the profanity word list, using the cached copy");
             parse(cache);
-        } else {
-            Constants.LOG.warn("No profanity word list available, the filter stays inactive");
+            return;
         }
+        Constants.LOG.warn("No profanity word list available, the filter stays inactive");
     }
 
     private static File getCacheFile() {

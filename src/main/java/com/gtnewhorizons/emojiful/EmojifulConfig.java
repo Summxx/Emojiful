@@ -15,6 +15,7 @@ public class EmojifulConfig {
     private static boolean loadDatapack = true;
     private static boolean loadGifEmojis = true;
     private static boolean profanityFilter = false;
+    private static boolean profanityFilterDownload = true;
     private static String profanityFilterReplacement = ":swear:";
 
     public static void load(Configuration config) {
@@ -44,6 +45,12 @@ public class EmojifulConfig {
                 .getBoolean("datapack", CATEGORY_EMOJI_TYPES, true, "Loads emojis defined by the server you join");
         profanityFilter = config
                 .getBoolean("enabled", CATEGORY_PROFANITY_FILTER, false, "Replace bad words with an emoji");
+        profanityFilterDownload = config.getBoolean(
+                "download",
+                CATEGORY_PROFANITY_FILTER,
+                true,
+                "Download the word list from the internet. Disable it to only use config/emojiful/profanity.csv, "
+                        + "then the mod makes no network call for the filter");
         profanityFilterReplacement = config.getString(
                 "replacement",
                 CATEGORY_PROFANITY_FILTER,
@@ -60,6 +67,10 @@ public class EmojifulConfig {
 
     public static String getReplacementString() {
         return profanityFilterReplacement;
+    }
+
+    public static boolean downloadWordList() {
+        return profanityFilterDownload;
     }
 
     public static boolean loadGifEmojis() {
